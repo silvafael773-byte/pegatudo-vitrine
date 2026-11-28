@@ -2,9 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://pegatudo-vitrine.pages.dev/</loc>
-    <lastmod>2026-11-27T23:30:14.546Z</lastmod>
+    <lastmod>2026-11-28T22:30:05.483Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://pegatudo-vitrine.pages.dev/?oferta=MLB29039183</loc>
+    <lastmod>2026-11-28T22:30:05.483Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pegatudo-vitrine.pages.dev/?oferta=MLB28560440</loc>
+    <lastmod>2026-11-28T22:30:05.483Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pegatudo-vitrine.pages.dev/?oferta=MLB52863150</loc>
+    <lastmod>2026-11-28T22:25:59.823Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pegatudo-vitrine.pages.dev/?oferta=LMD-1027435</loc>
@@ -176,37 +194,37 @@
   </url>
   <url>
     <loc>https://pegatudo-vitrine.pages.dev/?oferta=LMD-CPN-6b08ab1afe8d9cd25deae1a7</loc>
-    <lastmod>2026-11-27T23:30:14.546Z</lastmod>
+    <lastmod>2026-11-28T22:30:05.483Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pegatudo-vitrine.pages.dev/?oferta=LMD-106531</loc>
-    <lastmod>2026-11-27T23:30:14.546Z</lastmod>
+    <lastmod>2026-11-28T22:30:05.483Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pegatudo-vitrine.pages.dev/?oferta=LMD-4917</loc>
-    <lastmod>2026-11-27T23:30:14.546Z</lastmod>
+    <lastmod>2026-11-28T22:30:05.483Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pegatudo-vitrine.pages.dev/?oferta=LMD-116119</loc>
-    <lastmod>2026-11-27T23:30:14.546Z</lastmod>
+    <lastmod>2026-11-28T22:30:05.483Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pegatudo-vitrine.pages.dev/?oferta=LMD-137291</loc>
-    <lastmod>2026-11-27T23:30:14.546Z</lastmod>
+    <lastmod>2026-11-28T22:30:05.483Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pegatudo-vitrine.pages.dev/?oferta=MLB76221475</loc>
-    <lastmod>2026-11-27T23:30:14.546Z</lastmod>
+    <lastmod>2026-11-28T22:30:05.483Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
