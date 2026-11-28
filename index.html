@@ -1853,8 +1853,10 @@
       { key: 'TODOS', label: 'Todas as Ofertas', icon: '🏷️' },
       { key: 'CUPONS', label: 'Cupons', icon: '🎟️' },
       { key: 'SALVOS', label: 'Salvos', icon: '❤️' },
-      { key: 'ELETRONICOS', label: 'Eletrônicos', icon: '📱', match: ['ELETRONICO', 'ELETRONICA', 'TV', 'FONE', 'CAIXA DE SOM', 'SMARTWATCH', 'SOM'] },
-      { key: 'CASA', label: 'Casa e Cozinha', icon: '🏠', match: ['CASA', 'COZINHA', 'LIQUIDIFICADOR', 'CAFETEIRA', 'AIRFRYER', 'FRITADEIRA', 'PANELA'] },
+      { key: 'ACHADINHOS', label: 'Achadinhos', icon: '💸', maxPrice: 79.90, match: ['ACHADINHO', 'ATE 79', 'BARATO'] },
+      { key: 'ELETRONICOS', label: 'Eletrônicos', icon: '📱', match: ['ELETRONICO', 'ELETRONICA', 'TV', 'FONE', 'CAIXA DE SOM', 'SMARTWATCH', 'CARREGADOR', 'SOM'] },
+      { key: 'CASA', label: 'Casa e Cozinha', icon: '🏠', match: ['CASA', 'COZINHA', 'ORGANIZADOR', 'UTENSILIO', 'LIQUIDIFICADOR', 'CAFETEIRA', 'AIRFRYER', 'FRITADEIRA', 'PANELA'] },
+      { key: 'CAMA_MESA_BANHO', label: 'Cama, Mesa e Banho', icon: '🛏️', match: ['CAMA', 'LENCOL', 'TOALHA', 'MANTA', 'EDREDOM', 'TRAVESSEIRO', 'ENXOVAL', 'BANHO', 'FRONHA', 'COLCHA'] },
       { key: 'ELETRODOMESTICOS', label: 'Eletrodomésticos', icon: '🔌', match: ['ELETRODOMESTICO', 'ASPIRADOR', 'VENTILADOR', 'FERRO', 'LAVADORA', 'GELADEIRA'] },
       { key: 'CELULARES', label: 'Celulares', icon: '📲', match: ['CELULAR', 'SMARTPHONE', 'IPHONE', 'SAMSUNG GALAXY', 'MOTOROLA', 'XIAOMI'] },
       { key: 'INFORMATICA', label: 'Informática', icon: '💻', match: ['INFORMATICA', 'NOTEBOOK', 'SSD', 'HD', 'TECLADO', 'MOUSE', 'MONITOR', 'COMPUTADOR', 'MEMORIA', 'PROCESSADOR'] },
@@ -2049,7 +2051,9 @@
       const explicitCat = String(item?.categoria || '').trim().toUpperCase();
       if (explicitCat && explicitCat === catKey) return true;
       const cat = CATEGORIES.find(c => c.key === catKey);
-      if (!cat || !cat.match) return false;
+      if (!cat) return false;
+      if (cat.maxPrice && Number(item?.precoPor) > 0 && Number(item.precoPor) <= cat.maxPrice) return true;
+      if (!cat.match) return false;
       const titulo = normalizeText(item.titulo);
       const loja = normalizeText(item.loja);
       const haystack = titulo + ' ' + loja;
@@ -2722,7 +2726,10 @@
       `).join('');
 
       try {
-        const response = await fetch("./ofertas.json?v=" + Date.now(), { cache: 'no-store' });
+        let response = await fetch('./api/ofertas').catch(() => null);
+        if (!response || !response.ok) {
+          response = await fetch("./ofertas.json?v=" + Date.now(), { cache: 'no-store' });
+        }
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const data = await response.json();
         applyConfig(data.config);

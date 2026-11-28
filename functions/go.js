@@ -1,3 +1,5 @@
+import { fetchLiveOfertasData } from './_ofertas.js';
+
 const N8N_CLICK_WEBHOOK = 'http://163-176-38-216.sslip.io:5678/webhook/pegatudo-click';
 const FALLBACK_URL = 'https://pegatudo-vitrine.pages.dev/';
 
@@ -16,13 +18,9 @@ export async function onRequestGet(context) {
 
   let oferta = null;
   try {
-    const assetUrl = new URL('/ofertas.json', context.request.url);
-    const dataResp = await context.env.ASSETS.fetch(assetUrl);
-    if (dataResp.ok) {
-      const data = await dataResp.json();
-      const lista = Array.isArray(data?.ofertas) ? data.ofertas : [];
-      oferta = lista.find((o) => o && String(o.id) === ofertaId) || null;
-    }
+    const data = await fetchLiveOfertasData(context);
+    const lista = Array.isArray(data?.ofertas) ? data.ofertas : [];
+    oferta = lista.find((o) => o && String(o.id) === ofertaId) || null;
   } catch (_) {}
 
   const targetUrl = oferta && isValidHttpUrl(oferta.linkAfiliado)

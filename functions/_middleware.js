@@ -1,3 +1,5 @@
+import { fetchLiveOfertasData } from './_ofertas.js';
+
 const SITE_URL = 'https://pegatudo-vitrine.pages.dev';
 
 const brlFormatter = new Intl.NumberFormat('pt-BR', {
@@ -40,13 +42,9 @@ export async function onRequest(context) {
 
   let oferta = null;
   try {
-    const assetUrl = new URL('/ofertas.json', context.request.url);
-    const dataResp = await context.env.ASSETS.fetch(assetUrl);
-    if (dataResp.ok) {
-      const data = await dataResp.json();
-      const lista = Array.isArray(data?.ofertas) ? data.ofertas : [];
-      oferta = lista.find((o) => o && String(o.id) === String(ofertaId) && o.ativo !== false) || null;
-    }
+    const data = await fetchLiveOfertasData(context);
+    const lista = Array.isArray(data?.ofertas) ? data.ofertas : [];
+    oferta = lista.find((o) => o && String(o.id) === String(ofertaId) && o.ativo !== false) || null;
   } catch (_) {
     return response;
   }
