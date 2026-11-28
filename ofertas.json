@@ -4,9 +4,47 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me",
-    "atualizadoEm": "2026-11-27T23:30:14.546Z"
+    "atualizadoEm": "2026-11-28T22:25:59.823Z"
   },
   "ofertas": [
+    {
+      "id": "MLB52863150",
+      "loja": "MERCADO LIVRE",
+      "categoria": "ELETRONICOS",
+      "titulo": "Fone Bluetooth y60 Preto",
+      "precoDe": 149.9,
+      "precoPor": 30,
+      "preco_original": 149.9,
+      "historico_precos": [
+        {
+          "data": "2026-11-28",
+          "preco": 30
+        }
+      ],
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_817342-MLA117978245101_092026-F.jpg",
+      "linkAfiliado": "https://www.mercadolivre.com.br/p/MLB52863150?matt_tool=45230315&matt_word=vitrine_site",
+      "adicionadoEm": "2026-11-28T22:25:59.823Z",
+      "ativo": true
+    },
+    {
+      "id": "MLB25107039",
+      "loja": "MERCADO LIVRE",
+      "categoria": "ELETRONICOS",
+      "titulo": "Fone Bluetooth P68 Rosa",
+      "precoDe": 399,
+      "precoPor": 30,
+      "preco_original": 399,
+      "historico_precos": [
+        {
+          "data": "2026-11-28",
+          "preco": 30
+        }
+      ],
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_647486-MLU76891682302_062024-F.jpg",
+      "linkAfiliado": "https://www.mercadolivre.com.br/p/MLB25107039?matt_tool=45230315&matt_word=vitrine_site",
+      "adicionadoEm": "2026-11-28T22:25:59.823Z",
+      "ativo": true
+    },
     {
       "id": "LMD-1027435",
       "loja": "FRIOPEÇAS PARAÍBA",
