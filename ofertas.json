@@ -4,9 +4,47 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me",
-    "atualizadoEm": "2026-11-28T22:25:59.823Z"
+    "atualizadoEm": "2026-11-28T22:30:05.483Z"
   },
   "ofertas": [
+    {
+      "id": "MLB29039183",
+      "loja": "MERCADO LIVRE",
+      "categoria": "OUTROS",
+      "titulo": "Godfall: Edição Deluxe Para Playstation 5 - Edição Ultimate - Playstation 5",
+      "precoDe": 3325,
+      "precoPor": 59.99,
+      "preco_original": 3325,
+      "historico_precos": [
+        {
+          "data": "2026-11-28",
+          "preco": 59.99
+        }
+      ],
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_953332-MLU79128467311_092024-F.jpg",
+      "linkAfiliado": "https://www.mercadolivre.com.br/p/MLB29039183?matt_tool=45230315&matt_word=vitrine_site",
+      "adicionadoEm": "2026-11-28T22:30:05.483Z",
+      "ativo": true
+    },
+    {
+      "id": "MLB28560440",
+      "loja": "MERCADO LIVRE",
+      "categoria": "OUTROS",
+      "titulo": "Matchpoint - Playstation 5",
+      "precoDe": 11916,
+      "precoPor": 30,
+      "preco_original": 11916,
+      "historico_precos": [
+        {
+          "data": "2026-11-28",
+          "preco": 30
+        }
+      ],
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_671755-MLU78852459391_082024-F.jpg",
+      "linkAfiliado": "https://www.mercadolivre.com.br/p/MLB28560440?matt_tool=45230315&matt_word=vitrine_site",
+      "adicionadoEm": "2026-11-28T22:30:05.483Z",
+      "ativo": true
+    },
     {
       "id": "MLB52863150",
       "loja": "MERCADO LIVRE",
