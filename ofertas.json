@@ -4,9 +4,23 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me",
-    "atualizadoEm": "2026-11-30T15:15:07.870Z"
+    "atualizadoEm": "2026-11-30T15:30:09.195Z"
   },
   "ofertas": [
+    {
+      "id": "LMD-CPN-6b0d93b3fe8d9cd25dedb90b",
+      "loja": "LOJA PARCEIRA",
+      "categoria": "OUTROS",
+      "titulo": "10% OFF em carrinho abandonado",
+      "precoDe": 0,
+      "precoPor": 0,
+      "imagem": "https://cdn.lomadee.com.br/logos/9da01a8a-422e-4339-9f1f-194fe79343a1/logo",
+      "linkAfiliado": "https://lmdee.link/qKcpFsT44phl",
+      "cupom": "VOLTA10",
+      "regra_cupom": "10% OFF em carrinho abandonado",
+      "adicionadoEm": "2026-11-30T15:30:09.195Z",
+      "ativo": true
+    },
     {
       "id": "LMD-CPN-6b0d8419fe8d9cd25ded9c74",
       "loja": "LOJA PARCEIRA",
