@@ -4,9 +4,23 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me",
-    "atualizadoEm": "2026-11-30T14:30:10.378Z"
+    "atualizadoEm": "2026-11-30T14:45:06.903Z"
   },
   "ofertas": [
+    {
+      "id": "LMD-CPN-6b0d8491fe8d9cd25ded9d35",
+      "loja": "LOJA PARCEIRA",
+      "categoria": "OUTROS",
+      "titulo": "Cupom de R$ 150,00 de desconto",
+      "precoDe": 0,
+      "precoPor": 0,
+      "imagem": "https://cdn.lomadee.com.br/logos/0f15db57-cb67-47d7-9a8b-666bdc62e7b6/logo",
+      "linkAfiliado": "https://lmdee.link/laf6CfdeGhrn",
+      "cupom": "PCBLACK150",
+      "regra_cupom": "Cupom de R$ 150,00 de desconto",
+      "adicionadoEm": "2026-11-30T14:45:06.903Z",
+      "ativo": true
+    },
     {
       "id": "LMD-CPN-6b0d84c5fe8d9cd25ded9da4",
       "loja": "LOJA PARCEIRA",
