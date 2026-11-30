@@ -4,9 +4,23 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me",
-    "atualizadoEm": "2026-11-30T15:30:09.195Z"
+    "atualizadoEm": "2026-11-30T18:30:10.385Z"
   },
   "ofertas": [
+    {
+      "id": "LMD-CPN-6b0dbdc6fe8d9cd25dedec38",
+      "loja": "LOJA PARCEIRA",
+      "categoria": "OUTROS",
+      "titulo": "Cupom de 10% de desconto (Viações parceiras com até 50% off)",
+      "precoDe": 0,
+      "precoPor": 0,
+      "imagem": "https://cdn.lomadee.com.br/logos/b89e4834-6f7c-4ac8-9972-5d579488432c/logo",
+      "linkAfiliado": "https://lmdee.link/154gTgwwtgbb",
+      "cupom": "CYBER",
+      "regra_cupom": "Cupom de 10% de desconto (Viações parceiras com até 50% off)",
+      "adicionadoEm": "2026-11-30T18:30:10.385Z",
+      "ativo": true
+    },
     {
       "id": "LMD-CPN-6b0d93b3fe8d9cd25dedb90b",
       "loja": "LOJA PARCEIRA",
