@@ -4,9 +4,23 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me",
-    "atualizadoEm": "2026-11-30T18:30:10.385Z"
+    "atualizadoEm": "2026-11-30T19:30:06.741Z"
   },
   "ofertas": [
+    {
+      "id": "LMD-CPN-6b0dc906fe8d9cd25dedffd3",
+      "loja": "LOJA PARCEIRA",
+      "categoria": "INFORMATICA",
+      "titulo": "R$ 600,00 Off no Lenovo LOQ Intel Core i5-13450HX 8GB 512GB SSD Linux RTX 3050",
+      "precoDe": 0,
+      "precoPor": 0,
+      "imagem": "https://cdn.lomadee.com.br/logos/2db74df3-f709-489e-819b-9212e698bd81/logo",
+      "linkAfiliado": "https://lmdee.link/gblM5VhDgH1v",
+      "cupom": "LENOVOFRIDAY",
+      "regra_cupom": "R$ 600,00 Off no Lenovo LOQ Intel Core i5-13450HX 8GB 512GB SSD Linux RTX 3050",
+      "adicionadoEm": "2026-11-30T19:30:06.741Z",
+      "ativo": true
+    },
     {
       "id": "LMD-CPN-6b0dbdc6fe8d9cd25dedec38",
       "loja": "LOJA PARCEIRA",
