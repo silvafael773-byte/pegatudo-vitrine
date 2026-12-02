@@ -4,9 +4,23 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-02T03:40:04.314Z"
+    "atualizadoEm": "2026-12-02T12:00:12.066Z"
   },
   "ofertas": [
+    {
+      "id": "LMD-CPN-6b10080cfe8d9cd25def18bc",
+      "loja": "LOJA PARCEIRA",
+      "categoria": "OUTROS",
+      "titulo": "22% OFF em compras a partir de R$45 (Desconto máximo de R$10 com apenas 50 usos)",
+      "precoDe": 0,
+      "precoPor": 0,
+      "imagem": "https://cdn.lomadee.com.br/logos/124df9f6-2449-4bf5-ae80-dfc1fac6d46a/logo",
+      "linkAfiliado": "https://lmdee.link/o8Vfoo0bp1w3",
+      "cupom": "LOMADEE10PB",
+      "regra_cupom": "22% OFF em compras a partir de R$45 (Desconto máximo de R$10 com apenas 50 usos)",
+      "adicionadoEm": "2026-12-02T12:00:12.066Z",
+      "ativo": true
+    },
     {
       "id": "AWN-17729-MX5KV4U8",
       "loja": "KABUM BR",
