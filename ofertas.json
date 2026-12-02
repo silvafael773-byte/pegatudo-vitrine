@@ -4,9 +4,23 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-02T12:00:12.066Z"
+    "atualizadoEm": "2026-12-02T18:00:10.855Z"
   },
   "ofertas": [
+    {
+      "id": "LMD-CPN-6b105b2ffe8d9cd25def65a8",
+      "loja": "CHINA IN BOX",
+      "categoria": "OUTROS",
+      "titulo": "CHINAVALIDO",
+      "precoDe": 0,
+      "precoPor": 0,
+      "imagem": "https://cdn.lomadee.com.br/logos/ca85cb50-d5f9-4b8b-8c08-70e2dbc9ca75/logo",
+      "linkAfiliado": "https://lmdee.link/LLGzx09VHIvQ",
+      "cupom": "25%",
+      "regra_cupom": "CHINAVALIDO",
+      "adicionadoEm": "2026-12-02T18:00:10.855Z",
+      "ativo": true
+    },
     {
       "id": "LMD-CPN-6b10080cfe8d9cd25def18bc",
       "loja": "LOJA PARCEIRA",
