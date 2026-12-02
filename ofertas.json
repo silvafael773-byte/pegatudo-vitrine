@@ -4,25 +4,25 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-11-30T23:10:05.593Z"
+    "atualizadoEm": "2026-12-02T03:40:04.314Z"
   },
   "ofertas": [
     {
-      "id": "AWN-17729-MX3VS2ES",
+      "id": "AWN-17729-MX5KV4U8",
       "loja": "KABUM BR",
       "categoria": "OUTROS",
-      "titulo": "Semana do Orgulho Nerd no KaBuM!: Cupom e ofertas",
+      "titulo": "Nave espacial de Star Citizen vira tema para quarto gamer de youtuber",
       "precoDe": 0,
-      "precoPor": 500,
+      "precoPor": 140,
       "historico_precos": [
         {
-          "data": "2026-11-30",
-          "preco": 500
+          "data": "2026-12-02",
+          "preco": 140
         }
       ],
-      "imagem": "https://blog.kabum.com.br/wp-content/uploads/2026/05/SemanaDoOrgulhoNerd-e1779712214809.webp",
-      "linkAfiliado": "https://tidd.ly/4B2XiP9",
-      "adicionadoEm": "2026-11-30T23:10:05.593Z",
+      "imagem": "https://blog.kabum.com.br/wp-content/uploads/2022/06/Quarto-nave-espacial.jpg",
+      "linkAfiliado": "https://tidd.ly/3Vxeygq",
+      "adicionadoEm": "2026-12-02T03:40:04.314Z",
       "ativo": true
     }
   ]
