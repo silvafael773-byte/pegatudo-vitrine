@@ -4,9 +4,23 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-04T02:40:36.951Z"
+    "atualizadoEm": "2026-12-04T13:30:09.173Z"
   },
   "ofertas": [
+    {
+      "id": "LMD-CPN-6b12be0bfe8d9cd25df0a511",
+      "loja": "LOJA PARCEIRA",
+      "categoria": "OUTROS",
+      "titulo": "Férias - Plano Ultra: 98% OFF por 3 meses",
+      "precoDe": 0,
+      "precoPor": 0,
+      "imagem": "https://cdn.lomadee.com.br/logos/b3b09fbb-9f83-4151-91e1-bbb854615f12/logo",
+      "linkAfiliado": "https://lmdee.link/S6QrEu3zBKTh",
+      "cupom": "SEMPARAR98OFF",
+      "regra_cupom": "Férias - Plano Ultra: 98% OFF por 3 meses",
+      "adicionadoEm": "2026-12-04T13:30:09.173Z",
+      "ativo": true
+    },
     {
       "id": "MLB38406112",
       "loja": "MERCADO LIVRE",
