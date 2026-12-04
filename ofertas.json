@@ -4,9 +4,19 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-02T18:00:10.855Z"
+    "atualizadoEm": "2026-12-04T02:40:36.951Z"
   },
   "ofertas": [
+    {
+      "id": "MLB38406112",
+      "loja": "MERCADO LIVRE",
+      "titulo": "Liquidificador Oster Liquidificador Oster Cobre Com Jarra De Vidro - Inclui 1 Acessórios",
+      "precoDe": 719.91,
+      "precoPor": 69.62,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_857744-MLA100073953507_122025-F.jpg",
+      "linkAfiliado": "https://www.mercadolivre.com.br/p/MLB38406112?matt_tool=45230315&matt_word=vitrine_site",
+      "ativo": true
+    },
     {
       "id": "LMD-CPN-6b105b2ffe8d9cd25def65a8",
       "loja": "CHINA IN BOX",
