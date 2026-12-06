@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-06T19:02:00.282Z"
+    "atualizadoEm": "2026-12-06T19:06:34.196Z"
   },
   "ofertas": [
     {
@@ -15,6 +15,71 @@
       "precoPor": 200,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_863372-MLA100008490857_122025-F.jpg",
       "linkAfiliado": "https://www.mercadolivre.com.br/p/MLB55748748?matt_tool=45230315&matt_word=vitrine_site",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23397600706",
+      "loja": "shopee",
+      "titulo": "Cesto De Roupa 40x70 30x50Cm Caixa Dobrável Brinquedos Cesto Diversa Organizador Cozinha Quarto Casa",
+      "precoDe": 0,
+      "precoPor": 11.8,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-06",
+          "preco": 11.8
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mabeeeswsx4mc1",
+      "linkAfiliado": "https://s.shopee.com.br/2gDHadCrTC",
+      "vendedor": "ES Official Shop",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-06T19:06:33.741Z",
+      "atualizadoEm": "2026-12-06T19:06:33.741Z",
+      "notificadoEm": "2026-12-06T19:06:34.196Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23194055670",
+      "loja": "shopee",
+      "titulo": "Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FREE - Alimentos organizadores de congelador PLASTICOS",
+      "precoDe": 0,
+      "precoPor": 42,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-06",
+          "preco": 42
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mrzweol0dfk5ee",
+      "linkAfiliado": "https://s.shopee.com.br/2qWhmwCE8F",
+      "vendedor": "PoliPlast",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-06T19:06:33.741Z",
+      "atualizadoEm": "2026-12-06T19:06:33.741Z",
+      "notificadoEm": "2026-12-06T19:06:34.196Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58216648204",
+      "loja": "shopee",
+      "titulo": "Estante Com Rodinhas Prateleira Organizadora Carrinho Multiuso Quarto Cozinha",
+      "precoDe": 0,
+      "precoPor": 72.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-06",
+          "preco": 72.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-ms50cvatu32d4f",
+      "linkAfiliado": "https://s.shopee.com.br/50bCMv3yjg",
+      "vendedor": "Famefran Comercio LTDA",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-06T19:06:33.741Z",
+      "atualizadoEm": "2026-12-06T19:06:33.741Z",
       "ativo": true
     },
     {
