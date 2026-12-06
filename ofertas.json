@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-06T20:20:05.095Z"
+    "atualizadoEm": "2026-12-06T21:00:04.999Z"
   },
   "ofertas": [
     {
@@ -15,6 +15,71 @@
       "precoPor": 200,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_863372-MLA100008490857_122025-F.jpg",
       "linkAfiliado": "https://www.mercadolivre.com.br/p/MLB55748748?matt_tool=45230315&matt_word=vitrine_site",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23993656013",
+      "loja": "shopee",
+      "titulo": "Oferta! Kit Espelhos Acrílico formato Hexágono - Achadinhos da Shopee",
+      "precoDe": 0,
+      "precoPor": 13.8,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-06",
+          "preco": 13.8
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj8qs2wz3cauff",
+      "linkAfiliado": "https://s.shopee.com.br/8KreT9dI9b",
+      "vendedor": "Ecolaser Ecommerce",
+      "categoria": "ACHADINHOS",
+      "adicionadoEm": "2026-12-06T21:00:04.609Z",
+      "atualizadoEm": "2026-12-06T21:00:04.609Z",
+      "notificadoEm": "2026-12-06T21:00:04.999Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23093949038",
+      "loja": "shopee",
+      "titulo": "KIT 10 UN ESPELHO ADS ACRILICO DECORATIVO COM COLA QUADRADO PRATA OU DOURADO P TAMANHOS 1CM A 8CM achadinhos da shopee .",
+      "precoDe": 0,
+      "precoPor": 13.3,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-06",
+          "preco": 13.3
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m89pg4nq9e6pef",
+      "linkAfiliado": "https://s.shopee.com.br/8pnv44bO8i",
+      "vendedor": "YELLOW LASER 3",
+      "categoria": "ACHADINHOS",
+      "adicionadoEm": "2026-12-06T21:00:04.609Z",
+      "atualizadoEm": "2026-12-06T21:00:04.609Z",
+      "notificadoEm": "2026-12-06T21:00:04.999Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22192825762",
+      "loja": "shopee",
+      "titulo": "Kit 10 Espelhos Decorativos Em Acrílico Em Formato De Hexágono 12x10cm Top&Casa Flexível Ecológico",
+      "precoDe": 0,
+      "precoPor": 19.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-06",
+          "preco": 19.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me5qca5qgmip9a",
+      "linkAfiliado": "https://s.shopee.com.br/8fUUrlc1Th",
+      "vendedor": "Ecolume",
+      "categoria": "ACHADINHOS",
+      "adicionadoEm": "2026-12-06T21:00:04.609Z",
+      "atualizadoEm": "2026-12-06T21:00:04.609Z",
       "ativo": true
     },
     {
