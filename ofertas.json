@@ -4,9 +4,23 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-06T21:00:04.999Z"
+    "atualizadoEm": "2026-12-06T21:19:09.809Z"
   },
   "ofertas": [
+    {
+      "id": "AMAZON-1796591945896",
+      "loja": "amazon",
+      "categoria": "ELETRONICOS",
+      "titulo": "Echo Dot 5a geracao com Alexa",
+      "precoDe": 429,
+      "precoPor": 349,
+      "preco_original": 429,
+      "imagem": "https://m.media-amazon.com/images/I/71xoR4A6q-L._AC_SL1000_.jpg",
+      "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
+      "adicionadoEm": "2026-12-06T21:19:09.809Z",
+      "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
     {
       "id": "MLB55748748",
       "loja": "MERCADO LIVRE",
