@@ -8,58 +8,6 @@
   },
   "ofertas": [
     {
-      "id": "MLB29039183",
-      "loja": "mercadolivre",
-      "categoria": "ESPORTE",
-      "titulo": "Godfall PS5",
-      "precoDe": 3325,
-      "precoPor": 59.99,
-      "preco_original": 3325,
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_953332-MLU79128467311_092024-F.jpg",
-      "linkAfiliado": "https://www.mercadolivre.com.br/p/MLB29039183?matt_tool=45230315&matt_word=vitrine_site",
-      "adicionadoEm": "2026-11-28T22:30:05.483Z",
-      "ativo": true
-    },
-    {
-      "id": "MLB28560440",
-      "loja": "mercadolivre",
-      "categoria": "ESPORTE",
-      "titulo": "Matchpoint PS5",
-      "precoDe": 11916,
-      "precoPor": 30,
-      "preco_original": 11916,
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_671755-MLU78852459391_082024-F.jpg",
-      "linkAfiliado": "https://www.mercadolivre.com.br/p/MLB28560440?matt_tool=45230315&matt_word=vitrine_site",
-      "adicionadoEm": "2026-11-28T22:30:05.483Z",
-      "ativo": true
-    },
-    {
-      "id": "AMZ-001",
-      "loja": "amazon",
-      "categoria": "ELETRONICOS",
-      "titulo": "Kindle Paperwhite",
-      "precoDe": 599.9,
-      "precoPor": 359.9,
-      "preco_original": 599.9,
-      "imagem": "https://m.media-amazon.com/images/I/51kCTOXfjFL.jpg",
-      "linkAfiliado": "https://www.amazon.com.br/dp/B09G9N4k5j",
-      "adicionadoEm": "2026-12-06T14:30:00.000Z",
-      "ativo": true
-    },
-    {
-      "id": "MLG-001",
-      "loja": "magalu",
-      "categoria": "CASA",
-      "titulo": "Airfryer Philco",
-      "precoDe": 799.9,
-      "precoPor": 499.9,
-      "preco_original": 799.9,
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_865111-MLG72416383106_102023-F.jpg",
-      "linkAfiliado": "https://www.magazineluiza.com.br/product/123456789",
-      "adicionadoEm": "2026-12-06T14:30:00.000Z",
-      "ativo": true
-    },
-    {
       "id": "SHOPEE-22494456015",
       "loja": "shopee",
       "titulo": "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Casual Esportivo",
