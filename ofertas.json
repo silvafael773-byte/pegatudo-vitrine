@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-06T21:31:22.582Z"
+    "atualizadoEm": "2026-12-06T21:31:28.612Z"
   },
   "ofertas": [
     {
@@ -22,13 +22,17 @@
       "ativo": true
     },
     {
-      "id": "MLB55748748",
-      "loja": "MERCADO LIVRE",
-      "titulo": "Kit fone bluetooth sem fio 5.0 e fone Jbl tune 110 cor black",
-      "precoDe": 240,
-      "precoPor": 200,
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_863372-MLA100008490857_122025-F.jpg",
+      "id": "MERCADOLIVRE-1796592676160",
+      "loja": "mercadolivre",
+      "categoria": "ELETRONICOS",
+      "titulo": "Fone de Ouvido Bluetooth Sem Fio",
+      "precoDe": 299.9,
+      "precoPor": 199.9,
+      "preco_original": 299.9,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_953332-MLU79128467311_092024-O.jpg",
       "linkAfiliado": "https://www.mercadolivre.com.br/p/MLB55748748?matt_tool=45230315&matt_word=vitrine_site",
+      "adicionadoEm": "2026-12-06T21:31:28.612Z",
+      "atualizadoEm": "2026-12-06T21:31:28.612Z",
       "ativo": true
     },
     {
