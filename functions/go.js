@@ -21,10 +21,16 @@ export async function onRequestGet(context) {
     const data = await fetchLiveOfertasData(context);
     const lista = Array.isArray(data?.ofertas) ? data.ofertas : [];
     oferta = lista.find((o) => o && String(o.id) === ofertaId) || null;
+    if (!oferta) {
+      const freshData = await fetchLiveOfertasData(context, { bypassCache: true });
+      const freshLista = Array.isArray(freshData?.ofertas) ? freshData.ofertas : [];
+      oferta = freshLista.find((o) => o && String(o.id) === ofertaId) || null;
+    }
   } catch (_) {}
 
-  const targetUrl = oferta && isValidHttpUrl(oferta.linkAfiliado)
-    ? oferta.linkAfiliado.trim()
+  const rawTargetUrl = oferta?.linkAfiliado || oferta?.offerLink;
+  const targetUrl = oferta && isValidHttpUrl(rawTargetUrl)
+    ? rawTargetUrl.trim()
     : `${FALLBACK_URL}?oferta=${encodeURIComponent(ofertaId)}`;
 
   const payload = {

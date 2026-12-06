@@ -89,7 +89,7 @@ function buildSitemap() {
       .filter((item) => item.id)
       .map((item) => ({
         loc: `${SITE_URL}/?oferta=${encodeURIComponent(String(item.id))}`,
-        lastmod: toIsoDate(item.adicionadoEm || item.criadoEm || item.dataCadastro || item.createdAt, lastModHome),
+        lastmod: toIsoDate(item.adicionadoEm || item.criadoEm || item.dataCadastro || item.createdAt || item.atualizadoEm, lastModHome),
         changefreq: 'daily',
         priority: '0.8',
       })),

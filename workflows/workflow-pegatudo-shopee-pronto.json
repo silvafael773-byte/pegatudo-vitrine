@@ -1,0 +1,750 @@
+{
+  "id": "rIk8Ffz7ocAzDVME",
+  "name": "PegaTudo - Shopee Automatico",
+  "active": false,
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0,20,40 * * * *"
+            }
+          ]
+        }
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e001",
+      "name": "Agendamento a cada 20 min",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a003",
+              "name": "limit",
+              "value": 12,
+              "type": "number"
+            },
+            {
+              "id": "a004",
+              "name": "EVOLUTION_API_URL",
+              "value": "={{ (typeof $vars !== 'undefined' && $vars.EVOLUTION_API_URL) ? $vars.EVOLUTION_API_URL : 'PREENCHER-ENDPOINT-EVOLUTION' }}",
+              "type": "string"
+            },
+            {
+              "id": "a005",
+              "name": "EVOLUTION_INSTANCE",
+              "value": "={{ (typeof $vars !== 'undefined' && $vars.EVOLUTION_INSTANCE) ? $vars.EVOLUTION_INSTANCE : 'PREENCHER_INSTANCIA' }}",
+              "type": "string"
+            },
+            {
+              "id": "a006",
+              "name": "WHATSAPP_DESTINO",
+              "value": "={{ (typeof $vars !== 'undefined' && $vars.WHATSAPP_DESTINO) ? $vars.WHATSAPP_DESTINO : 'PREENCHER_NUMERO_OU_JID' }}",
+              "type": "string"
+            },
+            {
+              "id": "a007",
+              "name": "SITE_URL",
+              "value": "https://pegatudo-vitrine.pages.dev",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e002",
+      "name": "Configuracao Shopee e canais",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const config = $input.first().json;\nconst parts = new Intl.DateTimeFormat('en-GB', {\n  timeZone: 'America/Sao_Paulo',\n  hour: '2-digit',\n  minute: '2-digit',\n  hourCycle: 'h23',\n}).formatToParts(new Date());\nconst hour = Number(parts.find((p) => p.type === 'hour').value);\nconst minute = Number(parts.find((p) => p.type === 'minute').value);\nconst isManual = typeof $execution !== 'undefined' && $execution?.mode === 'manual';\nconst isMadrugada = hour < 8;\nconst shouldRun = isManual || (isMadrugada ? minute <= 2 : (minute % 20) <= 2);\nif (!shouldRun) return [];\n\nconst minutesOfDay = hour * 60 + minute;\nconst isJanelaWhatsApp = minutesOfDay >= 510 && minutesOfDay <= 1350;\n\nconst SEARCH_PILLARS = [\n  { keyword: 'fone bluetooth', categoria: 'ELETRONICOS' },\n  { keyword: 'organizador cozinha', categoria: 'CASA' },\n  { keyword: 'jogo de lencol', categoria: 'CAMA_MESA_BANHO' },\n  { keyword: 'achadinhos casa', categoria: 'ACHADINHOS' },\n  { keyword: 'smartwatch', categoria: 'ELETRONICOS' },\n  { keyword: 'airfryer', categoria: 'CASA' },\n  { keyword: 'toalha de banho', categoria: 'CAMA_MESA_BANHO' },\n  { keyword: 'carregador turbo', categoria: 'CELULARES' },\n  { keyword: 'ssd', categoria: 'INFORMATICA' },\n  { keyword: 'aspirador de po', categoria: 'ELETRODOMESTICOS' },\n  { keyword: 'mouse sem fio', categoria: 'INFORMATICA' },\n  { keyword: 'perfume', categoria: 'BELEZA' },\n];\n\nconst staticData = $getWorkflowStaticData('global');\nconst currentIndex = Number.isInteger(staticData.shopeeSearchIndex) ? staticData.shopeeSearchIndex : 0;\nconst selected = SEARCH_PILLARS[currentIndex % SEARCH_PILLARS.length];\nstaticData.shopeeSearchIndex = (currentIndex + 1) % SEARCH_PILLARS.length;\n\nreturn [{\n  json: {\n    keyword: selected.keyword,\n    categoriaVitrine: selected.categoria,\n    limit: Number(config.limit) || 12,\n    horaSP: String(hour).padStart(2, '0') + ':' + String(minute).padStart(2, '0'),\n    minutoSP: minute,\n    isMadrugada,\n    isJanelaWhatsApp,\n  },\n}];"
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e003",
+      "name": "Filtro de frequencia SP",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "function utf8Bytes(input) {\n  const text = String(input);\n  const bytes = [];\n  for (let i = 0; i < text.length; i++) {\n    let cp = text.codePointAt(i);\n    if (cp > 0xFFFF) i++;\n    if (cp >= 0xD800 && cp <= 0xDFFF) cp = 0xFFFD;\n    if (cp <= 0x7F) bytes.push(cp);\n    else if (cp <= 0x7FF) bytes.push(0xC0 | (cp >> 6), 0x80 | (cp & 0x3F));\n    else if (cp <= 0xFFFF) bytes.push(0xE0 | (cp >> 12), 0x80 | ((cp >> 6) & 0x3F), 0x80 | (cp & 0x3F));\n    else bytes.push(0xF0 | (cp >> 18), 0x80 | ((cp >> 12) & 0x3F), 0x80 | ((cp >> 6) & 0x3F), 0x80 | (cp & 0x3F));\n  }\n  return bytes;\n}\n\nfunction sha256(input) {\n  const K = [\n    0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,\n    0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,\n    0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da,\n    0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,\n    0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85,\n    0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,\n    0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3,\n    0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2,\n  ];\n  const H = [0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19];\n  const bytes = utf8Bytes(input);\n  const bitLength = bytes.length * 8;\n  bytes.push(0x80);\n  while (bytes.length % 64 !== 56) bytes.push(0);\n  const high = Math.floor(bitLength / 0x100000000);\n  const low = bitLength >>> 0;\n  for (let i = 3; i >= 0; i--) bytes.push((high >>> (i * 8)) & 255);\n  for (let i = 3; i >= 0; i--) bytes.push((low >>> (i * 8)) & 255);\n  const rotr = (x, n) => (x >>> n) | (x << (32 - n));\n  for (let offset = 0; offset < bytes.length; offset += 64) {\n    const w = new Array(64);\n    for (let i = 0; i < 16; i++) {\n      const p = offset + i * 4;\n      w[i] = ((bytes[p] << 24) | (bytes[p + 1] << 16) | (bytes[p + 2] << 8) | bytes[p + 3]) >>> 0;\n    }\n    for (let i = 16; i < 64; i++) {\n      const x = w[i - 15];\n      const y = w[i - 2];\n      const s0 = rotr(x, 7) ^ rotr(x, 18) ^ (x >>> 3);\n      const s1 = rotr(y, 17) ^ rotr(y, 19) ^ (y >>> 10);\n      w[i] = (w[i - 16] + s0 + w[i - 7] + s1) >>> 0;\n    }\n    let a = H[0], b = H[1], c = H[2], d = H[3], e = H[4], f = H[5], g = H[6], h = H[7];\n    for (let i = 0; i < 64; i++) {\n      const S1 = rotr(e, 6) ^ rotr(e, 11) ^ rotr(e, 25);\n      const ch = (e & f) ^ (~e & g);\n      const t1 = (h + S1 + ch + K[i] + w[i]) >>> 0;\n      const S0 = rotr(a, 2) ^ rotr(a, 13) ^ rotr(a, 22);\n      const maj = (a & b) ^ (a & c) ^ (b & c);\n      const t2 = (S0 + maj) >>> 0;\n      h = g; g = f; f = e; e = (d + t1) >>> 0; d = c; c = b; b = a; a = (t1 + t2) >>> 0;\n    }\n    H[0] = (H[0] + a) >>> 0; H[1] = (H[1] + b) >>> 0; H[2] = (H[2] + c) >>> 0; H[3] = (H[3] + d) >>> 0;\n    H[4] = (H[4] + e) >>> 0; H[5] = (H[5] + f) >>> 0; H[6] = (H[6] + g) >>> 0; H[7] = (H[7] + h) >>> 0;\n  }\n  return H.map((x) => x.toString(16).padStart(8, '0')).join('');\n}\n\nconst timing = $input.first().json;\nconst rawAppId = (typeof $vars !== 'undefined' && $vars.SHOPEE_APP_ID) ? $vars.SHOPEE_APP_ID : 'PREENCHER_SHOPEE_APP_ID';\nconst rawSecret = (typeof $vars !== 'undefined' && $vars.SHOPEE_SECRET) ? $vars.SHOPEE_SECRET : 'PREENCHER_SHOPEE_SECRET';\nconst appId = String(rawAppId || '').trim();\nconst secret = String(rawSecret || '').trim();\nif (!appId || !secret || appId.startsWith('PREENCHER') || secret.startsWith('PREENCHER')) {\n  throw new Error('Configure SHOPEE_APP_ID e SHOPEE_SECRET nas Variaveis do n8n ($vars) ou substitua os placeholders neste no de assinatura.');\n}\n\nconst keyword = String(timing.keyword || 'ofertas').trim();\nconst limit = Math.max(1, Math.min(50, Math.floor(Number(timing.limit) || 12)));\nconst query = 'query { productOfferV2(keyword: ' + JSON.stringify(keyword) + ', sortType: 2, page: 1, limit: ' + limit + ') { nodes { itemId productName imageUrl priceMin priceMax offerLink productLink shopName productCatIds commissionRate ratingStar sales } } }';\nconst payload = JSON.stringify({ query });\nconst timestamp = Math.floor(Date.now() / 1000);\nconst signature = sha256('' + appId + timestamp + payload + secret);\n\nreturn [{\n  json: {\n    payload: JSON.parse(payload),\n    authorization: 'SHA256 Credential=' + appId + ', Timestamp=' + timestamp + ', Signature=' + signature,\n    keyword,\n    categoriaVitrine: timing.categoriaVitrine || 'OUTROS',\n  },\n}];"
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e004",
+      "name": "Assinar busca Shopee (SHA-256 puro)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://open-api.affiliate.shopee.com.br/graphql",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "={{ $json.authorization }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.payload }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 15000
+        }
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e005",
+      "name": "Consultar Shopee GraphQL",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        880,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const response = $input.first().json;\nconst result = response.body || response;\nif (Array.isArray(result.errors) && result.errors.length) {\n  throw new Error('Shopee GraphQL: ' + result.errors.map((e) => e.message || JSON.stringify(e)).join('; '));\n}\nconst nodes = result.data?.productOfferV2?.nodes;\nif (!Array.isArray(nodes)) {\n  throw new Error('Invalid Shopee response: data.productOfferV2.nodes is missing.');\n}\n\nconst timing = $('Filtro de frequencia SP').first().json;\nconst atualizadoEm = new Date().toISOString();\n\nfunction normText(v) {\n  return String(v || '').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase();\n}\n\nfunction inferCategoria(title, preco, fallback) {\n  const t = normText(title);\n  if (/\\b(lencol|toalha|manta|edredom|travesseiro|fronha|colcha|enxoval)\\b/.test(t)) return 'CAMA_MESA_BANHO';\n  if (/\\b(notebook|ssd|teclado|mouse|monitor|webcam|memoria|processador)\\b/.test(t)) return 'INFORMATICA';\n  if (/\\b(celular|smartphone|iphone|galaxy|motorola|xiaomi|carregador)\\b/.test(t)) return 'CELULARES';\n  if (/\\b(aspirador|ventilador|ferro|lavadora|geladeira)\\b/.test(t)) return 'ELETRODOMESTICOS';\n  if (/\\b(airfryer|fritadeira|panela|cafeteira|liquidificador|cozinha|organizador|utensilio)\\b/.test(t)) return 'CASA';\n  if (/\\b(fone|smartwatch|caixa de som|tv|bluetooth)\\b/.test(t)) return 'ELETRONICOS';\n  if (/\\b(perfume|maquiagem|shampoo|creme|skincare|hidratante)\\b/.test(t)) return 'BELEZA';\n  if (preco > 0 && preco <= 79.9 && fallback === 'ACHADINHOS') return 'ACHADINHOS';\n  return fallback || 'OUTROS';\n}\n\nfunction isValidHttpsUrl(url) {\n  return typeof url === 'string' && /^https:\\/\\//i.test(url.trim());\n}\n\nconst candidates = nodes\n  .map((p) => {\n    const preco = Number(p.priceMin || p.priceMax || 0);\n    const rating = Number(p.ratingStar || 0);\n    const sales = Number(p.sales || 0);\n    const titulo = String(p.productName || '').replace(/\\s+/g, ' ').trim();\n    const imagem = String(p.imageUrl || '').trim();\n    const link = String(p.offerLink || p.productLink || '').trim();\n    const id = String(p.itemId || '').trim();\n    if (!id || !titulo || !(preco > 0)) return null;\n    if (!isValidHttpsUrl(imagem) || !isValidHttpsUrl(link)) return null;\n    if (rating > 0 && rating < 4.0) return null;\n    const categoria = inferCategoria(titulo, preco, timing.categoriaVitrine);\n    const score = sales + rating * 50 + Number(p.commissionRate || 0) * 100;\n    return {\n      id,\n      titulo,\n      preco: Number(preco.toFixed(2)),\n      precoAntigo: 0,\n      desconto: 0,\n      imagem,\n      link,\n      loja: 'Shopee',\n      vendedor: String(p.shopName || '').trim(),\n      categoria,\n      ratingStar: rating > 0 ? Number(rating.toFixed(1)) : 0,\n      sales,\n      atualizadoEm,\n      horaSP: timing.horaSP,\n      minutoSP: timing.minutoSP,\n      isMadrugada: timing.isMadrugada,\n      isJanelaWhatsApp: timing.isJanelaWhatsApp,\n      _score: score,\n    };\n  })\n  .filter(Boolean)\n  .sort((a, b) => b._score - a._score);\n\nreturn candidates.map(({ _score, ...clean }) => ({ json: clean }));"
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e006",
+      "name": "Formatar ofertas Shopee",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const offers = $input.all().map((item) => item.json);\nif (!offers.length) return [];\nreturn [{ json: { offers } }];"
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e007",
+      "name": "Agrupar ofertas Shopee",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1320,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json?ref=main",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 15000
+        }
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e008",
+      "name": "Ler ofertas.json e SHA do GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1540,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "function decode64(s) {\n  const a = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';\n  const x = String(s || '').replace(/\\s/g, '').replace(/=+$/, '');\n  const b = [];\n  let v = 0, n = 0;\n  for (const c of x) {\n    const d = a.indexOf(c);\n    if (d < 0) throw new Error('Invalid GitHub Base64.');\n    v = (v << 6) | d;\n    n += 6;\n    if (n >= 8) {\n      n -= 8;\n      b.push((v >> n) & 255);\n    }\n  }\n  return decodeURIComponent(b.map((byte) => '%' + byte.toString(16).padStart(2, '0')).join(''));\n}\n\nfunction utf8(s) {\n  const b = [];\n  for (let i = 0; i < s.length; i++) {\n    let c = s.codePointAt(i);\n    if (c > 65535) i++;\n    if (c >= 55296 && c <= 57343) c = 65533;\n    if (c <= 127) b.push(c);\n    else if (c <= 2047) b.push(192 | (c >> 6), 128 | (c & 63));\n    else if (c <= 65535) b.push(224 | (c >> 12), 128 | ((c >> 6) & 63), 128 | (c & 63));\n    else b.push(240 | (c >> 18), 128 | ((c >> 12) & 63), 128 | ((c >> 6) & 63), 128 | (c & 63));\n  }\n  return b;\n}\n\nfunction encode64(s) {\n  const a = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';\n  const b = utf8(s);\n  let o = '';\n  for (let i = 0; i < b.length; i += 3) {\n    const x = b[i];\n    const hb = i + 1 < b.length;\n    const hc = i + 2 < b.length;\n    const y = hb ? b[i + 1] : 0;\n    const z = hc ? b[i + 2] : 0;\n    o += a[x >> 2] + a[((x & 3) << 4) | (y >> 4)] + (hb ? a[((y & 15) << 2) | (z >> 6)] : '=') + (hc ? a[z & 63] : '=');\n  }\n  return o;\n}\n\nconst MAX_NOTIFY_PER_RUN = 2;\nconst MAX_NEW_UPSERTS_PER_RUN = 3;\nconst MAX_TOTAL_OFFERS = 80;\nconst MAX_SHOPEE_AGE_MS = 7 * 24 * 60 * 60 * 1000;\nconst NOTIFY_COOLDOWN_MS = 24 * 60 * 60 * 1000;\nconst PRICE_DROP_RATIO = 0.95;\n\nconst remote = $input.first().json.body || $input.first().json;\nif (!remote?.sha || !remote.content) {\n  throw new Error('GitHub não retornou sha/content. Confira a credencial githubApi e o branch main.');\n}\n\nlet data;\ntry {\n  data = JSON.parse(decode64(remote.content));\n} catch (e) {\n  throw new Error('Falha ao ler ofertas.json: ' + e.message);\n}\nif (!data || !Array.isArray(data.ofertas)) {\n  throw new Error('ofertas.json deve conter o array ofertas.');\n}\n\nconst original = JSON.stringify(data);\nconst inputOffers = $('Agrupar ofertas Shopee').first().json.offers || [];\nconst nowIso = new Date().toISOString();\nconst nowMs = Date.now();\nconst todayStr = nowIso.slice(0, 10);\n\nconst staticData = $getWorkflowStaticData('global');\nif (!staticData.shopeeNotifiedAt || typeof staticData.shopeeNotifiedAt !== 'object') {\n  staticData.shopeeNotifiedAt = {};\n}\nconst notifiedCache = staticData.shopeeNotifiedAt;\nfor (const [k, ts] of Object.entries(notifiedCache)) {\n  if (!Number.isFinite(ts) || (nowMs - ts) > NOTIFY_COOLDOWN_MS * 3) delete notifiedCache[k];\n}\n\nconst preserved = [];\nconst shopeeMap = new Map();\nfor (const old of data.ofertas) {\n  if (!old || typeof old !== 'object') continue;\n  const isShopee = String(old.loja || old.marketplace || '').toLowerCase() === 'shopee' || /^SHOPEE-/i.test(String(old.id || ''));\n  if (!isShopee) {\n    preserved.push(old);\n    continue;\n  }\n  const rawId = String(old.id || '').replace(/^SHOPEE-/i, '');\n  if (rawId && !shopeeMap.has(rawId)) shopeeMap.set(rawId, old);\n}\n\nconst notify = [];\nlet newUpserts = 0;\n\nfor (const o of inputOffers) {\n  if (!o.id || !o.titulo || !o.link || !(o.preco > 0)) continue;\n  const rawId = String(o.id).replace(/^SHOPEE-/i, '');\n  const fullId = 'SHOPEE-' + rawId;\n  const old = shopeeMap.get(rawId);\n  const oldPrice = old ? Number(old.precoPor ?? old.preco ?? 0) : 0;\n  const lastNotifiedMs = Number(notifiedCache[fullId] || Date.parse(old?.notificadoEm || '') || 0);\n  const cooldownPassed = !lastNotifiedMs || (nowMs - lastNotifiedMs) >= NOTIFY_COOLDOWN_MS;\n\n  if (!old) {\n    if (newUpserts >= MAX_NEW_UPSERTS_PER_RUN) continue;\n    newUpserts++;\n    const shouldNotify = cooldownPassed && notify.length < MAX_NOTIFY_PER_RUN;\n    const entry = {\n      id: fullId,\n      loja: 'shopee',\n      titulo: o.titulo,\n      precoDe: 0,\n      precoPor: o.preco,\n      preco_original: 0,\n      historico_precos: [{ data: todayStr, preco: o.preco }],\n      imagem: o.imagem,\n      linkAfiliado: o.link,\n      vendedor: o.vendedor,\n      categoria: o.categoria,\n      adicionadoEm: o.atualizadoEm,\n      atualizadoEm: o.atualizadoEm,\n      ...(shouldNotify ? { notificadoEm: nowIso } : {}),\n      ativo: true,\n    };\n    shopeeMap.set(rawId, entry);\n    if (shouldNotify) {\n      notifiedCache[fullId] = nowMs;\n      notify.push({ ...o, id: fullId });\n    }\n    continue;\n  }\n\n  const droppedSignificantly = oldPrice > 0 && o.preco <= Number((oldPrice * PRICE_DROP_RATIO).toFixed(2));\n  const shouldNotify = droppedSignificantly && cooldownPassed && notify.length < MAX_NOTIFY_PER_RUN;\n  const metadataChanged =\n    oldPrice !== o.preco ||\n    String(old.titulo || '') !== o.titulo ||\n    String(old.imagem || '') !== o.imagem ||\n    String(old.linkAfiliado || old.link || '') !== o.link ||\n    String(old.categoria || '') !== o.categoria;\n\n  if (!metadataChanged && old.adicionadoEm) continue;\n\n  const hist = Array.isArray(old.historico_precos) ? old.historico_precos.slice(-9) : [];\n  if (oldPrice !== o.preco && (!hist.length || hist[hist.length - 1].data !== todayStr || Number(hist[hist.length - 1].preco) !== o.preco)) {\n    hist.push({ data: todayStr, preco: o.preco });\n  }\n\n  const updatedEntry = {\n    ...old,\n    id: fullId,\n    loja: 'shopee',\n    titulo: o.titulo,\n    precoDe: shouldNotify && oldPrice > o.preco ? oldPrice : Number(old.precoDe || 0),\n    precoPor: o.preco,\n    preco_original: shouldNotify && oldPrice > o.preco ? oldPrice : Number(old.preco_original || 0),\n    historico_precos: hist,\n    imagem: o.imagem,\n    linkAfiliado: o.link,\n    vendedor: o.vendedor,\n    categoria: o.categoria,\n    adicionadoEm: shouldNotify ? o.atualizadoEm : (old.adicionadoEm || old.atualizadoEm || o.atualizadoEm),\n    atualizadoEm: o.atualizadoEm,\n    ...(shouldNotify ? { notificadoEm: nowIso } : {}),\n    ativo: true,\n  };\n  shopeeMap.set(rawId, updatedEntry);\n\n  if (shouldNotify) {\n    notifiedCache[fullId] = nowMs;\n    const dropPct = oldPrice > o.preco ? Math.round((1 - o.preco / oldPrice) * 100) : 0;\n    notify.push({ ...o, id: fullId, precoAntigo: oldPrice, desconto: dropPct });\n  }\n}\n\nconst getTs = (item) => {\n  const ms = Date.parse(item?.adicionadoEm || item?.atualizadoEm || '');\n  return Number.isFinite(ms) ? ms : 0;\n};\n\nlet shopeeList = Array.from(shopeeMap.values()).sort((a, b) => getTs(b) - getTs(a));\nconst maxShopeeAllowed = Math.max(10, MAX_TOTAL_OFFERS - preserved.length);\nif (preserved.length + shopeeList.length > MAX_TOTAL_OFFERS) {\n  shopeeList = shopeeList.filter((item) => {\n    const ts = getTs(item);\n    return ts === 0 || (nowMs - ts) <= MAX_SHOPEE_AGE_MS;\n  });\n}\nif (shopeeList.length > maxShopeeAllowed) {\n  shopeeList = shopeeList.slice(0, maxShopeeAllowed);\n}\n\nconst mergedOfertas = [...preserved, ...shopeeList];\nconst ofertasChanged = JSON.stringify(mergedOfertas) !== JSON.stringify(data.ofertas);\ndata.ofertas = mergedOfertas;\nif (ofertasChanged) {\n  data.config = { ...(data.config || {}), atualizadoEm: nowIso };\n}\n\nconst shouldUpdate = ofertasChanged && JSON.stringify(data) !== original;\nconst pretty = JSON.stringify(data, null, 2) + '\\n';\n\nreturn [{\n  json: {\n    shouldUpdate,\n    sha: remote.sha,\n    contentBase64: shouldUpdate ? encode64(pretty) : '',\n    commitMessage: 'chore(ofertas): atualiza ofertas Shopee (' + notify.length + ' notificadas)',\n    offersToNotify: notify,\n    metrics: {\n      fetched: inputOffers.length,\n      notified: notify.length,\n      totalShopee: shopeeList.length,\n      totalOfertas: mergedOfertas.length,\n    },\n  },\n}];"
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e009",
+      "name": "Mesclar ofertas e preparar Base64",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1760,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "i001",
+              "leftValue": "={{ $json.shouldUpdate }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e010",
+      "name": "Ha alteracoes para publicar?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1980,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "PUT",
+        "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { message: $json.commitMessage, content: $json.contentBase64, sha: $json.sha, branch: 'main' } }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 15000
+        }
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e011",
+      "name": "Atualizar ofertas.json no GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2200,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const mergeData = $('Mesclar ofertas e preparar Base64').first().json;\nconst config = $('Configuracao Shopee e canais').first().json;\nconst offers = Array.isArray(mergeData.offersToNotify) ? mergeData.offersToNotify : [];\nif (!offers.length) return [];\n\nconst siteUrl = String(config.SITE_URL || 'https://pegatudo-vitrine.pages.dev').replace(/\\/$/, '');\nconst evoUrl = String(config.EVOLUTION_API_URL || '').replace(/\\/$/, '');\nconst evoInstance = String(config.EVOLUTION_INSTANCE || '').trim();\nconst whatsappDestino = String(config.WHATSAPP_DESTINO || '').trim();\nconst hasEvolutionConfig =\n  /^https?:\\/\\//i.test(evoUrl) &&\n  !evoUrl.includes('PREENCHER') &&\n  Boolean(evoInstance) && !evoInstance.startsWith('PREENCHER') &&\n  Boolean(whatsappDestino) && !whatsappDestino.startsWith('PREENCHER');\n\nconst money = (v) => Number(v || 0).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });\n\nreturn offers.map((o) => {\n  const old = Number(o.precoAntigo || 0);\n  const cur = Number(o.preco || 0);\n  const hasRealDrop = old > cur && Number(o.desconto || 0) >= 5;\n  const priceLine = hasRealDrop\n    ? '📉 De ~' + money(old) + '~ por *' + money(cur) + '* (-' + o.desconto + '% OFF)'\n    : '💰 Por apenas *' + money(cur) + '*';\n\n  const stats = [];\n  if (Number(o.ratingStar) > 0) stats.push('⭐ ' + o.ratingStar);\n  if (Number(o.sales) > 0) stats.push('🔥 ' + o.sales + ' vendidos');\n  const metaLine = '🛍️ Loja: *SHOPEE*' + (stats.length ? ' • ' + stats.join(' | ') : '');\n\n  const encodedId = encodeURIComponent(String(o.id));\n  const vitrineUrl = siteUrl + '/?oferta=' + encodedId;\n  const trackWa = siteUrl + '/go?id=' + encodedId + '&src=whatsapp';\n  const trackTg = siteUrl + '/go?id=' + encodedId + '&src=telegram';\n\n  const buildMsg = (goUrl) => [\n    '🔥 *' + o.titulo + '*',\n    metaLine,\n    priceLine,\n    '',\n    '🛒 Comprar direto na Shopee: ' + goUrl,\n    '👀 Ver na vitrine: ' + vitrineUrl,\n  ].join('\\n');\n\n  return {\n    json: {\n      ...o,\n      whatsappText: buildMsg(trackWa),\n      telegramText: buildMsg(trackTg),\n      isJanelaWhatsApp: Boolean(o.isJanelaWhatsApp) && hasEvolutionConfig,\n      EVOLUTION_API_URL: evoUrl,\n      EVOLUTION_INSTANCE: evoInstance,\n      WHATSAPP_DESTINO: whatsappDestino,\n    },\n  };\n});"
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e012",
+      "name": "Preparar mensagens dos itens alterados",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2420,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "i002",
+              "leftValue": "={{ $json.isJanelaWhatsApp }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e013",
+      "name": "Dentro da janela WhatsApp?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2640,
+        -140
+      ]
+    },
+    {
+      "parameters": {
+        "batchSize": 1,
+        "options": {}
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e014",
+      "name": "Loop WhatsApp (1 por vez)",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        2860,
+        -140
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 2,
+        "unit": "seconds"
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e015",
+      "name": "Intervalo WhatsApp (2 s)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        3080,
+        -140
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.EVOLUTION_API_URL + '/message/sendText/' + encodeURIComponent($json.EVOLUTION_INSTANCE) }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { number: $json.WHATSAPP_DESTINO, text: $json.whatsappText, delay: 1200, linkPreview: true } }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e016",
+      "name": "Enviar WhatsApp (Evolution API)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        3300,
+        -140
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {},
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e020",
+      "name": "Registrar erro WhatsApp",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        3300,
+        20
+      ]
+    },
+    {
+      "parameters": {
+        "batchSize": 1,
+        "options": {}
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e017",
+      "name": "Loop Telegram (1 por vez)",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        2640,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 1,
+        "unit": "seconds"
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e018",
+      "name": "Intervalo Telegram (1 s)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        2860,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "message",
+        "operation": "sendMessage",
+        "chatId": "@pegatudo_ofertas",
+        "text": "={{ $json.telegramText }}",
+        "additionalFields": {
+          "appendAttribution": false
+        }
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e019",
+      "name": "Enviar Telegram @pegatudo_ofertas",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        3080,
+        220
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {},
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e021",
+      "name": "Registrar erro Telegram",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        3080,
+        380
+      ]
+    }
+  ],
+  "connections": {
+    "Agendamento a cada 20 min": {
+      "main": [
+        [
+          {
+            "node": "Configuracao Shopee e canais",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Configuracao Shopee e canais": {
+      "main": [
+        [
+          {
+            "node": "Filtro de frequencia SP",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filtro de frequencia SP": {
+      "main": [
+        [
+          {
+            "node": "Assinar busca Shopee (SHA-256 puro)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Assinar busca Shopee (SHA-256 puro)": {
+      "main": [
+        [
+          {
+            "node": "Consultar Shopee GraphQL",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Consultar Shopee GraphQL": {
+      "main": [
+        [
+          {
+            "node": "Formatar ofertas Shopee",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Formatar ofertas Shopee": {
+      "main": [
+        [
+          {
+            "node": "Agrupar ofertas Shopee",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Agrupar ofertas Shopee": {
+      "main": [
+        [
+          {
+            "node": "Ler ofertas.json e SHA do GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ler ofertas.json e SHA do GitHub": {
+      "main": [
+        [
+          {
+            "node": "Mesclar ofertas e preparar Base64",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mesclar ofertas e preparar Base64": {
+      "main": [
+        [
+          {
+            "node": "Ha alteracoes para publicar?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ha alteracoes para publicar?": {
+      "main": [
+        [
+          {
+            "node": "Atualizar ofertas.json no GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Atualizar ofertas.json no GitHub": {
+      "main": [
+        [
+          {
+            "node": "Preparar mensagens dos itens alterados",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preparar mensagens dos itens alterados": {
+      "main": [
+        [
+          {
+            "node": "Dentro da janela WhatsApp?",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Loop Telegram (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dentro da janela WhatsApp?": {
+      "main": [
+        [
+          {
+            "node": "Loop WhatsApp (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Loop WhatsApp (1 por vez)": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Intervalo WhatsApp (2 s)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Intervalo WhatsApp (2 s)": {
+      "main": [
+        [
+          {
+            "node": "Enviar WhatsApp (Evolution API)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enviar WhatsApp (Evolution API)": {
+      "main": [
+        [
+          {
+            "node": "Loop WhatsApp (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Registrar erro WhatsApp",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Registrar erro WhatsApp": {
+      "main": [
+        [
+          {
+            "node": "Loop WhatsApp (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Telegram (1 por vez)": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Intervalo Telegram (1 s)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Intervalo Telegram (1 s)": {
+      "main": [
+        [
+          {
+            "node": "Enviar Telegram @pegatudo_ofertas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enviar Telegram @pegatudo_ofertas": {
+      "main": [
+        [
+          {
+            "node": "Loop Telegram (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Registrar erro Telegram",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Registrar erro Telegram": {
+      "main": [
+        [
+          {
+            "node": "Loop Telegram (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Sao_Paulo"
+  },
+  "versionId": "2f786ede-dfc2-4c79-93da-849e1b6ed110",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "pinData": {}
+}

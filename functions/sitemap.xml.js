@@ -1,3 +1,5 @@
+import { fetchLiveOfertasData } from './_ofertas.js';
+
 const SITE_URL = 'https://pegatudo-vitrine.pages.dev';
 const MAX_ACTIVE_OFFERS = 80;
 
@@ -36,14 +38,10 @@ export async function onRequestGet(context) {
   let validOffers = [];
 
   try {
-    const assetUrl = new URL('/ofertas.json', context.request.url);
-    const response = await context.env.ASSETS.fetch(assetUrl);
-    if (response.ok) {
-      const data = await response.json();
-      lastModHome = toIsoDate(data?.config?.atualizadoEm, nowIso);
-      const list = Array.isArray(data?.ofertas) ? data.ofertas : [];
-      validOffers = list.filter(isValidOffer).slice(0, MAX_ACTIVE_OFFERS);
-    }
+    const data = await fetchLiveOfertasData(context);
+    lastModHome = toIsoDate(data?.config?.atualizadoEm, nowIso);
+    const list = Array.isArray(data?.ofertas) ? data.ofertas : [];
+    validOffers = list.filter(isValidOffer).slice(0, MAX_ACTIVE_OFFERS);
   } catch (_) {
     // Fallback para sitemap básico da home caso ofertas.json falhe
   }
@@ -59,7 +57,7 @@ export async function onRequestGet(context) {
       .filter((item) => item.id)
       .map((item) => ({
         loc: `${SITE_URL}/?oferta=${encodeURIComponent(String(item.id))}`,
-        lastmod: toIsoDate(item.adicionadoEm || item.criadoEm || item.dataCadastro || item.createdAt, lastModHome),
+        lastmod: toIsoDate(item.adicionadoEm || item.criadoEm || item.dataCadastro || item.createdAt || item.atualizadoEm, lastModHome),
         changefreq: 'daily',
         priority: '0.8',
       })),

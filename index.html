@@ -2012,7 +2012,7 @@
     }
 
     function getOfferTimestamp(item) {
-      const raw = item?.adicionadoEm || item?.criadoEm || item?.dataCadastro || item?.createdAt || '';
+      const raw = item?.adicionadoEm || item?.criadoEm || item?.dataCadastro || item?.createdAt || item?.atualizadoEm || '';
       if (!raw) return null;
       const ms = Date.parse(raw);
       return Number.isNaN(ms) ? null : ms;
@@ -2166,7 +2166,7 @@
                 priceCurrency: 'BRL',
                 price: Number(item.precoPor || 0) > 0 ? Number(item.precoPor).toFixed(2) : '0.00',
                 availability: 'https://schema.org/InStock',
-                url: item.linkAfiliado,
+                url: item.linkAfiliado || item.offerLink || `${SITE_URL}/`,
               },
             },
           })),
@@ -2704,11 +2704,23 @@
       }
       if (config.whatsappVip) {
         state.config.whatsappVip = config.whatsappVip;
-        document.getElementById('btn-whatsapp').href = config.whatsappVip;
+        ['btn-whatsapp', 'footer-whatsapp-link', 'price-alert-vip-link'].forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.href = config.whatsappVip;
+        });
+      }
+      if (config.telegram && /^https?:\/\//i.test(String(config.telegram).trim())) {
+        ['btn-telegram', 'footer-telegram-link'].forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.href = config.telegram;
+        });
       }
       const hasCustomInsta = config.instagram && !/^https?:\/\/(www\.)?instagram\.com\/?$/i.test(String(config.instagram).trim());
       state.config.instagram = hasCustomInsta ? config.instagram : DEFAULT_INSTAGRAM_URL;
-      document.getElementById('btn-instagram').href = state.config.instagram;
+      ['btn-instagram', 'footer-instagram-link'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = state.config.instagram;
+      });
     }
 
     async function loadOffers() {

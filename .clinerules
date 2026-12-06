@@ -1,0 +1,50 @@
+# .clinerules - Pegatudo Vitrine Project
+
+## Prohibitions
+- **Prohibited**: Creating temporary script or JSON files in the project root folder (`c:\Users\Rafael\Desktop\pegatudo-vitrine/`).
+- **Prohibited**: Adding inline script code or data files that are not part of the n8n workflow management via MCP.
+
+## Requirements
+- **Required**: All workflow edits must use the n8n MCP (Managed Content Protocol) tools, sending only the `name`, `nodes`, `connections`, and `settings` fields. Do not edit workflow JSON files directly or create temporary backup files.
+- **Required**: Code nodes (type `n8n-nodes-base.code`) must use pure SHA-256 JavaScript implementation using `crypto.subtle.digest('SHA-256', ...)` or equivalent pure JS hash function - no external libraries, no `require()`, no npm packages.
+- **Required**: Use n8n's built-in credentials and OAuth for all integrations (GitHub, WhatsApp, Telegram) instead of hardcoding API keys in workflow nodes.
+- **Required**: Workflows must be kept in active state after MCP edits and validated via `n8n_validate_workflow` before deployment.
+
+## Workflow Editing Pattern (MCP)
+```json
+{
+  "name": "Workflow Name",
+  "nodes": [...],
+  "connections": {...},
+  "settings": {
+    "availableInMCP": true,
+    "executionOrder": "v1"
+  }
+}
+```
+
+## SHA-256 in Code Nodes Pattern
+Use pure JavaScript SHA-256:
+```javascript
+const config = $input.first().json;
+const appId = String(config.SHOPEE_APP_ID || '').trim();
+const secret = String(config.SHOPEE_SECRET || '').trim();
+
+// Pure SHA-256 hash without external libraries
+const timestamp = Math.floor(Date.now() / 1000);
+const factor = `${appId}${timestamp}${payload}${secret}`;
+const msgBuffer = new TextEncoder().encode(factor);
+const hashBuffer = await crypto.subtle.digest('SHA-256', msgBuffer);
+const signature = Array.from(new Uint8Array(hashBuffer))
+  .map((b) => b.toString(16).padStart(2, '0'))
+  .join('');
+```
+
+## Validation
+- After any MCP workflow edit, run `n8n_validate_workflow` with profile `runtime`.
+- Ensure all required credentials are configured in n8n before execution.
+- Workflows with `active: false` must not be executed until fully configured.
+## Exceção sem MCP do n8n 
+- Quando a ferramenta MCP do n8n não estiver conectada ou disponível na sessão atual, é permitido criar, editar e salvar arquivos JSON de workflow e scripts de nós diretamente no workspace para importação/cópia no n8n.
+- Neste caso sem MCP, a validação de `n8n_validate_workflow` passa a ser opcional/não bloqueante, devendo o assistente gerar o JSON completo e instruir o teste manual no n8n.
+- Para assinatura SHA-256 na Shopee, usar sempre implementação em JavaScript puro (sem `require('crypto')` e sem `crypto.subtle` / `crypto` global).
