@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-06T19:06:34.196Z"
+    "atualizadoEm": "2026-12-06T20:20:05.095Z"
   },
   "ofertas": [
     {
@@ -15,6 +15,71 @@
       "precoPor": 200,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_863372-MLA100008490857_122025-F.jpg",
       "linkAfiliado": "https://www.mercadolivre.com.br/p/MLB55748748?matt_tool=45230315&matt_word=vitrine_site",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58210104632",
+      "loja": "shopee",
+      "titulo": "1/2/3/4 Suportes Organizadores De Metal Para Banheiro E Cozinha Rack De Parede Prateleira Porta Shampoo",
+      "precoDe": 0,
+      "precoPor": 10.58,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-06",
+          "preco": 10.58
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mpf8btxmai2u62",
+      "linkAfiliado": "https://s.shopee.com.br/5AucZE3LOj",
+      "vendedor": "CASA  HOME",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-06T20:20:04.677Z",
+      "atualizadoEm": "2026-12-06T20:20:04.677Z",
+      "notificadoEm": "2026-12-06T20:20:05.095Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23794330101",
+      "loja": "shopee",
+      "titulo": "Porta Ovos 4 Andares Rolante em Plástico para Geladeira Organizador 20 a 30 Ovos",
+      "precoDe": 0,
+      "precoPor": 12.96,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-06",
+          "preco": 12.96
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdq1kgvrfpvdba",
+      "linkAfiliado": "https://s.shopee.com.br/4fyLyJ5FPe",
+      "vendedor": "3 PAO",
+      "categoria": "ELETRODOMESTICOS",
+      "adicionadoEm": "2026-12-06T20:20:04.677Z",
+      "atualizadoEm": "2026-12-06T20:20:04.677Z",
+      "notificadoEm": "2026-12-06T20:20:05.095Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22294726823",
+      "loja": "shopee",
+      "titulo": "Gancho Adesivo para Parede Transparente Cozinha Sem Costura Gancho Adesivos Banheiro Organizado Pegajoso Ganchos",
+      "precoDe": 0,
+      "precoPor": 1.49,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-06",
+          "preco": 1.49
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi3umum6ax35df",
+      "linkAfiliado": "https://s.shopee.com.br/4qHmAc4c4h",
+      "vendedor": "NEXLYSHOPPING",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-06T20:20:04.677Z",
+      "atualizadoEm": "2026-12-06T20:20:04.677Z",
       "ativo": true
     },
     {
