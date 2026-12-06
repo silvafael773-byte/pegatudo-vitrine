@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-06T22:05:01.067Z"
+    "atualizadoEm": "2026-12-06T22:20:05.062Z"
   },
   "ofertas": [
     {
@@ -33,6 +33,99 @@
       "linkAfiliado": "https://www.mercadolivre.com.br/p/MLB55748748?matt_tool=45230315&matt_word=vitrine_site",
       "adicionadoEm": "2026-12-06T21:31:28.612Z",
       "atualizadoEm": "2026-12-06T21:31:28.612Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22397182247",
+      "loja": "shopee",
+      "titulo": "Carregador iPhone Turbo Tipo-C 20W + Cabo Lightining para IPhone Carga rápida",
+      "precoDe": 0,
+      "precoPor": 18.49,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-06",
+          "preco": 18.49
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbkw-lpcg9rytbas79a",
+      "linkAfiliado": "https://s.shopee.com.br/5fqtNkQ5dd",
+      "vendedor": "ZSZ_SHOP",
+      "categoria": "CELULARES",
+      "adicionadoEm": "2026-12-06T22:20:04.776Z",
+      "atualizadoEm": "2026-12-06T22:20:04.776Z",
+      "notificadoEm": "2026-12-06T22:20:05.062Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58259749592",
+      "loja": "shopee",
+      "titulo": "Kit Carregador 67W Turbo + Cabo Tipo-C Carga Rápida Universal Xiaomi Redmi Note E Poco X7 Android",
+      "precoDe": 0,
+      "precoPor": 29.51,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-06",
+          "preco": 29.51
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-mr8vmek85csha1",
+      "linkAfiliado": "https://s.shopee.com.br/5VXTBRQiyc",
+      "vendedor": "Reis Empire",
+      "categoria": "CELULARES",
+      "adicionadoEm": "2026-12-06T22:20:04.776Z",
+      "atualizadoEm": "2026-12-06T22:20:04.776Z",
+      "notificadoEm": "2026-12-06T22:20:05.062Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58263335250",
+      "loja": "shopee",
+      "titulo": "Carregador Turbo 20w Compatível iPhone + Cabo Lightning",
+      "precoDe": 0,
+      "precoPor": 26.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-06",
+          "preco": 26.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lw-mqx4vub9getg4c",
+      "linkAfiliado": "https://s.shopee.com.br/5LE2z8RMJb",
+      "vendedor": "JXZL CELL",
+      "categoria": "CELULARES",
+      "adicionadoEm": "2026-12-06T22:20:04.776Z",
+      "atualizadoEm": "2026-12-06T22:20:04.776Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-1796594697815",
+      "loja": "shopee",
+      "categoria": "OFERTAS",
+      "titulo": "Oferta Verificada Shopee",
+      "precoDe": 69.9,
+      "precoPor": 42,
+      "preco_original": 69.9,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1234567890abcdef",
+      "linkAfiliado": "https://s.shopee.com.br/2qWhmwCE8F",
+      "adicionadoEm": "2026-12-06T22:05:01.067Z",
+      "atualizadoEm": "2026-12-06T22:05:01.067Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-1796592679231",
+      "loja": "shopee",
+      "categoria": "ACHADINHOS",
+      "titulo": "Suporte Articulado Celular Mesa",
+      "precoDe": 39.9,
+      "precoPor": 19.9,
+      "preco_original": 39.9,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
+      "linkAfiliado": "https://s.shopee.com.br/2gDHadCrTC",
+      "adicionadoEm": "2026-12-06T21:31:22.582Z",
+      "atualizadoEm": "2026-12-06T21:31:22.582Z",
       "ativo": true
     },
     {
@@ -163,34 +256,6 @@
       "categoria": "CASA",
       "adicionadoEm": "2026-12-06T20:20:04.677Z",
       "atualizadoEm": "2026-12-06T20:20:04.677Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-1796592679231",
-      "loja": "shopee",
-      "categoria": "ACHADINHOS",
-      "titulo": "Suporte Articulado Celular Mesa",
-      "precoDe": 39.9,
-      "precoPor": 19.9,
-      "preco_original": 39.9,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
-      "linkAfiliado": "https://s.shopee.com.br/2gDHadCrTC",
-      "adicionadoEm": "2026-12-06T21:31:22.582Z",
-      "atualizadoEm": "2026-12-06T21:31:22.582Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-1796594697815",
-      "loja": "shopee",
-      "categoria": "OFERTAS",
-      "titulo": "Oferta Verificada Shopee",
-      "precoDe": 69.9,
-      "precoPor": 42,
-      "preco_original": 69.9,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1234567890abcdef",
-      "linkAfiliado": "https://s.shopee.com.br/2qWhmwCE8F",
-      "adicionadoEm": "2026-12-06T22:05:01.067Z",
-      "atualizadoEm": "2026-12-06T22:05:01.067Z",
       "ativo": true
     },
     {
