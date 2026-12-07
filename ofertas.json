@@ -8,51 +8,6 @@
   },
   "ofertas": [
     {
-<<<<<<< Updated upstream
-      "id": "ML-3665899621",
-      "loja": "mercadolivre",
-      "categoria": "CASA",
-      "titulo": "Fritadeira Eletrica Air Fryer Mondial Family 4L Preta 1500W",
-      "precoDe": 399.9,
-      "precoPor": 279.9,
-      "preco_original": 399.9,
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_753618-MLA74782468341_022024-F.webp",
-      "linkAfiliado": "https://www.mercadolivre.com.br/fritadeira-eletrica-sem-oleo-air-fryer-mondial-afn-40-bi-4l-preto-inox-1500w/p/MLB18508652?matt_tool=45230315&matt_word=vitrine_site",
-      "adicionadoEm": "2026-12-07T20:54:18.299Z",
-      "atualizadoEm": "2026-12-07T20:54:18.299Z",
-      "ativo": true
-    },
-    {
-      "id": "ML-3429184710",
-      "loja": "mercadolivre",
-      "categoria": "ACHADINHOS",
-      "titulo": "Aspirador de Po Vertical Mondial Turbo Cycle 1100W 2 em 1",
-      "precoDe": 229.9,
-      "precoPor": 159.9,
-      "preco_original": 229.9,
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_681920-MLU74129384710_012024-F.webp",
-      "linkAfiliado": "https://www.mercadolivre.com.br/aspirador-de-po-vertical-mondial-turbo-cycle-ap-36-preto-vermelho-1100w/p/MLB15182940?matt_tool=45230315&matt_word=vitrine_site",
-      "adicionadoEm": "2026-12-07T20:35:56.668Z",
-      "atualizadoEm": "2026-12-07T20:35:56.668Z",
-      "ativo": true
-    },
-    {
-      "id": "ML-3794132819",
-      "loja": "mercadolivre",
-      "categoria": "ACHADINHOS",
-      "titulo": "Fone de Ouvido Bluetooth JBL Tune 520BT Sem Fio Bateria 57h",
-      "precoDe": 299,
-      "precoPor": 219,
-      "preco_original": 299,
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_937483-MLU72638471920_112023-F.webp",
-      "linkAfiliado": "https://www.mercadolivre.com.br/fone-de-ouvido-sem-fio-jbl-tune-520bt-preto/p/MLB22876194?matt_tool=45230315&matt_word=vitrine_site",
-      "adicionadoEm": "2026-12-07T20:35:46.208Z",
-      "atualizadoEm": "2026-12-07T20:35:46.208Z",
-      "ativo": true
-    },
-    {
-=======
->>>>>>> Stashed changes
       "id": "AMAZON-1796591945896",
       "loja": "amazon",
       "categoria": "ELETRONICOS",

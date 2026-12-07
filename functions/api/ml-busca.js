@@ -2,25 +2,34 @@
   const url = new URL(context.request.url);
   const lojaFiltro = (url.searchParams.get("loja") || "").toLowerCase();
 
+  const parseSafe = async (res, fallback) => {
+    try {
+      if (!res || !res.ok) return fallback;
+      const txt = (await res.text()).replace(/^\uFEFF/, "").replace(/,\s*([\]}])/g, "$1");
+      return JSON.parse(txt);
+    } catch (e) {
+      return fallback;
+    }
+  };
+
   try {
     const [vitRes, catRes] = await Promise.all([
-      fetch("https://raw.githubusercontent.com/silvafael773-byte/pegatudo-vitrine/main/ofertas.json", { headers: { "User-Agent": "PegaTudo/2.1" } }),
-      fetch("https://raw.githubusercontent.com/silvafael773-byte/pegatudo-vitrine/main/data/catalogo-lojas.json", { headers: { "User-Agent": "PegaTudo/2.1" } })
+      fetch("https://raw.githubusercontent.com/silvafael773-byte/pegatudo-vitrine/main/ofertas.json", { headers: { "User-Agent": "PegaTudo/2.2" } }),
+      fetch("https://raw.githubusercontent.com/silvafael773-byte/pegatudo-vitrine/main/data/catalogo-lojas.json", { headers: { "User-Agent": "PegaTudo/2.2" } })
     ]);
 
-    const vitRaw = vitRes.ok ? await vitRes.json() : [];
+    const vitRaw = await parseSafe(vitRes, []);
     const listaVitrine = Array.isArray(vitRaw)
       ? vitRaw
       : (vitRaw?.ofertas || vitRaw?.items || vitRaw?.produtos || Object.values(vitRaw || {}).find(Array.isArray) || []);
 
-    const catLojas = catRes.ok ? await catRes.json() : {};
+    const catLojas = await parseSafe(catRes, {});
     const extras = [
       ...(catLojas.mercadolivre || []).map(x => ({ ...x, loja: "mercadolivre" })),
       ...(catLojas.amazon || []).map(x => ({ ...x, loja: "amazon" })),
       ...(catLojas.magalu || []).map(x => ({ ...x, loja: "magalu" }))
     ];
 
-    // Normaliza campos em portugues ou ingles para o padrao da vitrine
     const normalizadas = [...listaVitrine, ...extras].map((o, idx) => {
       if (!o || typeof o !== "object") return null;
       const titulo = String(o.titulo || o.title || o.nome || o.name || "").trim();
@@ -63,9 +72,7 @@
     return Response.json({
       ok: false,
       motivo: "nenhuma_oferta_com_imagem_valida",
-      totalBruto: listaVitrine.length,
-      totalNormalizadas: normalizadas.length,
-      chavesExemplo: listaVitrine[0] ? Object.keys(listaVitrine[0]) : []
+      totalVitrine: normalizadas.length
     });
   } catch (err) {
     return Response.json({ ok: false, error: String(err) }, { status: 500 });
