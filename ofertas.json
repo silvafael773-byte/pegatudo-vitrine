@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T07:20:04.010Z"
+    "atualizadoEm": "2026-12-07T07:40:04.141Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,71 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58264628974",
+      "loja": "shopee",
+      "titulo": "Body splash Feminino Perfume Deo Colônia Flooratta Red 200ML",
+      "precoDe": 0,
+      "precoPor": 29.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 29.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mqw9v9ijy0w65b",
+      "linkAfiliado": "https://s.shopee.com.br/40ifkf11KY",
+      "vendedor": "Oásis.perfumaria",
+      "categoria": "BELEZA",
+      "adicionadoEm": "2026-12-07T07:40:03.809Z",
+      "atualizadoEm": "2026-12-07T07:40:03.809Z",
+      "notificadoEm": "2026-12-07T07:40:04.141Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22094238842",
+      "loja": "shopee",
+      "titulo": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
+      "precoDe": 0,
+      "precoPor": 24.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 24.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
+      "linkAfiliado": "https://s.shopee.com.br/4B25wy0Nzb",
+      "vendedor": "Primacial",
+      "categoria": "BELEZA",
+      "adicionadoEm": "2026-12-07T07:40:03.809Z",
+      "atualizadoEm": "2026-12-07T07:40:03.809Z",
+      "notificadoEm": "2026-12-07T07:40:04.141Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22598544943",
+      "loja": "shopee",
+      "titulo": "Perfume Feminino ÁRABES Sabah 100ML Eau de Parfum Edp",
+      "precoDe": 0,
+      "precoPor": 132.1,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 132.1
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma5yywimmow1b5",
+      "linkAfiliado": "https://s.shopee.com.br/3g5pM32I0W",
+      "vendedor": "A.star",
+      "categoria": "BELEZA",
+      "adicionadoEm": "2026-12-07T07:40:03.809Z",
+      "atualizadoEm": "2026-12-07T07:40:03.809Z",
       "ativo": true
     },
     {
