@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T22:40:05.270Z"
+    "atualizadoEm": "2026-12-07T23:20:04.637Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,70 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-6276111419",
+      "loja": "shopee",
+      "titulo": "Mini Teclado Controle Sem Fio Para Smart Tv Pc",
+      "precoDe": 0,
+      "precoPor": 23.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 23.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-22110-nr8cqyq5r9jve7",
+      "linkAfiliado": "https://s.shopee.com.br/80EoE9kfle",
+      "vendedor": "ADS-store",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T23:20:04.291Z",
+      "atualizadoEm": "2026-12-07T23:20:04.291Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22594721498",
+      "loja": "shopee",
+      "titulo": "Mouse Sem Fio Home Office - Recarregável com Bateria Interna e LED RGB",
+      "precoDe": 0,
+      "precoPor": 21.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 21.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi86cl1tjf2a2d",
+      "linkAfiliado": "https://s.shopee.com.br/8AYEQSk2Qh",
+      "vendedor": "7k2yqrp1dc",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T23:20:04.291Z",
+      "atualizadoEm": "2026-12-07T23:20:04.291Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-21899576987",
+      "loja": "shopee",
+      "titulo": "Kit Teclado e Mouse Sem Fio Bluetooth Colorido Macaron Para PC iPad Tablet Notebook",
+      "precoDe": 0,
+      "precoPor": 38.78,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 38.78
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4kg0bicwo5141",
+      "linkAfiliado": "https://s.shopee.com.br/7fbxpXlwRc",
+      "vendedor": "nosso tesouro",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T23:20:04.291Z",
+      "atualizadoEm": "2026-12-07T23:20:04.291Z",
+      "notificadoEm": "2026-12-07T23:20:04.637Z",
       "ativo": true
     },
     {
@@ -1685,70 +1749,6 @@
       "adicionadoEm": "2026-12-07T06:40:01.484Z",
       "atualizadoEm": "2026-12-07T06:40:01.484Z",
       "notificadoEm": "2026-12-07T06:40:01.883Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22198882258",
-      "loja": "shopee",
-      "titulo": "HD SSD 240GB SATA3 interno Western Digital WD Green WDS240G3G0A 240GB Verde",
-      "precoDe": 0,
-      "precoPor": 218,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 218
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me1mx2yyeps2a5",
-      "linkAfiliado": "https://s.shopee.com.br/4VewXwAsAE",
-      "vendedor": "KEYNES IMPORT",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-07T06:40:01.484Z",
-      "atualizadoEm": "2026-12-07T06:40:01.484Z",
-      "notificadoEm": "2026-12-07T06:40:01.883Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23194154229",
-      "loja": "shopee",
-      "titulo": "PC Gamer Completo, Intel Core i5, GT 210, 12GB de Ram, SSD 480GB, Monitor 19",
-      "precoDe": 0,
-      "precoPor": 1259.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 1259.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb16s1yqi0svcb",
-      "linkAfiliado": "https://s.shopee.com.br/4LLWLdBVVD",
-      "vendedor": "Multi Varejão",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-07T06:40:01.484Z",
-      "atualizadoEm": "2026-12-07T06:40:01.484Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22397182247",
-      "loja": "shopee",
-      "titulo": "Carregador iPhone Turbo Tipo-C 20W + Cabo Lightining para IPhone Carga rápida",
-      "precoDe": 0,
-      "precoPor": 18.49,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 18.49
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbkw-lpcg9rytbas79a",
-      "linkAfiliado": "https://s.shopee.com.br/5fqtNkQ5dd",
-      "vendedor": "ZSZ_SHOP",
-      "categoria": "CELULARES",
-      "adicionadoEm": "2026-12-07T06:20:03.734Z",
-      "atualizadoEm": "2026-12-07T06:20:03.734Z",
       "ativo": true
     }
   ]
