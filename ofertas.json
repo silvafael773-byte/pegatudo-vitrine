@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T21:40:05.446Z"
+    "atualizadoEm": "2026-12-07T22:40:05.270Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,96 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22597756226",
+      "loja": "shopee",
+      "titulo": "SSD 128GB 256GB 480GB 512GB 1TB Original Com Windows e Office",
+      "precoDe": 260,
+      "precoPor": 174,
+      "preco_original": 260,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 260
+        },
+        {
+          "data": "2026-12-07",
+          "preco": 174
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81zu3-mkppkdfmuk8w8f",
+      "linkAfiliado": "https://s.shopee.com.br/2gDIMZHqsz",
+      "vendedor": "Sul_Capixaba",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T22:40:04.906Z",
+      "atualizadoEm": "2026-12-07T22:40:04.906Z",
+      "ativo": true,
+      "notificadoEm": "2026-12-07T22:40:05.270Z"
+    },
+    {
+      "id": "SHOPEE-23998289187",
+      "loja": "shopee",
+      "titulo": "Computador Gamer Intel Core I5 8gb Ram SSD 120GB Gamer GT 210 + Monitor 15\"",
+      "precoDe": 0,
+      "precoPor": 1322.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 1322.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md692wsu81dt58",
+      "linkAfiliado": "https://s.shopee.com.br/3B9YxUFws6",
+      "vendedor": "Varejao Informatica",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T22:40:04.906Z",
+      "atualizadoEm": "2026-12-07T22:40:04.906Z",
+      "notificadoEm": "2026-12-07T22:40:05.270Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-20297464007",
+      "loja": "shopee",
+      "titulo": "Notebook VAIO FE16 AMD Ryzen 7 5825U, Linux, 8GB RAM 256GB M.2 NVMe 16\" IPS - Cinza Grafite fe 16",
+      "precoDe": 0,
+      "precoPor": 3477.18,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 3477.18
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81zup-mkv2xqtnpf5ue9",
+      "linkAfiliado": "https://s.shopee.com.br/30q8lBGaD5",
+      "vendedor": "Positivo Tecnologia",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T22:40:04.906Z",
+      "atualizadoEm": "2026-12-07T22:40:04.906Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58220337424",
+      "loja": "shopee",
+      "titulo": "Notebook Lenovo IdeaPad Slim 3 AMD Ryzen 5 7535HS, 8GB, SSD 512GB, 15.3\" WUXGA 1920x1200, Linux - 83MMS00300",
+      "precoDe": 0,
+      "precoPor": 4528.24,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 4528.24
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-mu98c23dumtga9",
+      "linkAfiliado": "https://s.shopee.com.br/3VmPM6EgCC",
+      "vendedor": "Kabum",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T22:40:04.906Z",
+      "atualizadoEm": "2026-12-07T22:40:04.906Z",
       "ativo": true
     },
     {
@@ -305,12 +395,16 @@
       "loja": "shopee",
       "titulo": "Cabo Usb 3.0 Para Sata Leitor Hd Ssd 2.5' Preto Premium",
       "precoDe": 0,
-      "precoPor": 21.99,
+      "precoPor": 26.9,
       "preco_original": 0,
       "historico_precos": [
         {
           "data": "2026-12-07",
           "preco": 21.99
+        },
+        {
+          "data": "2026-12-07",
+          "preco": 26.9
         }
       ],
       "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgbgrthkxoufba",
@@ -318,29 +412,8 @@
       "vendedor": "TG HOME SHOP",
       "categoria": "INFORMATICA",
       "adicionadoEm": "2026-12-07T18:40:04.486Z",
-      "atualizadoEm": "2026-12-07T18:40:04.486Z",
+      "atualizadoEm": "2026-12-07T22:40:04.906Z",
       "notificadoEm": "2026-12-07T18:40:04.833Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22597756226",
-      "loja": "shopee",
-      "titulo": "SSD 128GB 256GB 480GB 512GB 1TB Original Com Windows e Office",
-      "precoDe": 0,
-      "precoPor": 260,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 260
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81zu3-mkppkdfmuk8w8f",
-      "linkAfiliado": "https://s.shopee.com.br/2gDIMZHqsz",
-      "vendedor": "Sul_Capixaba",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-07T18:40:04.486Z",
-      "atualizadoEm": "2026-12-07T18:40:04.486Z",
       "ativo": true
     },
     {
@@ -1676,71 +1749,6 @@
       "categoria": "CELULARES",
       "adicionadoEm": "2026-12-07T06:20:03.734Z",
       "atualizadoEm": "2026-12-07T06:20:03.734Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58259749592",
-      "loja": "shopee",
-      "titulo": "Kit Carregador 67W Turbo + Cabo Tipo-C Carga Rápida Universal Xiaomi Redmi Note E Poco X7 Android",
-      "precoDe": 0,
-      "precoPor": 29.51,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 29.51
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-mr8vmek85csha1",
-      "linkAfiliado": "https://s.shopee.com.br/5VXTBRQiyc",
-      "vendedor": "Reis Empire",
-      "categoria": "CELULARES",
-      "adicionadoEm": "2026-12-07T06:20:03.734Z",
-      "atualizadoEm": "2026-12-07T06:20:03.734Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58263335250",
-      "loja": "shopee",
-      "titulo": "Carregador Turbo 20w Compatível iPhone + Cabo Lightning",
-      "precoDe": 0,
-      "precoPor": 26.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 26.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lw-mqx4vub9getg4c",
-      "linkAfiliado": "https://s.shopee.com.br/5LE2z8RMJb",
-      "vendedor": "JXZL CELL",
-      "categoria": "CELULARES",
-      "adicionadoEm": "2026-12-07T06:20:03.734Z",
-      "atualizadoEm": "2026-12-07T06:20:03.734Z",
-      "notificadoEm": "2026-12-07T06:20:04.144Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58254930910",
-      "loja": "shopee",
-      "titulo": "Kit 400 Toalhas Umedecidas Chameguinho Baby Lenço Umedecido para Bebê Higiene Infantil",
-      "precoDe": 0,
-      "precoPor": 29.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 29.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-msihol3qbu9z7c",
-      "linkAfiliado": "https://s.shopee.com.br/5LE3EFENbn",
-      "vendedor": "Kittes Store",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T06:00:02.496Z",
-      "atualizadoEm": "2026-12-07T06:00:02.496Z",
-      "notificadoEm": "2026-12-07T06:00:02.885Z",
       "ativo": true
     }
   ]
