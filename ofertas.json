@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T11:00:04.720Z"
+    "atualizadoEm": "2026-12-07T11:40:05.727Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,71 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-20397811642",
+      "loja": "shopee",
+      "titulo": "Cheirinho Para Carro Aromatizador Ar Condicionado Perfume Aroma Purificador de Ar",
+      "precoDe": 0,
+      "precoPor": 16.79,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 16.79
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m05ptzgp3o3h63",
+      "linkAfiliado": "https://s.shopee.com.br/3qPFYM1efZ",
+      "vendedor": "CARPEI ACESSORIO LTDA",
+      "categoria": "BELEZA",
+      "adicionadoEm": "2026-12-07T11:40:05.081Z",
+      "atualizadoEm": "2026-12-07T11:40:05.081Z",
+      "notificadoEm": "2026-12-07T11:40:05.727Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58206930308",
+      "loja": "shopee",
+      "titulo": "ESSÊNCIAS 20ML + UMIDIFICADOR | AROMAS PARA CASA | PERFUME AMBIENTE",
+      "precoDe": 0,
+      "precoPor": 29.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 29.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mo6vrynq8i6a41",
+      "linkAfiliado": "https://s.shopee.com.br/3LSyxR3YgU",
+      "vendedor": "essenza florence",
+      "categoria": "BELEZA",
+      "adicionadoEm": "2026-12-07T11:40:05.081Z",
+      "atualizadoEm": "2026-12-07T11:40:05.081Z",
+      "notificadoEm": "2026-12-07T11:40:05.727Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-44464548182",
+      "loja": "shopee",
+      "titulo": "Body Splash Corporal Cheiro de Rica N2 Kokeshi 200ml Floral Fresco Frutado",
+      "precoDe": 0,
+      "precoPor": 32.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 32.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mtquf9epl34371",
+      "linkAfiliado": "https://s.shopee.com.br/3VmP9k2vLX",
+      "vendedor": "KOKESHI OFICIAL",
+      "categoria": "BELEZA",
+      "adicionadoEm": "2026-12-07T11:40:05.081Z",
+      "atualizadoEm": "2026-12-07T11:40:05.081Z",
       "ativo": true
     },
     {
@@ -1661,71 +1726,6 @@
       "linkAfiliado": "https://s.shopee.com.br/2gDHadCrTC",
       "adicionadoEm": "2026-12-06T21:31:22.582Z",
       "atualizadoEm": "2026-12-06T21:31:22.582Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23993656013",
-      "loja": "shopee",
-      "titulo": "Oferta! Kit Espelhos Acrílico formato Hexágono - Achadinhos da Shopee",
-      "precoDe": 0,
-      "precoPor": 13.8,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-06",
-          "preco": 13.8
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj8qs2wz3cauff",
-      "linkAfiliado": "https://s.shopee.com.br/8KreT9dI9b",
-      "vendedor": "Ecolaser Ecommerce",
-      "categoria": "ACHADINHOS",
-      "adicionadoEm": "2026-12-06T21:00:04.609Z",
-      "atualizadoEm": "2026-12-06T21:00:04.609Z",
-      "notificadoEm": "2026-12-06T21:00:04.999Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23093949038",
-      "loja": "shopee",
-      "titulo": "KIT 10 UN ESPELHO ADS ACRILICO DECORATIVO COM COLA QUADRADO PRATA OU DOURADO P TAMANHOS 1CM A 8CM achadinhos da shopee .",
-      "precoDe": 0,
-      "precoPor": 13.3,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-06",
-          "preco": 13.3
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m89pg4nq9e6pef",
-      "linkAfiliado": "https://s.shopee.com.br/8pnv44bO8i",
-      "vendedor": "YELLOW LASER 3",
-      "categoria": "ACHADINHOS",
-      "adicionadoEm": "2026-12-06T21:00:04.609Z",
-      "atualizadoEm": "2026-12-06T21:00:04.609Z",
-      "notificadoEm": "2026-12-06T21:00:04.999Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22192825762",
-      "loja": "shopee",
-      "titulo": "Kit 10 Espelhos Decorativos Em Acrílico Em Formato De Hexágono 12x10cm Top&Casa Flexível Ecológico",
-      "precoDe": 0,
-      "precoPor": 19.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-06",
-          "preco": 19.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me5qca5qgmip9a",
-      "linkAfiliado": "https://s.shopee.com.br/8fUUrlc1Th",
-      "vendedor": "Ecolume",
-      "categoria": "ACHADINHOS",
-      "adicionadoEm": "2026-12-06T21:00:04.609Z",
-      "atualizadoEm": "2026-12-06T21:00:04.609Z",
       "ativo": true
     }
   ]
