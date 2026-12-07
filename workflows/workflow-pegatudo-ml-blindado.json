@@ -9,7 +9,7 @@
           "interval": [
             {
               "field": "cronExpression",
-              "expression": "0,20,40 * * * *"
+              "expression": "0,30 * * * *"
             }
           ]
         }
@@ -48,7 +48,7 @@
             {
               "id": "a006",
               "name": "WHATSAPP_DESTINO",
-              "value": "={{ (typeof $vars !== 'undefined' && $vars.WHATSAPP_DESTINO) ? $vars.WHATSAPP_DESTINO : 'PREENCHER_NUMERO_OU_JID' }}",
+              "value": "120363385731234567@g.us",
               "type": "string"
             },
             {
