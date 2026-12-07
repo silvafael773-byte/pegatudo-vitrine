@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T07:00:03.491Z"
+    "atualizadoEm": "2026-12-07T07:20:04.010Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,71 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58219769155",
+      "loja": "shopee",
+      "titulo": "Mouse Recarregável Sem Fio 2.4GHz USB com Nano Receptor – Ultra Slim e Ergonômico",
+      "precoDe": 0,
+      "precoPor": 17.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 17.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mu0peq09y1ab51",
+      "linkAfiliado": "https://s.shopee.com.br/7pvO1qlJ6f",
+      "vendedor": "Ultra LULU",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T07:20:03.717Z",
+      "atualizadoEm": "2026-12-07T07:20:03.717Z",
+      "notificadoEm": "2026-12-07T07:20:04.010Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-21797411616",
+      "loja": "shopee",
+      "titulo": "Kit Teclado e Mouse Sem Fio Bluetooth Colorido Macaron Para PC iPad Tablet Notebook",
+      "precoDe": 0,
+      "precoPor": 42.66,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 42.66
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98q-lm6cuz4t24ob4a",
+      "linkAfiliado": "https://s.shopee.com.br/7Kz7QvnD7a",
+      "vendedor": "NEZHA SHOP",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T07:20:03.717Z",
+      "atualizadoEm": "2026-12-07T07:20:03.717Z",
+      "notificadoEm": "2026-12-07T07:20:04.010Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22494557125",
+      "loja": "shopee",
+      "titulo": "Kit Teclado e Mouse Sem Fio Bluetooth Ultrafino Portátil Recarregável Celular Notebook Computador",
+      "precoDe": 0,
+      "precoPor": 44.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 44.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mmrvjyqa1og72d",
+      "linkAfiliado": "https://s.shopee.com.br/7VIXdEmZmd",
+      "vendedor": "VELORA OFC",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T07:20:03.717Z",
+      "atualizadoEm": "2026-12-07T07:20:03.717Z",
       "ativo": true
     },
     {
