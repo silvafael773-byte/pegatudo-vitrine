@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T08:40:02.791Z"
+    "atualizadoEm": "2026-12-07T09:00:02.262Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,71 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23299009693",
+      "loja": "shopee",
+      "titulo": "Aparador Buffet Cantinho Do Café Decorativo Pés Em Madeira Elegante 2 Portas Achadinho Decorações",
+      "precoDe": 0,
+      "precoPor": 329.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 329.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mnekktotzy103f",
+      "linkAfiliado": "https://s.shopee.com.br/AAJIeWWJR6",
+      "vendedor": "Achadinhos Das Decorações",
+      "categoria": "ACHADINHOS",
+      "adicionadoEm": "2026-12-07T09:00:01.752Z",
+      "atualizadoEm": "2026-12-07T09:00:01.752Z",
+      "notificadoEm": "2026-12-07T09:00:02.262Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23194185885",
+      "loja": "shopee",
+      "titulo": "Arandela de Parede Preta com Lente Verde 3 Frisos Bivolt Interna e Externa com Lâmpada LED G9 5 W Inclusa",
+      "precoDe": 0,
+      "precoPor": 37.47,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 37.47
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mvuk244tu5fk34",
+      "linkAfiliado": "https://s.shopee.com.br/9zzsSDWwm5",
+      "vendedor": "TeodoroDecor",
+      "categoria": "ACHADINHOS",
+      "adicionadoEm": "2026-12-07T09:00:01.752Z",
+      "atualizadoEm": "2026-12-07T09:00:01.752Z",
+      "notificadoEm": "2026-12-07T09:00:02.262Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-20597732782",
+      "loja": "shopee",
+      "titulo": "Aparador Buffet Retrô Cantinho Do Café Lívia 3 Portas Prateleira Organizadora Prático Achadinho",
+      "precoDe": 0,
+      "precoPor": 268.33,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 268.33
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mwa3j1k7gu8048",
+      "linkAfiliado": "https://s.shopee.com.br/AUw938V2lC",
+      "vendedor": "Lojas GB2 Móveis",
+      "categoria": "ACHADINHOS",
+      "adicionadoEm": "2026-12-07T09:00:01.752Z",
+      "atualizadoEm": "2026-12-07T09:00:01.752Z",
       "ativo": true
     },
     {
@@ -1669,71 +1734,6 @@
       "adicionadoEm": "2026-12-06T18:20:20.357Z",
       "atualizadoEm": "2026-12-06T18:20:20.357Z",
       "notificadoEm": "2026-12-06T18:20:20.658Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23798855636",
-      "loja": "shopee",
-      "titulo": "Fone de Ouvido TWS Sem Fio Intra-Auricular Bluetooth 5.0 Bateria Longa Estéreo HD",
-      "precoDe": 0,
-      "precoPor": 20.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-06",
-          "preco": 20.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82626-mj6phdnol9moe1",
-      "linkAfiliado": "https://s.shopee.com.br/1LhtvXkHQs",
-      "vendedor": "anjgg.eletrônico",
-      "categoria": "ELETRONICOS",
-      "adicionadoEm": "2026-12-06T18:20:20.357Z",
-      "atualizadoEm": "2026-12-06T18:20:20.357Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22494456015",
-      "loja": "shopee",
-      "titulo": "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Casual Esportivo",
-      "precoDe": 0,
-      "precoPor": 24.87,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-06",
-          "preco": 24.87
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
-      "linkAfiliado": "https://s.shopee.com.br/2VtrJgfq41",
-      "vendedor": "TOP LOJA ELETRONICO",
-      "categoria": "ELETRONICOS",
-      "adicionadoEm": "2026-12-06T17:54:27.867Z",
-      "atualizadoEm": "2026-12-06T17:54:27.867Z",
-      "notificadoEm": "2026-12-06T17:54:28.192Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58214853079",
-      "loja": "shopee",
-      "titulo": "Fone De Ouvido Sem Fio M10 TWS Bluetooth 5.3 display Led Touch",
-      "precoDe": 0,
-      "precoPor": 18.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-06",
-          "preco": 18.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258z-mr0fi8bhfthid6",
-      "linkAfiliado": "https://s.shopee.com.br/20xailhk4w",
-      "vendedor": "DKVariedadesBrasil",
-      "categoria": "ELETRONICOS",
-      "adicionadoEm": "2026-12-06T17:54:27.867Z",
-      "atualizadoEm": "2026-12-06T17:54:27.867Z",
-      "notificadoEm": "2026-12-06T17:54:28.192Z",
       "ativo": true
     }
   ]
