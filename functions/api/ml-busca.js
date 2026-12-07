@@ -2,35 +2,65 @@
   const url = new URL(context.request.url);
   const q = url.searchParams.get("q") || "ofertas";
 
-  const headers = {
+  const ogHeaders = {
     "User-Agent": "Mozilla/5.0 (compatible; WhatsApp/2.23.20.0; +http://www.whatsapp.com/faq/pt/android/28000012)",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "pt-BR,pt;q=0.9"
   };
 
   try {
-    // 1. Descobre URLs reais de produtos ML indexados via Bing / DuckDuckGo
-    const searchUrls = [
-      `https://www.bing.com/search?q=${encodeURIComponent("site:produto.mercadolivre.com.br " + q)}`,
-      `https://html.duckduckgo.com/html/?q=${encodeURIComponent("site:produto.mercadolivre.com.br " + q)}`
-    ];
-
     let mlbIds = [];
-    for (const sUrl of searchUrls) {
-      if (mlbIds.length >= 5) break;
+
+    // 1. Descobre IDs via Google News RSS (aberto, XML limpo, nunca bloqueia Cloudflare)
+    try {
+      const rssUrl = `https://news.google.com/rss/search?q=${encodeURIComponent("site:mercadolivre.com.br " + q)}&hl=pt-BR&gl=BR&ceid=BR:pt-419`;
+      const rssRes = await fetch(rssUrl, { headers: { "User-Agent": "Mozilla/5.0" } });
+      const rssXml = await rssRes.text();
+      const foundRss = [...rssXml.matchAll(/MLB-?(\d{7,14})/gi)].map(m => m[1]);
+      mlbIds.push(...foundRss);
+    } catch (e) {}
+
+    // 2. Descobre IDs via API aberta de Highlights / Mais Vendidos por categoria do ML (sem OAuth)
+    const categoriasML = ["MLB1051", "MLB1648", "MLB5726", "MLB1000", "MLB1276", "MLB1430", "MLB1574", "MLB1144"];
+    const catAleatoria = categoriasML[Math.floor(Math.random() * categoriasML.length)];
+    try {
+      const hiRes = await fetch(`https://api.mercadolibre.com/highlights/MLB/category/${catAleatoria}`, {
+        headers: { "User-Agent": "Mozilla/5.0", "Accept": "application/json" }
+      });
+      if (hiRes.ok) {
+        const hiData = await hiRes.json();
+        const content = Array.isArray(hiData?.content) ? hiData.content : [];
+        for (const entry of content) {
+          if (entry?.id && /^MLB\d+$/i.test(entry.id)) {
+            mlbIds.push(entry.id.replace(/\D/g, ""));
+          }
+        }
+      }
+    } catch (e) {}
+
+    // 3. Descobre IDs via Sitemap publico de produtos do Mercado Livre Brasil
+    if (mlbIds.length < 5) {
       try {
-        const res = await fetch(sUrl, { headers });
-        const html = await res.text();
-        const found = [...html.matchAll(/MLB-?(\d{7,14})/gi)].map(m => m[1]);
-        mlbIds = [...new Set([...mlbIds, ...found])];
+        const smRes = await fetch("https://www.mercadolivre.com.br/sitemap.xml", { headers: ogHeaders });
+        const smXml = await smRes.text();
+        const subSitemaps = [...smXml.matchAll(/<loc>([^<]+products[^<]+\.xml[^<]*)<\/loc>/gi)].map(m => m[1]);
+        if (subSitemaps.length > 0) {
+          const pickSm = subSitemaps[Math.floor(Math.random() * Math.min(subSitemaps.length, 10))];
+          const subRes = await fetch(pickSm, { headers: ogHeaders });
+          const subXml = await subRes.text();
+          const foundSm = [...subXml.matchAll(/MLB-?(\d{7,14})/gi)].map(m => m[1]);
+          mlbIds.push(...foundSm);
+        }
       } catch (e) {}
     }
 
-    // 2. Abre o produto como preview do WhatsApp (leitura de OpenGraph liberada pelo ML)
-    const shuffled = mlbIds.slice(0, 15).sort(() => Math.random() - 0.5);
-    for (const digits of shuffled.slice(0, 6)) {
+    mlbIds = [...new Set(mlbIds)];
+
+    // 4. Abre a pagina do produto como preview do WhatsApp e extrai OpenGraph
+    const shuffled = mlbIds.slice(0, 25).sort(() => Math.random() - 0.5);
+    for (const digits of shuffled.slice(0, 8)) {
       const prodUrl = `https://produto.mercadolivre.com.br/MLB-${digits}`;
-      const pRes = await fetch(prodUrl, { headers });
+      const pRes = await fetch(prodUrl, { headers: ogHeaders });
       if (!pRes.ok) continue;
       const pHtml = await pRes.text();
       if (/pausada|pausado|sem estoque|verify\/traffic/i.test(pHtml)) continue;
@@ -53,7 +83,7 @@
       if (titulo && preco > 0 && ogImg) {
         return Response.json({
           ok: true,
-          source: "opengraph",
+          source: "sitemap_og",
           item: {
             id: `ML-${digits}`,
             titulo,
