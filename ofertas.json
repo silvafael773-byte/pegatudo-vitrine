@@ -8,6 +8,7 @@
   },
   "ofertas": [
     {
+<<<<<<< Updated upstream
       "id": "ML-3665899621",
       "loja": "mercadolivre",
       "categoria": "CASA",
@@ -50,6 +51,8 @@
       "ativo": true
     },
     {
+=======
+>>>>>>> Stashed changes
       "id": "AMAZON-1796591945896",
       "loja": "amazon",
       "categoria": "ELETRONICOS",
