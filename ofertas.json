@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T00:40:05.595Z"
+    "atualizadoEm": "2026-12-07T01:00:03.458Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,71 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23994207032",
+      "loja": "shopee",
+      "titulo": "Aparador Buffet Sala De Estar Retrô Decoração Cantinho Do Café Prateleira Luana 2 Portas Achadinho",
+      "precoDe": 0,
+      "precoPor": 329.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 329.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mvnjkhkm7g8wc9",
+      "linkAfiliado": "https://s.shopee.com.br/9AQlSga7So",
+      "vendedor": "Lojas GB2 Móveis",
+      "categoria": "ACHADINHOS",
+      "adicionadoEm": "2026-12-07T01:00:03.141Z",
+      "atualizadoEm": "2026-12-07T01:00:03.141Z",
+      "notificadoEm": "2026-12-07T01:00:03.458Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23493398563",
+      "loja": "shopee",
+      "titulo": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
+      "precoDe": 0,
+      "precoPor": 22.16,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 22.16
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
+      "linkAfiliado": "https://s.shopee.com.br/907LGNaknn",
+      "vendedor": "YELLOW LASER 3",
+      "categoria": "ACHADINHOS",
+      "adicionadoEm": "2026-12-07T01:00:03.141Z",
+      "atualizadoEm": "2026-12-07T01:00:03.141Z",
+      "notificadoEm": "2026-12-07T01:00:03.458Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58207206435",
+      "loja": "shopee",
+      "titulo": "Mesa Bistrô Alta MDF Aço Bar Cozinha Balcão Lanchonete Area Gourmet Achadinho",
+      "precoDe": 0,
+      "precoPor": 162,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 162
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mm08d5mopnnr5e",
+      "linkAfiliado": "https://s.shopee.com.br/9V3brIYqmu",
+      "vendedor": "VINICIUS MAGAZINE",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-07T01:00:03.141Z",
+      "atualizadoEm": "2026-12-07T01:00:03.141Z",
       "ativo": true
     },
     {
