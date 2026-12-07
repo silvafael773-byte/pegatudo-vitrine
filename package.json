@@ -5,6 +5,12 @@
   "description": "Vitrine automática PegaTudo Ofertas",
   "scripts": {
     "sitemap": "node scripts/generate-sitemap.mjs",
-    "build": "node scripts/generate-sitemap.mjs"
+    "build": "node scripts/generate-sitemap.mjs",
+    "story-card": "node scripts/generate-story-card.mjs",
+    "validate:workflows": "node scripts/validate-workflows.mjs",
+    "test": "node --test scripts/*.test.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
   }
 }

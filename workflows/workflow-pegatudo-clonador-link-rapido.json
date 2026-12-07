@@ -1,0 +1,690 @@
+{
+  "name": "PegaTudo - Clonador e Cola o Link",
+  "nodes": [
+    {
+      "id": "788f6070-46db-4954-a8d0-4f2f2540056c",
+      "name": "Webhook Evolution API",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        -900,
+        -180
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "pegatudo-clonador-evolution",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "webhookId": "b9eefe6f-33d6-4a64-b407-238a9b2b1d3b"
+    },
+    {
+      "id": "c38a0ba8-e57e-42ab-b81d-884c6e52041a",
+      "name": "Telegram Trigger",
+      "type": "n8n-nodes-base.telegramTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        -900,
+        100
+      ],
+      "parameters": {
+        "updates": [
+          "message",
+          "channel_post"
+        ],
+        "additionalFields": {}
+      }
+    },
+    {
+      "id": "dcd842e0-d9d1-4050-8754-0110d049b3f8",
+      "name": "Normalizar entrada e autorizar origem",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -620,
+        -40
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const inputs = $input.all();\nconst vars = typeof $vars === 'undefined' ? {} : $vars;\nconst splitIds = (value) => String(value || '').split(',').map((part) => part.trim()).filter(Boolean);\nconst waGroups = new Set(splitIds(vars.MONITORED_WHATSAPP_GROUPS));\nconst tgChats = new Set(splitIds(vars.MONITORED_TELEGRAM_CHAT_IDS));\nconst adminPhone = String(vars.ADMIN_PHONE_E164 || '').replace(/\\D/g, '');\nconst adminTelegramId = String(vars.ADMIN_TELEGRAM_USER_ID || '').trim();\nconst linksPattern = /https?:\\/\\/[^\\s<>()\\[\\]\"']+/gi;\nconst allowedHosts = ['shopee.com', 'shopee.com.br', 'mercadolivre.com', 'mercadolivre.com.br', 'meli.la', 'amazon.com', 'amazon.com.br', 'amzn.to', 'a.co'];\nfunction marketplaceFor(rawUrl) {\n  let parsed;\n  try { parsed = new URL(rawUrl); } catch { return ''; }\n  if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return '';\n  const host = parsed.hostname.toLowerCase();\n  if (!allowedHosts.some((domain) => host === domain || host.endsWith('.' + domain))) return '';\n  if (host.includes('shopee')) return 'shopee';\n  if (host.includes('mercadolivre') || host === 'meli.la') return 'mercadolivre';\n  if (host.includes('amazon') || host === 'amzn.to' || host === 'a.co') return 'amazon';\n  return '';\n}\nconst output = [];\nfor (const input of inputs) {\n  const root = input.json || {};\n  const event = root.body && typeof root.body === 'object' ? root.body : root;\n  const telegramMessage = event.message || event.channel_post || event.edited_message || event.edited_channel_post;\n  let source, text, chatId, senderId, isPrivate, isGroup, isFromMe;\n  if (telegramMessage) {\n    source = 'telegram';\n    text = String(telegramMessage.text || telegramMessage.caption || '');\n    chatId = String(telegramMessage.chat?.id || '');\n    senderId = String(telegramMessage.from?.id || '');\n    isPrivate = telegramMessage.chat?.type === 'private';\n    isGroup = !isPrivate;\n    isFromMe = false;\n  } else {\n    const data = event.data || event;\n    const key = data.key || {};\n    const message = data.message || {};\n    source = 'evolution';\n    text = String(message.conversation || message.extendedTextMessage?.text || message.imageMessage?.caption || message.videoMessage?.caption || data.text || '');\n    chatId = String(key.remoteJid || data.remoteJid || '');\n    senderId = String(key.participant || data.participant || chatId).split('@')[0].replace(/\\D/g, '');\n    isGroup = chatId.endsWith('@g.us');\n    isPrivate = !isGroup;\n    isFromMe = Boolean(key.fromMe || data.fromMe);\n  }\n  if (!text || isFromMe) continue;\n  const isAdmin = source === 'telegram'\n    ? Boolean(adminTelegramId) && senderId === adminTelegramId\n    : Boolean(adminPhone) && senderId.replace(/\\D/g, '') === adminPhone;\n  const authorized = source === 'telegram'\n    ? (tgChats.has(chatId) || (isPrivate && isAdmin))\n    : (isGroup ? waGroups.has(chatId) : isAdmin);\n  if (!authorized) continue;\n  for (const match of text.matchAll(linksPattern)) {\n    const originalUrl = match[0].replace(/[.,!?;:]+$/, '');\n    const marketplace = marketplaceFor(originalUrl);\n    if (!marketplace) continue;\n    output.push({ json: { source, originalUrl, marketplace, chatId, senderId, receivedText: text.slice(0, 2000) } });\n  }\n}\nreturn output;"
+      }
+    },
+    {
+      "id": "fcaf9c9e-9334-4e3f-b18c-609a6dcff1a1",
+      "name": "H? links autorizados?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        -380,
+        -40
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.originalUrl }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "c84cf11d-aa2f-46d9-b3d9-1c354767a552",
+      "name": "Consultar produto e converter afiliado",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -140,
+        -40
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $vars.PEGATUDO_PRODUCT_ADAPTER_URL }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "x-api-key",
+              "value": "={{ $vars.PEGATUDO_PRODUCT_ADAPTER_TOKEN }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { url: $json.originalUrl, marketplace: $json.marketplace, locale: \"pt-BR\" } }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 20000
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 3000
+    },
+    {
+      "id": "5558abae-cb30-4c99-8562-357d0d7d9143",
+      "name": "Combinar detalhes do produto",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        100,
+        -40
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const responses = $input.all();\nconst sourceItems = $('Normalizar entrada e autorizar origem').all();\nif (responses.length !== sourceItems.length) throw new Error('A resposta do adaptador n?o corresponde ? quantidade de links recebidos.');\nreturn responses.map((item, index) => {\n  const body = item.json.body || item.json;\n  const product = body.product || body.item || body;\n  return { json: { ...sourceItems[index].json, product } };\n});"
+      }
+    },
+    {
+      "id": "a4cfcf06-8337-4b8a-80a4-fb8a67f6f726",
+      "name": "Reescrever copy com Gemini",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        360,
+        -40
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=' + $vars.GEMINI_API_KEY }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { contents: [{ parts: [{ text: \"Escreva uma copy curta, original e honesta em portugu?s brasileiro para divulgar esta oferta. N?o invente pre?o, estoque, desconto, avalia??o nem urg?ncia. Responda somente JSON v?lido no formato {\\\"copy\\\":\\\"texto\\\"}. Dados confirmados do produto: \" + JSON.stringify($json.product) }] }], generationConfig: { temperature: 0.7, responseMimeType: \"application/json\" } } }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 30000
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 3000
+    },
+    {
+      "id": "cc328d12-e0c7-4f93-97f0-e78b16b2952a",
+      "name": "Validar ofertas e agrupar",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        600,
+        -40
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const responses = $input.all();\nconst combined = $('Combinar detalhes do produto').all();\nif (responses.length !== combined.length) throw new Error('A resposta Gemini n?o corresponde ? quantidade de produtos.');\nconst now = new Date().toISOString();\nfunction https(value, field) {\n  let url;\n  try { url = new URL(String(value || '')); } catch { throw new Error('Adaptador sem URL v?lida para ' + field + '.'); }\n  if (url.protocol !== 'https:') throw new Error(field + ' precisa usar HTTPS.');\n  return url.toString();\n}\nconst offers = responses.map((response, index) => {\n  const source = combined[index].json;\n  const details = source.product || {};\n  let copyText = response.json.candidates?.[0]?.content?.parts?.map((part) => part.text || '').join('').trim() || '';\n  if (response.json.error) throw new Error('Gemini API: ' + (response.json.error.message || JSON.stringify(response.json.error)));\n  let copy;\n  try { copy = JSON.parse(copyText).copy; } catch { throw new Error('Gemini retornou copy fora do JSON esperado.'); }\n  const marketplace = source.marketplace;\n  const rawId = String(details.itemId || details.id || '').trim();\n  const title = String(details.title || details.productName || '').replace(/\\s+/g, ' ').trim();\n  const price = Number(details.price ?? details.precoPor ?? 0);\n  const originalPrice = Number(details.originalPrice ?? details.precoDe ?? 0);\n  const discountPercent = Number(details.discountPercent ?? (originalPrice > price && price > 0 ? Math.round((1 - price / originalPrice) * 100) : 0));\n  const salesCount = Number(details.salesCount ?? details.sales ?? 0);\n  const rating = Number(details.rating ?? details.ratingStar ?? 0);\n  const image = https(details.imageUrl || details.imagem, 'imagem');\n  const affiliateUrl = https(details.affiliateUrl || details.linkAfiliado, 'link afiliado');\n  if (!rawId || !title || (!Number.isFinite(price) && !String(details.coupon || '').trim()) || !String(copy || '').trim()) {\n    throw new Error('Adaptador/Gemini retornou dados obrigat?rios ausentes para ' + source.originalUrl + '.');\n  }\n  return {\n    id: marketplace.toUpperCase() + '-' + rawId,\n    loja: marketplace,\n    marketplace,\n    titulo: title,\n    copy: String(copy).trim(),\n    precoDe: originalPrice,\n    precoPor: price,\n    originalPrice,\n    discountPercent,\n    coupon: String(details.coupon || details.couponCode || '').trim(),\n    cupom: String(details.coupon || details.couponCode || '').trim(),\n    salesCount,\n    rating,\n    imagem: image,\n    linkAfiliado: affiliateUrl,\n    vendedor: String(details.seller || details.shopName || '').trim(),\n    categoria: String(details.category || 'OUTROS').trim(),\n    postedAt: now,\n    adicionadoEm: now,\n    atualizadoEm: now,\n    origemLink: source.originalUrl,\n    ativo: true,\n  };\n});\nreturn [{ json: { offers } }];"
+      }
+    },
+    {
+      "id": "37ff37b0-e366-4e02-90ba-11a672e70eed",
+      "name": "Ler ofertas.json e SHA do GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        840,
+        -40
+      ],
+      "parameters": {
+        "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json?ref=main",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 15000
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "id": "d4392c0e-158c-4976-8fc8-aa4a1b0b39ca",
+      "name": "Mesclar ofertas e preparar commit",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1080,
+        -40
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const remote = $input.first().json.body || $input.first().json;\nif (!remote.sha || !remote.content) throw new Error('GitHub n?o retornou SHA e conte?do de ofertas.json.');\nlet data;\ntry { data = JSON.parse(Buffer.from(remote.content, 'base64').toString('utf8')); }\ncatch (error) { throw new Error('N?o foi poss?vel ler ofertas.json do GitHub: ' + error.message); }\nif (!Array.isArray(data.ofertas)) throw new Error('ofertas.json precisa conter um array ofertas.');\nconst incoming = $('Validar ofertas e agrupar').first().json.offers;\nconst staticData = $getWorkflowStaticData('global');\nif (!staticData.linkQuickPostedAt || typeof staticData.linkQuickPostedAt !== 'object') staticData.linkQuickPostedAt = {};\nconst recent = staticData.linkQuickPostedAt;\nconst now = Date.now();\nconst cooldown = 7 * 24 * 60 * 60 * 1000;\nfor (const [key, timestamp] of Object.entries(recent)) if (!Number.isFinite(timestamp) || now - timestamp > cooldown) delete recent[key];\nlet changed = false;\nconst offersToNotify = [];\nfor (const offer of incoming) {\n  const index = data.ofertas.findIndex((entry) => String(entry?.id) === offer.id);\n  const previous = index >= 0 ? data.ofertas[index] : null;\n  const comparable = (entry) => JSON.stringify({\n    titulo: entry.titulo, precoPor: entry.precoPor, linkAfiliado: entry.linkAfiliado,\n    coupon: entry.coupon || entry.cupom || '', discountPercent: entry.discountPercent || 0,\n  });\n  const isChanged = !previous || comparable(previous) !== comparable(offer);\n  if (isChanged) {\n    const entry = { ...previous, ...offer, notificadoEm: previous?.notificadoEm || new Date(now).toISOString() };\n    if (index >= 0) data.ofertas[index] = entry; else data.ofertas.unshift(entry);\n    changed = true;\n  }\n  const lastPosted = Number(recent[offer.id] || Date.parse(previous?.notificadoEm || '') || 0);\n  if (isChanged && now - lastPosted >= cooldown) {\n    offersToNotify.push(offer);\n    recent[offer.id] = now;\n  }\n}\nif (changed) data.config = { ...(data.config || {}), atualizadoEm: new Date(now).toISOString() };\nreturn [{ json: {\n  sha: remote.sha,\n  shouldUpdate: changed,\n  contentBase64: changed ? Buffer.from(JSON.stringify(data, null, 2) + '\\n', 'utf8').toString('base64') : '',\n  offersToNotify,\n  commitMessage: 'feat(ofertas): atualiza ofertas recebidas por link r?pido',\n} }];"
+      }
+    },
+    {
+      "id": "78bd882a-9772-45d3-a61e-a42c2534c37e",
+      "name": "H? altera??es para publicar?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1320,
+        -40
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.shouldUpdate }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "9db1654d-deaa-453d-84fc-a3c5265252b8",
+      "name": "Atualizar ofertas.json no GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1560,
+        -120
+      ],
+      "parameters": {
+        "method": "PUT",
+        "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { message: $('Mesclar ofertas e preparar commit').first().json.commitMessage, content: $('Mesclar ofertas e preparar commit').first().json.contentBase64, sha: $('Mesclar ofertas e preparar commit').first().json.sha, branch: 'main' } }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 15000
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "id": "6317b947-7df3-4e63-937e-fd6bcc398fcb",
+      "name": "Criar fila cadenciada",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1800,
+        -120
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const offers = $('Mesclar ofertas e preparar commit').first().json.offersToNotify || [];\nconst site = 'https://pegatudo-vitrine.pages.dev';\nconst waTarget = String($vars.WHATSAPP_DESTINO || '').trim();\nif (!waTarget) throw new Error('Configure WHATSAPP_DESTINO nas vari?veis do n8n.');\nconst queue = [];\nfor (const offer of offers) {\n  const idEnc = encodeURIComponent(String(offer.id));\n  const whatsappUrl = site + '/go?id=' + idEnc + '&src=whatsapp';\n  const telegramUrl = site + '/go?id=' + idEnc + '&src=telegram';\n  const price = Number(offer.precoPor || 0);\n  const priceLine = price > 0 ? '?? Por ' + price.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }) : '';\n  const couponLine = offer.coupon ? '??? Cupom: ' + offer.coupon : '';\n  const copy = String(offer.copy || offer.titulo);\n  queue.push({ json: { channel: 'whatsapp', offerId: offer.id, message: [copy, priceLine, couponLine, '?? Comprar: ' + whatsappUrl].filter(Boolean).join('\\n'), directUrl: whatsappUrl } });\n  queue.push({ json: { channel: 'telegram', offerId: offer.id, message: [copy, priceLine, couponLine, '?? Comprar: ' + telegramUrl].filter(Boolean).join('\\n'), directUrl: telegramUrl } });\n}\nreturn queue;"
+      }
+    },
+    {
+      "id": "8b96f3f4-4a13-4b5d-9439-4e02d85d0e2b",
+      "name": "Loop da fila (1 por vez)",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        2040,
+        -120
+      ],
+      "parameters": {
+        "batchSize": 1,
+        "options": {}
+      }
+    },
+    {
+      "id": "b6ac644a-31b5-4fae-b32f-c57dff8262a5",
+      "name": "Intervalo entre disparos (3 s)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        2280,
+        -120
+      ],
+      "parameters": {
+        "amount": 3,
+        "unit": "seconds"
+      }
+    },
+    {
+      "id": "a4d1bff3-6349-4fb2-a5cf-181851daf2db",
+      "name": "Canal WhatsApp?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2520,
+        -120
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.channel }}",
+              "rightValue": "whatsapp",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "1e421f2b-50e9-42e0-b605-1db15f15538f",
+      "name": "Enviar WhatsApp via Evolution",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2760,
+        -220
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $vars.EVOLUTION_API_URL.replace(/\\/$/, '') + '/message/sendText/' + encodeURIComponent($vars.EVOLUTION_INSTANCE) }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "apikey",
+              "value": "={{ $vars.EVOLUTION_API_KEY }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { number: $vars.WHATSAPP_DESTINO, text: $json.message, delay: 1200, linkPreview: true } }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 15000
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "id": "9e21855d-702c-44a3-9e92-fe23335f1306",
+      "name": "Enviar Telegram @pegatudo_ofertas",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2760,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ 'https://api.telegram.org/bot' + $vars.TELEGRAM_BOT_TOKEN + '/sendMessage' }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { chat_id: \"@pegatudo_ofertas\", text: $json.message, reply_markup: { inline_keyboard: [[{ text: \"?? Comprar\", url: $json.directUrl }]] } } }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 15000
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    }
+  ],
+  "connections": {
+    "Webhook Evolution API": {
+      "main": [
+        [
+          {
+            "node": "Normalizar entrada e autorizar origem",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Telegram Trigger": {
+      "main": [
+        [
+          {
+            "node": "Normalizar entrada e autorizar origem",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalizar entrada e autorizar origem": {
+      "main": [
+        [
+          {
+            "node": "H? links autorizados?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "H? links autorizados?": {
+      "main": [
+        [
+          {
+            "node": "Consultar produto e converter afiliado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Consultar produto e converter afiliado": {
+      "main": [
+        [
+          {
+            "node": "Combinar detalhes do produto",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Combinar detalhes do produto": {
+      "main": [
+        [
+          {
+            "node": "Reescrever copy com Gemini",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Reescrever copy com Gemini": {
+      "main": [
+        [
+          {
+            "node": "Validar ofertas e agrupar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validar ofertas e agrupar": {
+      "main": [
+        [
+          {
+            "node": "Ler ofertas.json e SHA do GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ler ofertas.json e SHA do GitHub": {
+      "main": [
+        [
+          {
+            "node": "Mesclar ofertas e preparar commit",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mesclar ofertas e preparar commit": {
+      "main": [
+        [
+          {
+            "node": "H? altera??es para publicar?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "H? altera??es para publicar?": {
+      "main": [
+        [
+          {
+            "node": "Atualizar ofertas.json no GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Atualizar ofertas.json no GitHub": {
+      "main": [
+        [
+          {
+            "node": "Criar fila cadenciada",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Criar fila cadenciada": {
+      "main": [
+        [
+          {
+            "node": "Loop da fila (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop da fila (1 por vez)": {
+      "main": [
+        [
+          {
+            "node": "Intervalo entre disparos (3 s)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Intervalo entre disparos (3 s)": {
+      "main": [
+        [
+          {
+            "node": "Canal WhatsApp?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Canal WhatsApp?": {
+      "main": [
+        [
+          {
+            "node": "Enviar WhatsApp via Evolution",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Enviar Telegram @pegatudo_ofertas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enviar WhatsApp via Evolution": {
+      "main": [
+        [
+          {
+            "node": "Loop da fila (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enviar Telegram @pegatudo_ofertas": {
+      "main": [
+        [
+          {
+            "node": "Loop da fila (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "a836717f-8cf0-44b8-848d-09a28c3c2ce0",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

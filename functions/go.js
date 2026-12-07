@@ -10,7 +10,9 @@ function isValidHttpUrl(url) {
 export async function onRequestGet(context) {
   const url = new URL(context.request.url);
   const ofertaId = (url.searchParams.get('id') || '').trim();
-  const origem = (url.searchParams.get('src') || 'grade').trim();
+  const requestedSource = (url.searchParams.get('src') || 'vitrine').trim();
+  const allowedSources = new Set(['vitrine', 'whatsapp', 'telegram', 'stories']);
+  const origem = allowedSources.has(requestedSource) ? requestedSource : 'vitrine';
 
   if (!ofertaId) {
     return Response.redirect(FALLBACK_URL, 302);

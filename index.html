@@ -1647,6 +1647,7 @@
         <select id="sort-select" class="sort-select">
           <option value="recent">Mais Recentes</option>
           <option value="discount">Maior Desconto (%)</option>
+          <option value="sales">Mais Vendidos</option>
           <option value="price_asc">Menor Preço</option>
         </select>
       </div>
@@ -1872,6 +1873,47 @@
       'MAGALU': 'dot-magalu',
     };
 
+    const PRIMARY_MARKETPLACES = [
+      { key: 'shopee', label: 'Shopee', dot: 'dot-shopee' },
+      { key: 'mercadolivre', label: 'Mercado Livre', dot: 'dot-ml' },
+      { key: 'amazon', label: 'Amazon', dot: 'dot-amazon' },
+    ];
+
+    function getMarketplaceKey(itemOrName) {
+      const value = typeof itemOrName === 'object' && itemOrName !== null
+        ? (itemOrName.marketplace || itemOrName.loja || '')
+        : itemOrName;
+      const key = String(value || '').trim().toLowerCase().replace(/[\s_-]+/g, '');
+      if (key === 'mercadolivre' || key === 'ml') return 'mercadolivre';
+      if (key === 'shopee' || key === 'amazon') return key;
+      return key;
+    }
+
+    function normalizeOffer(item, index) {
+      const marketplace = getMarketplaceKey(item);
+      const coupon = String(item.coupon || item.cupom || '').trim();
+      const price = Number(item.precoPor || 0);
+      const savedDiscount = Number(item.discountPercent || 0);
+      const originalPrice = Number(item.originalPrice || item.precoDe || item.preco_original || (
+        savedDiscount > 0 && savedDiscount < 100 && price > 0
+          ? price / (1 - savedDiscount / 100)
+          : 0
+      ));
+      return {
+        ...item,
+        _sourceIndex: index,
+        marketplace,
+        coupon,
+        cupom: coupon,
+        precoDe: Number(item.precoDe || originalPrice),
+        salesCount: Number(item.salesCount ?? item.sales ?? 0),
+        rating: Number(item.rating ?? item.ratingStar ?? 0),
+        originalPrice,
+        discountPercent: savedDiscount || getDiscountPercent(originalPrice, price),
+        postedAt: item.postedAt || item.adicionadoEm || item.atualizadoEm || '',
+      };
+    }
+
     function formatStoreName(raw) {
       const lowerWords = new Set(['e', 'de', 'da', 'do', 'dos', 'das']);
       return String(raw || '')
@@ -1887,18 +1929,24 @@
     function getDynamicStores(ofertas) {
       const counts = new Map();
       ofertas.forEach((o) => {
-        const key = String(o.loja || '').trim().toUpperCase();
+        const key = getMarketplaceKey(o);
         if (!key) return;
         counts.set(key, (counts.get(key) || 0) + 1);
       });
-      return Array.from(counts.entries())
+      const primary = PRIMARY_MARKETPLACES.map((store) => ({
+        ...store,
+        count: counts.get(store.key) || 0,
+      }));
+      const otherStores = Array.from(counts.entries())
+        .filter(([key]) => !PRIMARY_MARKETPLACES.some((store) => store.key === key))
         .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'pt-BR'))
         .map(([key, count]) => ({
           key,
           label: formatStoreName(key),
-          dot: STORE_DOTS[key] || 'dot-default',
+          dot: STORE_DOTS[key.toUpperCase()] || 'dot-default',
           count,
         }));
+      return [...primary, ...otherStores];
     }
 
     function loadSavedIds() {
@@ -1955,7 +2003,7 @@
     if (validCatKeys.includes(urlState.catParam)) {
       state.selectedCategory = urlState.catParam;
     } else if (urlState.catParam) {
-      state.selectedStore = urlState.catParam;
+      state.selectedStore = getMarketplaceKey(urlState.catParam);
       state.selectedCategory = '';
     }
 
@@ -2005,6 +2053,7 @@
 
     function isValidOffer(item) {
       if (!item || item.ativo === false) return false;
+      if (!String(item.id || '').trim()) return false;
       if (!isValidHttpUrl(item.imagem)) return false;
       const precoPor = Number(item.precoPor || 0);
       const temCupom = Boolean(String(item.cupom || '').trim());
@@ -2012,7 +2061,7 @@
     }
 
     function getOfferTimestamp(item) {
-      const raw = item?.adicionadoEm || item?.criadoEm || item?.dataCadastro || item?.createdAt || item?.atualizadoEm || '';
+      const raw = item?.postedAt || item?.adicionadoEm || item?.criadoEm || item?.dataCadastro || item?.createdAt || item?.atualizadoEm || '';
       if (!raw) return null;
       const ms = Date.parse(raw);
       return Number.isNaN(ms) ? null : ms;
@@ -2067,7 +2116,7 @@
       const discount = getDiscountPercent(item.precoDe, item.precoPor);
       const ofertaId = item.id ? encodeURIComponent(String(item.id)) : '';
       const ofertaUrl = ofertaId ? `${SITE_URL}/?oferta=${ofertaId}` : `${SITE_URL}/`;
-      const goUrl = ofertaId ? `${SITE_URL}/go?id=${ofertaId}&src=share` : (item.linkAfiliado || `${SITE_URL}/`);
+      const goUrl = ofertaId ? `${SITE_URL}/go?id=${ofertaId}&src=whatsapp` : (item.linkAfiliado || `${SITE_URL}/`);
       const lines = [
         `\u{1F525} *${item.titulo}*`,
         `\u{1F3EA} Loja: ${String(item.loja || 'Oferta').toUpperCase()}`,
@@ -2301,6 +2350,8 @@
           const pb = Number(b.precoPor) > 0 ? Number(b.precoPor) : Number.POSITIVE_INFINITY;
           return pa - pb;
         });
+      } else if (state.sortBy === 'sales') {
+        copy.sort((a, b) => Number(b.salesCount || 0) - Number(a.salesCount || 0));
       } else {
         copy.sort((a, b) => {
           const ta = getOfferTimestamp(a);
@@ -2354,8 +2405,8 @@
       const whatsappShareUrl = buildWhatsAppShareUrl(item);
       const origem = options.origem || (cupom && !hasPrice ? 'cupom' : 'grade');
       const goUrl = item.id
-        ? `/go?id=${encodeURIComponent(String(item.id))}&src=${encodeURIComponent(origem)}`
-        : item.linkAfiliado;
+        ? `/go?id=${encodeURIComponent(String(item.id))}&src=vitrine`
+        : '/';
       const imgLoadingAttr = options.isLcp ? 'fetchpriority="high" decoding="async"' : 'loading="lazy" decoding="async"';
       const ts = getOfferTimestamp(item);
       const isOld = Boolean(item.expirada) || (ts !== null && (Date.now() - ts) > 5 * 24 * 60 * 60 * 1000);
@@ -2600,13 +2651,8 @@
       const bar = document.getElementById('store-pills-bar');
       if (!bar || !wrap) return;
       const stores = getDynamicStores(state.ofertas);
-      if (stores.length === 0) {
-        wrap.classList.add('hidden');
-        bar.innerHTML = '';
-        return;
-      }
       const allActive = !state.selectedStore;
-      let html = `<button type="button" data-store-pill="" class="store-pill ${allActive ? 'active' : ''}"><span>Todas as lojas</span><span class="store-pill-count">${state.ofertas.length}</span></button>`;
+      let html = `<button type="button" data-store-pill="" class="store-pill ${allActive ? 'active' : ''}"><span>Todas</span><span class="store-pill-count">${state.ofertas.length}</span></button>`;
       stores.forEach((store) => {
         const isActive = state.selectedStore === store.key;
         html += `<button type="button" data-store-pill="${escapeHtml(store.key)}" class="store-pill ${isActive ? 'active' : ''}"><span class="store-dot ${store.dot}" style="width:7px;height:7px;border-radius:50%;display:inline-block;"></span><span>${escapeHtml(store.label)}</span><span class="store-pill-count">${store.count}</span></button>`;
@@ -2643,7 +2689,7 @@
       }
 
       const filtered = state.ofertas.filter((item) => {
-        const loja = String(item.loja || '').toUpperCase();
+        const loja = getMarketplaceKey(item);
         const temCupom = Boolean(String(item.cupom || '').trim());
         const isSaved = state.savedIds.has(String(item.id));
 
@@ -2747,7 +2793,7 @@
         applyConfig(data.config);
         const rawOffers = Array.isArray(data.ofertas) ? data.ofertas : [];
         const validOffers = rawOffers
-          .map((item, idx) => (item ? { ...item, _sourceIndex: idx } : null))
+          .map((item, idx) => (item ? normalizeOffer(item, idx) : null))
           .filter(isValidOffer);
 
         validOffers.sort((a, b) => {
