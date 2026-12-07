@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T13:40:06.242Z"
+    "atualizadoEm": "2026-12-07T14:40:04.812Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,71 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23097768640",
+      "loja": "shopee",
+      "titulo": "Case para HD transparente, Usb 3.0, transmissão 6gbps, Sata 2.5\", Hhd ou Ssd, Ecase-300",
+      "precoDe": 0,
+      "precoPor": 21.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 21.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-moh09eg1gveoa2",
+      "linkAfiliado": "https://s.shopee.com.br/4qHmwY9bUK",
+      "vendedor": "@VILLOX",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T14:40:04.385Z",
+      "atualizadoEm": "2026-12-07T14:40:04.385Z",
+      "notificadoEm": "2026-12-07T14:40:04.812Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58265892092",
+      "loja": "shopee",
+      "titulo": "PC Gamer Forge, Intel Core i5, 16GB DE RAM, SSD 240GB, Completo com Monitor + Periféricos",
+      "precoDe": 0,
+      "precoPor": 1518.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 1518.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-mrq5lg2s5f5wc2",
+      "linkAfiliado": "https://s.shopee.com.br/4fyMkFAEpJ",
+      "vendedor": "Pichau",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T14:40:04.385Z",
+      "atualizadoEm": "2026-12-07T14:40:04.385Z",
+      "notificadoEm": "2026-12-07T14:40:04.812Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-20399867912",
+      "loja": "shopee",
+      "titulo": "SSD Kingston SATA 3.0 A400 240GB INTERNO SA400S37/240GB LEITURA ATÉ 500MB/S E GRAVAÇÃO ATÉ 350MB/S",
+      "precoDe": 0,
+      "precoPor": 228,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 228
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdq2hourbcmx93",
+      "linkAfiliado": "https://s.shopee.com.br/5AudLA8KoQ",
+      "vendedor": "KEYNES IMPORT",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T14:40:04.385Z",
+      "atualizadoEm": "2026-12-07T14:40:04.385Z",
       "ativo": true
     },
     {
@@ -1669,75 +1734,6 @@
       "adicionadoEm": "2026-12-07T02:00:05.128Z",
       "atualizadoEm": "2026-12-07T02:00:05.128Z",
       "notificadoEm": "2026-12-07T02:00:05.444Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-16610445000",
-      "loja": "shopee",
-      "titulo": "Kit 5 Toalhas Umedecidas Turminha da Bagunça 120 Folhas com Tampa Lenço Umedecido",
-      "precoDe": 0,
-      "precoPor": 34.65,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 34.65
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mutdymfnjqiq85",
-      "linkAfiliado": "https://s.shopee.com.br/5fqtcrD6vp",
-      "vendedor": "Atacado do Lenço Umedecido",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T02:00:05.128Z",
-      "atualizadoEm": "2026-12-07T02:00:05.128Z",
-      "notificadoEm": "2026-12-07T02:00:05.444Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23993058946",
-      "loja": "shopee",
-      "titulo": "Kit 2 Toalhas de Banho Gigante 1.40 x 70 Cm 100% Algodão",
-      "precoDe": 0,
-      "precoPor": 31.89,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 31.9
-        },
-        {
-          "data": "2026-12-07",
-          "preco": 31.89
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwpze1ju3ekyaa",
-      "linkAfiliado": "https://s.shopee.com.br/5VXTQYDkGo",
-      "vendedor": "Liz Textil",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T02:00:05.128Z",
-      "atualizadoEm": "2026-12-07T06:00:02.496Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22593614484",
-      "loja": "shopee",
-      "titulo": "Smartwatch D20 - Relógio Inteligente y68 Esportivo Bluetooth Android/iOS - Com foto Na Tela",
-      "precoDe": 0,
-      "precoPor": 19.3,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 19.3
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffv-m43cb4hjqxjrce",
-      "linkAfiliado": "https://s.shopee.com.br/5LE3BUqnKY",
-      "vendedor": "TOP LOJA ELETRONICO",
-      "categoria": "ELETRONICOS",
-      "adicionadoEm": "2026-12-07T01:20:04.967Z",
-      "atualizadoEm": "2026-12-07T01:20:04.967Z",
-      "notificadoEm": "2026-12-07T01:20:05.269Z",
       "ativo": true
     }
   ]
