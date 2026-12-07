@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T20:54:18.299Z"
+    "atualizadoEm": "2026-12-07T21:40:05.446Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,71 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-21099722220",
+      "loja": "shopee",
+      "titulo": "1/2/3 Forma De Silicone Para Air Fryer Forno Microondas Fritadeira Assadeira Reutilizável Antiaderente Flexível",
+      "precoDe": 0,
+      "precoPor": 10,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 10
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfhr-m9qclgofme5o57",
+      "linkAfiliado": "https://s.shopee.com.br/5fqu8RVna9",
+      "vendedor": "ANJIN IMPORTS",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-07T21:40:04.928Z",
+      "atualizadoEm": "2026-12-07T21:40:04.928Z",
+      "notificadoEm": "2026-12-07T21:40:05.446Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-18199069887",
+      "loja": "shopee",
+      "titulo": "Fritadeira Elétrica Air Fryer Mondial Family AF-30 3,5L Preta - 220V",
+      "precoDe": 0,
+      "precoPor": 207.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 207.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-msvuazmvauioc6",
+      "linkAfiliado": "https://s.shopee.com.br/5VXTw8WQv8",
+      "vendedor": "Le biscuit®",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-07T21:40:04.928Z",
+      "atualizadoEm": "2026-12-07T21:40:04.928Z",
+      "notificadoEm": "2026-12-07T21:40:05.446Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-21198282551",
+      "loja": "shopee",
+      "titulo": "Forma De Silicone 1 ou 3 peças Para Air Fryer Forno Fritadeira Assadeira Reutilizável Antiaderente Flexível",
+      "precoDe": 0,
+      "precoPor": 10.8,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 10.8
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824iu-me96xd96itj808",
+      "linkAfiliado": "https://s.shopee.com.br/5LE3jpX4G7",
+      "vendedor": "Mix Essencial Variedades",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-07T21:40:04.928Z",
+      "atualizadoEm": "2026-12-07T21:40:04.928Z",
       "ativo": true
     },
     {
@@ -1069,7 +1134,7 @@
       "loja": "shopee",
       "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B",
       "precoDe": 0,
-      "precoPor": 349.9,
+      "precoPor": 315.9,
       "preco_original": 0,
       "historico_precos": [
         {
@@ -1079,6 +1144,10 @@
         {
           "data": "2026-12-07",
           "preco": 349.9
+        },
+        {
+          "data": "2026-12-07",
+          "preco": 315.9
         }
       ],
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-muw81q77356v3f",
@@ -1086,7 +1155,7 @@
       "vendedor": "Philco Oficial",
       "categoria": "CASA",
       "adicionadoEm": "2026-12-07T09:40:01.593Z",
-      "atualizadoEm": "2026-12-07T13:40:05.588Z",
+      "atualizadoEm": "2026-12-07T21:40:04.928Z",
       "notificadoEm": "2026-12-07T09:40:01.985Z",
       "ativo": true
     },
@@ -1672,71 +1741,6 @@
       "adicionadoEm": "2026-12-07T06:00:02.496Z",
       "atualizadoEm": "2026-12-07T06:00:02.496Z",
       "notificadoEm": "2026-12-07T06:00:02.885Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23693223002",
-      "loja": "shopee",
-      "titulo": "Toalha Umedecida Meu Bebê Ultra 500 Folhas",
-      "precoDe": 0,
-      "precoPor": 47.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 47.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw7-lz575a3eoft2f3",
-      "linkAfiliado": "https://s.shopee.com.br/6VQ0cO9wF2",
-      "vendedor": "Droga Clara",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T06:00:02.496Z",
-      "atualizadoEm": "2026-12-07T06:00:02.496Z",
-      "notificadoEm": "2026-12-07T06:00:02.885Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58267776581",
-      "loja": "shopee",
-      "titulo": "Toalha Jacquard Coração Banhão 75x1,50m 311g/m² Maciez Alta Absorção 100% Algodão Premium",
-      "precoDe": 0,
-      "precoPor": 26.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 26.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-msvy65ycrw9267",
-      "linkAfiliado": "https://s.shopee.com.br/6L6aQ5AZa1",
-      "vendedor": "Pink Toalhas",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T06:00:02.496Z",
-      "atualizadoEm": "2026-12-07T06:00:02.496Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58262895607",
-      "loja": "shopee",
-      "titulo": "Smartwatch WL23 PRO(46mm)2026 3 Pulseiras inteligente GPS unisex Esportes Faz Recebe Chamada",
-      "precoDe": 0,
-      "precoPor": 49.98,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 49.98
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mpp5kpuip537a4",
-      "linkAfiliado": "https://s.shopee.com.br/5AuczBrQfZ",
-      "vendedor": "benedo",
-      "categoria": "ELETRONICOS",
-      "adicionadoEm": "2026-12-07T05:20:02.308Z",
-      "atualizadoEm": "2026-12-07T05:20:02.308Z",
-      "notificadoEm": "2026-12-07T05:20:02.622Z",
       "ativo": true
     }
   ]
