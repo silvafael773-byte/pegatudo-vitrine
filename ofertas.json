@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T01:20:05.269Z"
+    "atualizadoEm": "2026-12-07T02:00:05.444Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,71 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-53616416772",
+      "loja": "shopee",
+      "titulo": "Toalha Banhão Gigante E Rosto 100% Algodão Alta Absorção Toque Macio Aveludada Enxuga Bem Wave/Premier Habitat",
+      "precoDe": 0,
+      "precoPor": 19.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 19.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mv3ffh8i3vghf8",
+      "linkAfiliado": "https://s.shopee.com.br/5qAJpACTaq",
+      "vendedor": "Fonte Boa Casa",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-07T02:00:05.128Z",
+      "atualizadoEm": "2026-12-07T02:00:05.128Z",
+      "notificadoEm": "2026-12-07T02:00:05.444Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-16610445000",
+      "loja": "shopee",
+      "titulo": "Kit 5 Toalhas Umedecidas Turminha da Bagunça 120 Folhas com Tampa Lenço Umedecido",
+      "precoDe": 0,
+      "precoPor": 34.65,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 34.65
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mutdymfnjqiq85",
+      "linkAfiliado": "https://s.shopee.com.br/5fqtcrD6vp",
+      "vendedor": "Atacado do Lenço Umedecido",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-07T02:00:05.128Z",
+      "atualizadoEm": "2026-12-07T02:00:05.128Z",
+      "notificadoEm": "2026-12-07T02:00:05.444Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23993058946",
+      "loja": "shopee",
+      "titulo": "Kit 2 Toalhas de Banho Gigante 1.40 x 70 Cm 100% Algodão",
+      "precoDe": 0,
+      "precoPor": 31.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 31.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwpze1ju3ekyaa",
+      "linkAfiliado": "https://s.shopee.com.br/5VXTQYDkGo",
+      "vendedor": "Liz Textil",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-07T02:00:05.128Z",
+      "atualizadoEm": "2026-12-07T02:00:05.128Z",
       "ativo": true
     },
     {
