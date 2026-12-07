@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T18:40:04.833Z"
+    "atualizadoEm": "2026-12-07T19:00:05.359Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,70 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58269277355",
+      "loja": "shopee",
+      "titulo": "Aspirador 3 em 1 De Pó Usb Portátil Completo Premium Carro E Casa 2000mAh",
+      "precoDe": 0,
+      "precoPor": 22.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 22.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82593-mtpkqnksszr7a1",
+      "linkAfiliado": "https://s.shopee.com.br/2Vtrv9jUPB",
+      "vendedor": "Multi Living",
+      "categoria": "ELETRODOMESTICOS",
+      "adicionadoEm": "2026-12-07T19:00:04.926Z",
+      "atualizadoEm": "2026-12-07T19:00:04.926Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22199220609",
+      "loja": "shopee",
+      "titulo": "B&BRobô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inteligente E Silencioso",
+      "precoDe": 0,
+      "precoPor": 39.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 39.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-821dm-mh9dj2twkavd00",
+      "linkAfiliado": "https://s.shopee.com.br/20xbKElOQ6",
+      "vendedor": "Lume & Lume",
+      "categoria": "ELETRODOMESTICOS",
+      "adicionadoEm": "2026-12-07T19:00:04.926Z",
+      "atualizadoEm": "2026-12-07T19:00:04.926Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22791523448",
+      "loja": "shopee",
+      "titulo": "Mini Aspirador De pó Portátil Automotivo e Casa Potente Recarregável",
+      "precoDe": 0,
+      "precoPor": 20.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 20.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mlcl5xgwbp530f",
+      "linkAfiliado": "https://s.shopee.com.br/2BH1WXkl59",
+      "vendedor": "ANJ.GG store",
+      "categoria": "ELETRODOMESTICOS",
+      "adicionadoEm": "2026-12-07T19:00:04.926Z",
+      "atualizadoEm": "2026-12-07T19:00:04.926Z",
+      "notificadoEm": "2026-12-07T19:00:05.359Z",
       "ativo": true
     },
     {
@@ -284,12 +348,16 @@
       "loja": "shopee",
       "titulo": "20/100 Unidades Sacos De Malha Não Tecido Descartáveis Convenientes Capas De Filtro De Aspirador De Pó Portátil Para",
       "precoDe": 0,
-      "precoPor": 10,
+      "precoPor": 18.99,
       "preco_original": 0,
       "historico_precos": [
         {
           "data": "2026-12-07",
           "preco": 10
+        },
+        {
+          "data": "2026-12-07",
+          "preco": 18.99
         }
       ],
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mosbsvypswe866",
@@ -297,7 +365,7 @@
       "vendedor": "Três Esquilinhos",
       "categoria": "ELETRODOMESTICOS",
       "adicionadoEm": "2026-12-07T15:00:05.106Z",
-      "atualizadoEm": "2026-12-07T15:00:05.106Z",
+      "atualizadoEm": "2026-12-07T19:00:04.926Z",
       "notificadoEm": "2026-12-07T15:00:05.487Z",
       "ativo": true
     },
@@ -1671,71 +1739,6 @@
       "adicionadoEm": "2026-12-07T04:40:03.204Z",
       "atualizadoEm": "2026-12-07T04:40:03.204Z",
       "notificadoEm": "2026-12-07T04:40:03.515Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-21497454288",
-      "loja": "shopee",
-      "titulo": "Jogo De Lençol Solteiro Casal Queen 400 fios 3 Peças Micro Percal Toque Macio",
-      "precoDe": 0,
-      "precoPor": 25.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 25.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0sr7gtc30jla1",
-      "linkAfiliado": "https://s.shopee.com.br/5AucwRcVO1",
-      "vendedor": "Gabi Pires Enxovais",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T04:40:03.204Z",
-      "atualizadoEm": "2026-12-07T04:40:03.204Z",
-      "notificadoEm": "2026-12-07T04:40:03.515Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23393729993",
-      "loja": "shopee",
-      "titulo": "Jogo De Lençol Todos os Tamanhos Berço Solteiro Casal Queen King 02 e 03 Peças",
-      "precoDe": 0,
-      "precoPor": 16.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 16.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6mjvwhbrckn7c",
-      "linkAfiliado": "https://s.shopee.com.br/4fyMLWePOw",
-      "vendedor": "Rhavi Enxovais",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T04:40:03.204Z",
-      "atualizadoEm": "2026-12-07T04:40:03.204Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23397600706",
-      "loja": "shopee",
-      "titulo": "Cesto De Roupa 40x70 30x50Cm Caixa Dobrável Brinquedos Cesto Diversa Organizador Cozinha Quarto Casa",
-      "precoDe": 0,
-      "precoPor": 11.8,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 11.8
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mabeeeswsx4mc1",
-      "linkAfiliado": "https://s.shopee.com.br/2gDHadCrTC",
-      "vendedor": "ES Official Shop",
-      "categoria": "CASA",
-      "adicionadoEm": "2026-12-07T04:20:03.544Z",
-      "atualizadoEm": "2026-12-07T04:20:03.544Z",
-      "notificadoEm": "2026-12-07T04:20:04.183Z",
       "ativo": true
     }
   ]
