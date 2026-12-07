@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T23:20:04.637Z"
+    "atualizadoEm": "2026-12-07T23:40:05.437Z"
   },
   "ofertas": [
     {
@@ -1561,12 +1561,16 @@
       "loja": "shopee",
       "titulo": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
       "precoDe": 0,
-      "precoPor": 24.9,
+      "precoPor": 25.9,
       "preco_original": 0,
       "historico_precos": [
         {
           "data": "2026-12-07",
           "preco": 24.9
+        },
+        {
+          "data": "2026-12-07",
+          "preco": 25.9
         }
       ],
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
@@ -1574,7 +1578,7 @@
       "vendedor": "Primacial",
       "categoria": "BELEZA",
       "adicionadoEm": "2026-12-07T07:40:03.809Z",
-      "atualizadoEm": "2026-12-07T07:40:03.809Z",
+      "atualizadoEm": "2026-12-07T23:40:05.084Z",
       "notificadoEm": "2026-12-07T07:40:04.141Z",
       "ativo": true
     },
