@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T06:20:04.144Z"
+    "atualizadoEm": "2026-12-07T06:40:01.883Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,71 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22398841957",
+      "loja": "shopee",
+      "titulo": "SSD KINGSTON 240GB A400 INTERNO SATA 3 6GB/S NF-E SSD KINGSTON 240GB INTERNO SATA3",
+      "precoDe": 0,
+      "precoPor": 229,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 229
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdq2hourgywpee",
+      "linkAfiliado": "https://s.shopee.com.br/40ifx1CmB7",
+      "vendedor": "goku variedades",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T06:40:01.484Z",
+      "atualizadoEm": "2026-12-07T06:40:01.484Z",
+      "notificadoEm": "2026-12-07T06:40:01.883Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22198882258",
+      "loja": "shopee",
+      "titulo": "HD SSD 240GB SATA3 interno Western Digital WD Green WDS240G3G0A 240GB Verde",
+      "precoDe": 0,
+      "precoPor": 218,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 218
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me1mx2yyeps2a5",
+      "linkAfiliado": "https://s.shopee.com.br/4VewXwAsAE",
+      "vendedor": "KEYNES IMPORT",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T06:40:01.484Z",
+      "atualizadoEm": "2026-12-07T06:40:01.484Z",
+      "notificadoEm": "2026-12-07T06:40:01.883Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23194154229",
+      "loja": "shopee",
+      "titulo": "PC Gamer Completo, Intel Core i5, GT 210, 12GB de Ram, SSD 480GB, Monitor 19",
+      "precoDe": 0,
+      "precoPor": 1259.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 1259.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb16s1yqi0svcb",
+      "linkAfiliado": "https://s.shopee.com.br/4LLWLdBVVD",
+      "vendedor": "Multi Varejão",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T06:40:01.484Z",
+      "atualizadoEm": "2026-12-07T06:40:01.484Z",
       "ativo": true
     },
     {
