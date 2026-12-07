@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T19:40:05.339Z"
+    "atualizadoEm": "2026-12-07T20:20:05.562Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,70 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23397600706",
+      "loja": "shopee",
+      "titulo": "Cesto De Roupa 40x70 30x50Cm Caixa Dobrável Brinquedos Cesto Diversa Organizador Cozinha Quarto Casa",
+      "precoDe": 0,
+      "precoPor": 11.8,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 11.8
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mabeeeswsx4mc1",
+      "linkAfiliado": "https://s.shopee.com.br/2gDHadCrTC",
+      "vendedor": "ES Official Shop",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-07T20:20:05.211Z",
+      "atualizadoEm": "2026-12-07T20:20:05.211Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23194055670",
+      "loja": "shopee",
+      "titulo": "Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FREE - Alimentos organizadores de congelador PLASTICOS",
+      "precoDe": 0,
+      "precoPor": 42,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 42
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mrzweol0dfk5ee",
+      "linkAfiliado": "https://s.shopee.com.br/2qWhmwCE8F",
+      "vendedor": "PoliPlast",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-07T20:20:05.211Z",
+      "atualizadoEm": "2026-12-07T20:20:05.211Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-56956388310",
+      "loja": "shopee",
+      "titulo": "Porta Ovos Geladeira 20 a 30 Ovos Dispenser Rolante 4 Andares Organizador de Ovos Branco Plástico",
+      "precoDe": 0,
+      "precoPor": 13.96,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 13.96
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mojqsmvf1w5f0e",
+      "linkAfiliado": "https://s.shopee.com.br/4LLVZh6W5c",
+      "vendedor": "A T E N A S",
+      "categoria": "ELETRODOMESTICOS",
+      "adicionadoEm": "2026-12-07T20:20:05.211Z",
+      "atualizadoEm": "2026-12-07T20:20:05.211Z",
+      "notificadoEm": "2026-12-07T20:20:05.562Z",
       "ativo": true
     },
     {
@@ -1673,71 +1737,6 @@
       "adicionadoEm": "2026-12-07T05:20:02.308Z",
       "atualizadoEm": "2026-12-07T05:20:02.308Z",
       "notificadoEm": "2026-12-07T05:20:02.622Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-44213872297",
-      "loja": "shopee",
-      "titulo": "Smartwatch GPS BETTDOW com aplicativo de IA integrado, 100 modos esportivos, resistência à água de 3 ATM e tela AMOLED",
-      "precoDe": 0,
-      "precoPor": 325,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 325
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-msjcgt0pai9we6",
-      "linkAfiliado": "https://s.shopee.com.br/4fyMOGtKgU",
-      "vendedor": "Bettdow",
-      "categoria": "ELETRONICOS",
-      "adicionadoEm": "2026-12-07T05:20:02.308Z",
-      "atualizadoEm": "2026-12-07T05:20:02.308Z",
-      "notificadoEm": "2026-12-07T05:20:02.622Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58268112796",
-      "loja": "shopee",
-      "titulo": "relogio smartwatch multifuncional e resistente a quedas para crianças, adequado para alunos do ensino fundamental II.",
-      "precoDe": 0,
-      "precoPor": 13.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 13.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257v-mt486h58fqiv1e",
-      "linkAfiliado": "https://s.shopee.com.br/4qHmaZshLX",
-      "vendedor": "Bossa Boutique.br",
-      "categoria": "ELETRONICOS",
-      "adicionadoEm": "2026-12-07T05:20:02.308Z",
-      "atualizadoEm": "2026-12-07T05:20:02.308Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23098354855",
-      "loja": "shopee",
-      "titulo": "Kit 10 Caixas / Cesto Organizador Plásticas Reforçadas - Achadinhos Shopee",
-      "precoDe": 0,
-      "precoPor": 60.29,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 60.29
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7vcm6ege7pw56",
-      "linkAfiliado": "https://s.shopee.com.br/9KkBezZU7t",
-      "vendedor": "Maxtro",
-      "categoria": "CASA",
-      "adicionadoEm": "2026-12-07T05:00:03.648Z",
-      "atualizadoEm": "2026-12-07T05:00:03.648Z",
-      "notificadoEm": "2026-12-07T05:00:04.133Z",
       "ativo": true
     }
   ]
