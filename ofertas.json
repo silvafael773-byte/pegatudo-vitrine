@@ -4,9 +4,23 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T20:35:56.668Z"
+    "atualizadoEm": "2026-12-07T20:54:18.299Z"
   },
   "ofertas": [
+    {
+      "id": "ML-3665899621",
+      "loja": "mercadolivre",
+      "categoria": "CASA",
+      "titulo": "Fritadeira Eletrica Air Fryer Mondial Family 4L Preta 1500W",
+      "precoDe": 399.9,
+      "precoPor": 279.9,
+      "preco_original": 399.9,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_753618-MLA74782468341_022024-F.webp",
+      "linkAfiliado": "https://www.mercadolivre.com.br/fritadeira-eletrica-sem-oleo-air-fryer-mondial-afn-40-bi-4l-preto-inox-1500w/p/MLB18508652?matt_tool=45230315&matt_word=vitrine_site",
+      "adicionadoEm": "2026-12-07T20:54:18.299Z",
+      "atualizadoEm": "2026-12-07T20:54:18.299Z",
+      "ativo": true
+    },
     {
       "id": "ML-3429184710",
       "loja": "mercadolivre",
