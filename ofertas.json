@@ -4,9 +4,23 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T20:34:04.239Z"
+    "atualizadoEm": "2026-12-07T20:35:02.630Z"
   },
   "ofertas": [
+    {
+      "id": "ML-3429184710",
+      "loja": "mercadolivre",
+      "categoria": "ACHADINHOS",
+      "titulo": "Aspirador de Po Vertical Mondial Turbo Cycle 1100W 2 em 1",
+      "precoDe": 229.9,
+      "precoPor": 159.9,
+      "preco_original": 229.9,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_681920-MLU74129384710_012024-F.webp",
+      "linkAfiliado": "https://www.mercadolivre.com.br/aspirador-de-po-vertical-mondial-turbo-cycle-ap-36-preto-vermelho-1100w/p/MLB15182940?matt_tool=45230315&matt_word=vitrine_site",
+      "adicionadoEm": "2026-12-07T20:35:02.630Z",
+      "atualizadoEm": "2026-12-07T20:35:02.630Z",
+      "ativo": true
+    },
     {
       "id": "ML-3794132819",
       "loja": "mercadolivre",
