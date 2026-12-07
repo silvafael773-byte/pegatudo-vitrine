@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T09:40:01.985Z"
+    "atualizadoEm": "2026-12-07T10:20:04.796Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,71 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22499533305",
+      "loja": "shopee",
+      "titulo": "Carregador Veicular Universal Turbo com 3 USB e 1 Porta QC3.0, Carregamento Rápido para Celulares",
+      "precoDe": 0,
+      "precoPor": 12.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 12.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pd-mp0j3o3g5afi9e",
+      "linkAfiliado": "https://s.shopee.com.br/5AucmpRzea",
+      "vendedor": "SuperX.X",
+      "categoria": "CELULARES",
+      "adicionadoEm": "2026-12-07T10:20:04.462Z",
+      "atualizadoEm": "2026-12-07T10:20:04.462Z",
+      "notificadoEm": "2026-12-07T10:20:04.796Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58220655673",
+      "loja": "shopee",
+      "titulo": "Carregador Turbo 168w 125w 68w 50w Super Rápido USB Tipo C",
+      "precoDe": 0,
+      "precoPor": 24.98,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 24.98
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mw4r7v0kdo8z46",
+      "linkAfiliado": "https://s.shopee.com.br/50bCaWSczZ",
+      "vendedor": "ELUXISCN  SHOP",
+      "categoria": "CELULARES",
+      "adicionadoEm": "2026-12-07T10:20:04.462Z",
+      "atualizadoEm": "2026-12-07T10:20:04.462Z",
+      "notificadoEm": "2026-12-07T10:20:04.796Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58200879255",
+      "loja": "shopee",
+      "titulo": "Carregador de Carregamento Turbo 30w Fonte 3A Torre Carregar Celular Tipo-C com Cabo Lightning(ios)",
+      "precoDe": 0,
+      "precoPor": 24.98,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 24.98
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mpfk4paqdm9v32",
+      "linkAfiliado": "https://s.shopee.com.br/4qHmODTGKY",
+      "vendedor": "ENDLESS",
+      "categoria": "CELULARES",
+      "adicionadoEm": "2026-12-07T10:20:04.462Z",
+      "atualizadoEm": "2026-12-07T10:20:04.462Z",
       "ativo": true
     },
     {
@@ -1661,75 +1726,6 @@
       "categoria": "CASA",
       "adicionadoEm": "2026-12-06T20:20:04.677Z",
       "atualizadoEm": "2026-12-06T20:20:04.677Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58216648204",
-      "loja": "shopee",
-      "titulo": "Estante Com Rodinhas Prateleira Organizadora Carrinho Multiuso Quarto Cozinha",
-      "precoDe": 0,
-      "precoPor": 72.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-06",
-          "preco": 72.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-ms50cvatu32d4f",
-      "linkAfiliado": "https://s.shopee.com.br/50bCMv3yjg",
-      "vendedor": "Famefran Comercio LTDA",
-      "categoria": "CASA",
-      "adicionadoEm": "2026-12-06T19:06:33.741Z",
-      "atualizadoEm": "2026-12-06T19:06:33.741Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58203349505",
-      "loja": "shopee",
-      "titulo": "Porta Frios Duplo Preto para Presunto e Queijo Com Fundo Removível Para Conservar e Organizar a Geladeira Hermetico",
-      "precoDe": 0,
-      "precoPor": 17.53,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-06",
-          "preco": 17.53
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37",
-      "linkAfiliado": "https://s.shopee.com.br/3VmOaA9gmJ",
-      "vendedor": "Vip  Todo Dia",
-      "categoria": "ELETRODOMESTICOS",
-      "adicionadoEm": "2026-12-06T19:01:59.995Z",
-      "atualizadoEm": "2026-12-06T19:01:59.995Z",
-      "notificadoEm": "2026-12-06T19:02:00.282Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58258562285",
-      "loja": "shopee",
-      "titulo": "Suporte Organizador De Ovos Dispenser Para Geladeira Prático Anti-Queda Utensílios De Cozinha Original",
-      "precoDe": 0,
-      "precoPor": 26.49,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-06",
-          "preco": 19.95
-        },
-        {
-          "data": "2026-12-07",
-          "preco": 26.49
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvu-mmvetjba5xq9cb",
-      "linkAfiliado": "https://s.shopee.com.br/30q7zFBanE",
-      "vendedor": "BORASHOP1",
-      "categoria": "ELETRODOMESTICOS",
-      "adicionadoEm": "2026-12-06T19:01:59.995Z",
-      "atualizadoEm": "2026-12-07T04:20:03.544Z",
-      "notificadoEm": "2026-12-06T19:02:00.282Z",
       "ativo": true
     }
   ]
