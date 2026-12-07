@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T04:20:04.183Z"
+    "atualizadoEm": "2026-12-07T04:40:03.515Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,71 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-27794250681",
+      "loja": "shopee",
+      "titulo": "Jogo de Lençol 400 Fios ponto palito Tecido Leve Suave Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "precoDe": 0,
+      "precoPor": 16.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 16.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkce515eat4w1c",
+      "linkAfiliado": "https://s.shopee.com.br/50bCk8d8iy",
+      "vendedor": "Nosso Lar Enxovais",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-07T04:40:03.204Z",
+      "atualizadoEm": "2026-12-07T04:40:03.204Z",
+      "notificadoEm": "2026-12-07T04:40:03.515Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-21497454288",
+      "loja": "shopee",
+      "titulo": "Jogo De Lençol Solteiro Casal Queen 400 fios 3 Peças Micro Percal Toque Macio",
+      "precoDe": 0,
+      "precoPor": 25.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 25.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0sr7gtc30jla1",
+      "linkAfiliado": "https://s.shopee.com.br/5AucwRcVO1",
+      "vendedor": "Gabi Pires Enxovais",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-07T04:40:03.204Z",
+      "atualizadoEm": "2026-12-07T04:40:03.204Z",
+      "notificadoEm": "2026-12-07T04:40:03.515Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23393729993",
+      "loja": "shopee",
+      "titulo": "Jogo De Lençol Todos os Tamanhos Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "precoDe": 0,
+      "precoPor": 16.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 16.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6mjvwhbrckn7c",
+      "linkAfiliado": "https://s.shopee.com.br/4fyMLWePOw",
+      "vendedor": "Rhavi Enxovais",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-07T04:40:03.204Z",
+      "atualizadoEm": "2026-12-07T04:40:03.204Z",
       "ativo": true
     },
     {
