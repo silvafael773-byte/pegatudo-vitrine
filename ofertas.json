@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T12:20:05.375Z"
+    "atualizadoEm": "2026-12-07T12:40:05.733Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,71 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-17240531291",
+      "loja": "shopee",
+      "titulo": "Jogo De Cama Extra Macio Lençol Elástico Com Fronhas 400 fios Micropercal",
+      "precoDe": 0,
+      "precoPor": 15.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 15.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mor2n6gfsdtv86",
+      "linkAfiliado": "https://s.shopee.com.br/1CWmwwAs6",
+      "vendedor": "Casa_Completa_Enxovais",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-07T12:40:04.856Z",
+      "atualizadoEm": "2026-12-07T12:40:04.856Z",
+      "notificadoEm": "2026-12-07T12:40:05.733Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-18099658757",
+      "loja": "shopee",
+      "titulo": "Kit Jogo De Cama Berço, Solteiro, Casal, Queen e King de 02 e 03 Pçs Cores Promoção",
+      "precoDe": 0,
+      "precoPor": 31.89,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 31.89
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfxujjur9nus5e",
+      "linkAfiliado": "https://s.shopee.com.br/BVwzFvXX9",
+      "vendedor": "STYLLO CASA ENXOVAIS",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-07T12:40:04.856Z",
+      "atualizadoEm": "2026-12-07T12:40:04.856Z",
+      "notificadoEm": "2026-12-07T12:40:05.733Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22197398647",
+      "loja": "shopee",
+      "titulo": "Kit Jogo Lençol 400 fios Micropercal Ponto Palito : Solteiro 2 Peças - Casal ; Queen ou King 3 Peças",
+      "precoDe": 0,
+      "precoPor": 26.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 26.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltf8zb5vrxtr14",
+      "linkAfiliado": "https://s.shopee.com.br/1153ymsMqK",
+      "vendedor": "Relíquias do Interior",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-07T12:40:04.856Z",
+      "atualizadoEm": "2026-12-07T12:40:04.856Z",
       "ativo": true
     },
     {
@@ -1669,71 +1734,6 @@
       "adicionadoEm": "2026-12-07T00:40:05.244Z",
       "atualizadoEm": "2026-12-07T00:40:05.244Z",
       "notificadoEm": "2026-12-07T00:40:05.595Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-16692338189",
-      "loja": "shopee",
-      "titulo": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
-      "precoDe": 0,
-      "precoPor": 15.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 15.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mo7pypmcmww19c",
-      "linkAfiliado": "https://s.shopee.com.br/40ifYIgwkk",
-      "vendedor": "Casa_Completa_Enxovais",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T00:40:05.244Z",
-      "atualizadoEm": "2026-12-07T00:40:05.244Z",
-      "notificadoEm": "2026-12-07T00:40:05.595Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22893873080",
-      "loja": "shopee",
-      "titulo": "Jogo de Lençol 400 fios Toque Suave e Acetinado Berço Solteiro Casal Queen King 02 e 03 Peças",
-      "precoDe": 0,
-      "precoPor": 15.89,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 15.89
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m82atd2bm5f53a",
-      "linkAfiliado": "https://s.shopee.com.br/4B25kbgJPn",
-      "vendedor": "Nosso Lar Enxovais",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T00:40:05.244Z",
-      "atualizadoEm": "2026-12-07T00:40:05.244Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22597307453",
-      "loja": "shopee",
-      "titulo": "Mouse sem fio dual band receptor nano 2,4ghz / Bluetooth RGB recarregável MS-S350L",
-      "precoDe": 0,
-      "precoPor": 17.97,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-06",
-          "preco": 17.97
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258o-mts6opcfhceia2",
-      "linkAfiliado": "https://s.shopee.com.br/8pnvDghV4l",
-      "vendedor": "ADS-store",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-06T23:20:04.359Z",
-      "atualizadoEm": "2026-12-06T23:20:04.359Z",
-      "notificadoEm": "2026-12-06T23:20:04.648Z",
       "ativo": true
     }
   ]
