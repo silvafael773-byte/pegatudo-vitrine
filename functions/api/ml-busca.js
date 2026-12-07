@@ -1,27 +1,27 @@
 ﻿export async function onRequestGet(context) {
-  const url = new URL(context.request.url);
-  const q = (url.searchParams.get("q") || "").toLowerCase();
-
   try {
-    const catRes = await fetch("https://raw.githubusercontent.com/silvafael773-byte/pegatudo-vitrine/main/data/catalogo-ml.json", {
+    const vitrineRes = await fetch("https://raw.githubusercontent.com/silvafael773-byte/pegatudo-vitrine/main/ofertas.json", {
       headers: { "User-Agent": "PegaTudo-Vitrine/1.0" }
     });
-    const lista = catRes.ok ? await catRes.json() : [];
-    if (!Array.isArray(lista) || lista.length === 0) {
-      return Response.json({ ok: false, motivo: "catalogo_vazio" });
+    const vitrineRaw = vitrineRes.ok ? await vitrineRes.json() : [];
+    const ofertasVitrine = Array.isArray(vitrineRaw) ? vitrineRaw : (vitrineRaw?.ofertas || []);
+
+    // Filtra apenas ofertas reais da vitrine que tenham titulo, preco, imagem valida e nao sejam os IDs ficticios de teste
+    const idsTeste = new Set(["ML-3665899621", "ML-3794132819", "ML-3429184710", "ML-3842910455"]);
+    const validas = ofertasVitrine.filter(o =>
+      o && o.id && !idsTeste.has(o.id) && o.titulo && Number(o.preco) > 0 && o.imagem && String(o.imagem).startsWith("http")
+    );
+
+    if (validas.length === 0) {
+      return Response.json({ ok: false, motivo: "aguardando_ofertas_reais_na_vitrine" });
     }
 
-    const filtrados = q
-      ? lista.filter(p => String(p.titulo || "").toLowerCase().includes(q.split(" ")[0]))
-      : [];
-    const pool = filtrados.length > 0 ? filtrados : lista;
-    const escolhido = pool[Math.floor(Math.random() * pool.length)];
-
+    const escolhida = validas[Math.floor(Math.random() * validas.length)];
     return Response.json({
       ok: true,
       item: {
-        ...escolhido,
-        linkVitrine: `https://pegatudo-vitrine.pages.dev/go?id=${escolhido.id}`
+        ...escolhida,
+        linkVitrine: `https://pegatudo-vitrine.pages.dev/go?id=${escolhida.id}`
       }
     });
   } catch (err) {
