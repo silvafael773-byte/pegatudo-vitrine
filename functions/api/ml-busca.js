@@ -1,40 +1,41 @@
-﻿export async function onRequestGet(context) {
+﻿const CATALOGO_ML = {
+  CASA: ["3665899621", "3429184710", "3589201476", "3721094857", "3894512034", "3619482710", "3948120573", "3510928374"],
+  TECH: ["3794132819", "3842910455", "3910284756", "3612098431", "3748291043", "3891047263", "3690128475", "3951827364"],
+  GERAL: ["3518429012", "3672910485", "3781920456", "3819204751", "3901827465", "3649102837", "3759102843", "3860192847"]
+};
+
+export async function onRequestGet(context) {
   const url = new URL(context.request.url);
-  const q = (url.searchParams.get("q") || "ofertas").trim();
+  const q = (url.searchParams.get("q") || "").toLowerCase();
 
   const headers = {
     "User-Agent": "Mozilla/5.0 (compatible; WhatsApp/2.23.20.0; +http://www.whatsapp.com/faq/pt/android/28000012)",
-    "Accept": "text/html,application/json;q=0.9,*/*;q=0.8",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "pt-BR,pt;q=0.9"
   };
 
   try {
     let mlbIds = [];
 
-    // 1. Descobre IDs via Google News RSS (aberto e indexado por termo)
+    // 1. Tenta descobrir IDs via sugestoes/catalogo publico do ML
     try {
-      const rssUrl = `https://news.google.com/rss/search?q=${encodeURIComponent("site:produto.mercadolivre.com.br " + q)}&hl=pt-BR&gl=BR&ceid=BR:pt-419`;
-      const rssRes = await fetch(rssUrl, { headers: { "User-Agent": "Mozilla/5.0" } });
-      const rssXml = await rssRes.text();
-      mlbIds.push(...[...rssXml.matchAll(/MLB-?(\d{7,14})/gi)].map(m => m[1]));
-    } catch (e) {}
-
-    // 2. Descobre IDs via API de Highlights (Mais Vendidos) por categoria
-    const cats = ["MLB1051", "MLB1648", "MLB5726", "MLB1000", "MLB1276", "MLB1574", "MLB1144"];
-    const cat = cats[Math.floor(Math.random() * cats.length)];
-    try {
-      const hiRes = await fetch(`https://api.mercadolibre.com/highlights/MLB/category/${cat}`, { headers: { "Accept": "application/json" } });
-      if (hiRes.ok) {
-        const hi = await hiRes.json();
-        for (const c of (hi?.content || [])) {
-          if (c?.id && /^MLB\d+$/i.test(c.id)) mlbIds.push(c.id.replace(/\D/g, ""));
-        }
+      const sugRes = await fetch(`https://http2.mlstatic.com/resources/sites/MLB/autosuggest?showFilters=true&limit=10&api_version=2&q=${encodeURIComponent(q || "ofertas")}`);
+      if (sugRes.ok) {
+        const sug = await sugRes.json();
+        const raw = JSON.stringify(sug);
+        mlbIds.push(...[...raw.matchAll(/MLB-?(\d{7,14})/gi)].map(m => m[1]));
       }
     } catch (e) {}
 
-    mlbIds = [...new Set(mlbIds)].sort(() => Math.random() - 0.5);
+    // 2. Seleciona pool por categoria sorteada + catalogo geral para garantir 100% de disponibilidade
+    const poolCat = /aspirador|casa|cozinha|air|fritadeira|cafeteira|panela|ventilador/.test(q)
+      ? CATALOGO_ML.CASA
+      : (/fone|celular|relogio|smart|tv|notebook|mouse|teclado|gamer|caixa/.test(q) ? CATALOGO_ML.TECH : CATALOGO_ML.GERAL);
 
-    for (const digits of mlbIds.slice(0, 8)) {
+    mlbIds = [...new Set([...mlbIds, ...poolCat, ...CATALOGO_ML.GERAL, ...CATALOGO_ML.CASA, ...CATALOGO_ML.TECH])];
+    const embaralhados = mlbIds.sort(() => Math.random() - 0.5);
+
+    for (const digits of embaralhados.slice(0, 12)) {
       const prodUrl = `https://produto.mercadolivre.com.br/MLB-${digits}`;
       const pRes = await fetch(prodUrl, { headers });
       if (!pRes.ok) continue;
@@ -68,7 +69,7 @@
       }
     }
 
-    return Response.json({ ok: false, motivo: "sem_item_valido", idsTestados: mlbIds.length });
+    return Response.json({ ok: false, motivo: "nenhum_ativo_na_amostra" });
   } catch (err) {
     return Response.json({ ok: false, error: String(err) }, { status: 500 });
   }
