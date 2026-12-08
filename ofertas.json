@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-08T00:40:05.354Z"
+    "atualizadoEm": "2026-12-08T01:20:02.102Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,70 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22593614484",
+      "loja": "shopee",
+      "titulo": "Smartwatch D20 - Relógio Inteligente y68 Esportivo Bluetooth Android/iOS - Com foto Na Tela",
+      "precoDe": 0,
+      "precoPor": 19.3,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 19.3
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffv-m43cb4hjqxjrce",
+      "linkAfiliado": "https://s.shopee.com.br/5LE3BUqnKY",
+      "vendedor": "TOP LOJA ELETRONICO",
+      "categoria": "ELETRONICOS",
+      "adicionadoEm": "2026-12-08T01:20:01.753Z",
+      "atualizadoEm": "2026-12-08T01:20:01.753Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-20898106259",
+      "loja": "shopee",
+      "titulo": "Smartwatch D20 - Relógio Inteligente y68 Esportivo Bluetooth Android/iOS - Com foto Na Tela",
+      "precoDe": 0,
+      "precoPor": 22.5,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 22.5
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7renh-m8cd1s3yauttf9",
+      "linkAfiliado": "https://s.shopee.com.br/5VXTNnq9zb",
+      "vendedor": "WUDI SHOP",
+      "categoria": "ELETRONICOS",
+      "adicionadoEm": "2026-12-08T01:20:01.753Z",
+      "atualizadoEm": "2026-12-08T01:20:01.753Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23399193375",
+      "loja": "shopee",
+      "titulo": "2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio",
+      "precoDe": 0,
+      "precoPor": 39.8,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 39.8
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhq4f2lhz40397",
+      "linkAfiliado": "https://s.shopee.com.br/50bCmss40W",
+      "vendedor": "LUNANA Shop",
+      "categoria": "ELETRONICOS",
+      "adicionadoEm": "2026-12-08T01:20:01.753Z",
+      "atualizadoEm": "2026-12-08T01:20:01.753Z",
+      "notificadoEm": "2026-12-08T01:20:02.102Z",
       "ativo": true
     },
     {
@@ -985,12 +1049,16 @@
       "loja": "shopee",
       "titulo": "Smartwatch D20 - Relógio Inteligente y68 Esportivo Bluetooth Android/iOS - Com foto Na Tela",
       "precoDe": 0,
-      "precoPor": 19.3,
+      "precoPor": 19.98,
       "preco_original": 0,
       "historico_precos": [
         {
           "data": "2026-12-07",
           "preco": 19.3
+        },
+        {
+          "data": "2026-12-08",
+          "preco": 19.98
         }
       ],
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfhn-m43c9ujazr8i8f",
@@ -998,7 +1066,7 @@
       "vendedor": "TOP LOJA  jero",
       "categoria": "ELETRONICOS",
       "adicionadoEm": "2026-12-07T13:20:04.721Z",
-      "atualizadoEm": "2026-12-07T13:20:04.721Z",
+      "atualizadoEm": "2026-12-08T01:20:01.753Z",
       "ativo": true
     },
     {
@@ -1687,71 +1755,6 @@
       "adicionadoEm": "2026-12-07T07:20:03.717Z",
       "atualizadoEm": "2026-12-07T07:20:03.717Z",
       "notificadoEm": "2026-12-07T07:20:04.010Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-21797411616",
-      "loja": "shopee",
-      "titulo": "Kit Teclado e Mouse Sem Fio Bluetooth Colorido Macaron Para PC iPad Tablet Notebook",
-      "precoDe": 0,
-      "precoPor": 42.66,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 42.66
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98q-lm6cuz4t24ob4a",
-      "linkAfiliado": "https://s.shopee.com.br/7Kz7QvnD7a",
-      "vendedor": "NEZHA SHOP",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-07T07:20:03.717Z",
-      "atualizadoEm": "2026-12-07T07:20:03.717Z",
-      "notificadoEm": "2026-12-07T07:20:04.010Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22494557125",
-      "loja": "shopee",
-      "titulo": "Kit Teclado e Mouse Sem Fio Bluetooth Ultrafino Portátil Recarregável Celular Notebook Computador",
-      "precoDe": 0,
-      "precoPor": 44.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 44.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mmrvjyqa1og72d",
-      "linkAfiliado": "https://s.shopee.com.br/7VIXdEmZmd",
-      "vendedor": "VELORA OFC",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-07T07:20:03.717Z",
-      "atualizadoEm": "2026-12-07T07:20:03.717Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-18499695542",
-      "loja": "shopee",
-      "titulo": "Mini Aspirador De Pó 3 em 1 a Vacuo Usb Portátil Recarregavel -SE8010",
-      "precoDe": 0,
-      "precoPor": 23.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 23.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7renx-m8c8ne7qdez9a8",
-      "linkAfiliado": "https://s.shopee.com.br/1gKkvcmf64",
-      "vendedor": "HUAJIE LOJA",
-      "categoria": "ELETRODOMESTICOS",
-      "adicionadoEm": "2026-12-07T07:00:02.877Z",
-      "atualizadoEm": "2026-12-07T07:00:02.877Z",
-      "notificadoEm": "2026-12-07T07:00:03.491Z",
       "ativo": true
     }
   ]
