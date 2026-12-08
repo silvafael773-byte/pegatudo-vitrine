@@ -2,13 +2,85 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://pegatudo-vitrine.pages.dev/</loc>
-    <lastmod>2026-12-07T16:20:05.534Z</lastmod>
+    <lastmod>2026-12-07T21:23:43.919Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://pegatudo-vitrine.pages.dev/?oferta=AMAZON-1796591945896</loc>
     <lastmod>2026-12-06T21:19:09.809Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-23397600706</loc>
+    <lastmod>2026-12-07T20:20:05.211Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-23194055670</loc>
+    <lastmod>2026-12-07T20:20:05.211Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-56956388310</loc>
+    <lastmod>2026-12-07T20:20:05.211Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-58267102713</loc>
+    <lastmod>2026-12-07T19:40:04.655Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-22298001914</loc>
+    <lastmod>2026-12-07T19:40:04.655Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-58200797547</loc>
+    <lastmod>2026-12-07T19:40:04.655Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-58269277355</loc>
+    <lastmod>2026-12-07T19:00:04.926Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-22199220609</loc>
+    <lastmod>2026-12-07T19:00:04.926Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-22791523448</loc>
+    <lastmod>2026-12-07T19:00:04.926Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-22592875862</loc>
+    <lastmod>2026-12-07T18:40:04.486Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-22799139864</loc>
+    <lastmod>2026-12-07T18:40:04.486Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-22597756226</loc>
+    <lastmod>2026-12-07T18:40:04.486Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,78 +483,6 @@
   <url>
     <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-58262895607</loc>
     <lastmod>2026-12-07T05:20:02.308Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-44213872297</loc>
-    <lastmod>2026-12-07T05:20:02.308Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-58268112796</loc>
-    <lastmod>2026-12-07T05:20:02.308Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-23098354855</loc>
-    <lastmod>2026-12-07T05:00:03.648Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-21499704952</loc>
-    <lastmod>2026-12-07T05:00:03.648Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-19651910894</loc>
-    <lastmod>2026-12-07T05:00:03.648Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-27794250681</loc>
-    <lastmod>2026-12-07T04:40:03.204Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-21497454288</loc>
-    <lastmod>2026-12-07T04:40:03.204Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-23393729993</loc>
-    <lastmod>2026-12-07T04:40:03.204Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-23397600706</loc>
-    <lastmod>2026-12-07T04:20:03.544Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-23194055670</loc>
-    <lastmod>2026-12-07T04:20:03.544Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-56956388310</loc>
-    <lastmod>2026-12-07T04:20:03.544Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pegatudo-vitrine.pages.dev/?oferta=SHOPEE-22794271989</loc>
-    <lastmod>2026-12-07T04:00:01.777Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>

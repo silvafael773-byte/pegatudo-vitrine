@@ -1,0 +1,646 @@
+{
+  "id": "0BoCe8PMMkWPeULd",
+  "name": "[PegaTudo] 04 - Limpeza e Revalida��o da Vitrine (2x/Dia)",
+  "description": "Verifica 2x ao dia (09h e 18h) as ofertas ativas em ofertas.json e marca como ativo:false as indisponiveis ou esgotadas.",
+  "active": true,
+  "activeVersionId": "89b9f1bb-3244-44c9-82fa-6e92b797a95b",
+  "createdAt": "2026-11-27T10:45:48.272Z",
+  "updatedAt": "2026-12-06T22:04:56.030Z",
+  "isArchived": false,
+  "versionId": "89b9f1bb-3244-44c9-82fa-6e92b797a95b",
+  "versionCounter": 5,
+  "sourceWorkflowId": null,
+  "triggerCount": 1,
+  "nodes": [
+    {
+      "id": "a6fb88bb-cd36-46cf-a3fa-9d2e2b2d2227",
+      "name": "Agendamento 09h e 18h",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 9,
+              "triggerAtMinute": 0
+            },
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 18,
+              "triggerAtMinute": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "255f06c5-ef4c-460a-81b2-c37bcfd7dd80",
+      "name": "Ler ofertas.json do GitHub",
+      "webhookId": "7726891a-56e0-4554-b56e-b152d7e6a050",
+      "type": "n8n-nodes-base.github",
+      "typeVersion": 1.1,
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "position": [
+        224,
+        0
+      ],
+      "parameters": {
+        "resource": "file",
+        "operation": "get",
+        "owner": {
+          "__rl": true,
+          "mode": "name",
+          "value": "silvafael773-byte"
+        },
+        "repository": {
+          "__rl": true,
+          "mode": "name",
+          "value": "pegatudo-vitrine"
+        },
+        "filePath": "ofertas.json",
+        "asBinaryProperty": false
+      },
+      "credentials": {
+        "githubApi": {
+          "id": "6gvVOsMmCuo4SUsC",
+          "name": "GitHub account"
+        }
+      }
+    },
+    {
+      "id": "b46126ec-dde1-4af0-80b4-e09def6c1374",
+      "name": "Extrair Ofertas Ativas",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        448,
+        0
+      ],
+      "parameters": {
+        "jsCode": "const ghFile = $input.first().json || {};\nif (!ghFile.content) {\n  return [];\n}\nconst decoded = Buffer.from(String(ghFile.content).replace(/\\n/g, ''), 'base64').toString('utf8');\nconst parsed = JSON.parse(decoded);\nconst ofertas = Array.isArray(parsed.ofertas) ? parsed.ofertas : [];\nreturn ofertas\n  .filter((o) => o && o.ativo !== false && /^https?:\\/\\//i.test(String(o.linkAfiliado || '')))\n  .map((o) => ({ json: { id: o.id, titulo: o.titulo, linkAfiliado: o.linkAfiliado, loja: o.loja } }));"
+      }
+    },
+    {
+      "id": "1a2d1446-649f-4fa9-998e-c0f637be7b02",
+      "name": "Verificar Disponibilidade da Oferta",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 3000,
+      "position": [
+        672,
+        0
+      ],
+      "parameters": {
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "pt-BR,pt;q=0.9"
+            }
+          ]
+        },
+        "method": "GET",
+        "options": {
+          "redirect": {
+            "redirect": {
+              "followRedirects": true,
+              "maxRedirects": 10
+            }
+          },
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true
+            }
+          },
+          "timeout": 12000
+        },
+        "sendHeaders": true,
+        "url": "={{ $json.linkAfiliado }}"
+      }
+    },
+    {
+      "id": "28b75774-4e2f-4406-b9c6-5b037333e541",
+      "name": "Marcar Ofertas Esgotadas",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        896,
+        0
+      ],
+      "parameters": {
+        "jsCode": "const status = Number($json.statusCode || 200);\nconst htmlLower = String($json.data || $json.body || '').toLowerCase();\nconst morta =\n  status >= 400 ||\n  htmlLower.includes('publica��o pausada') ||\n  htmlLower.includes('an�ncio pausado') ||\n  htmlLower.includes('produto indispon�vel') ||\n  htmlLower.includes('sem estoque') ||\n  htmlLower.includes('error_page') ||\n  htmlLower.includes('the page you are looking for cannot be found');\nreturn [{ json: { ...$json, ativa: !morta } }];"
+      }
+    },
+    {
+      "id": "ddc4e085-1fd5-421f-9d4e-3036da3ef559",
+      "name": "Houve Alteracao?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        1120,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          },
+          "conditions": [
+            {
+              "id": "cond-mudou",
+              "leftValue": "={{ $json.mudou }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        }
+      }
+    },
+    {
+      "id": "8d1664b0-6e74-47b9-9c48-7e5d05a76371",
+      "name": "Commitar ofertas.json Atualizado",
+      "webhookId": "32f74795-9ecc-49fb-b479-34aaded6a480",
+      "type": "n8n-nodes-base.github",
+      "typeVersion": 1.1,
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "position": [
+        1344,
+        0
+      ],
+      "parameters": {
+        "resource": "file",
+        "operation": "edit",
+        "owner": {
+          "__rl": true,
+          "mode": "name",
+          "value": "silvafael773-byte"
+        },
+        "repository": {
+          "__rl": true,
+          "mode": "name",
+          "value": "pegatudo-vitrine"
+        },
+        "filePath": "ofertas.json",
+        "fileContent": "={{ $json.updatedJson }}",
+        "commitMessage": "chore: desativar ofertas esgotadas automaticamente"
+      },
+      "credentials": {
+        "githubApi": {
+          "id": "6gvVOsMmCuo4SUsC",
+          "name": "GitHub account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Agendamento 09h e 18h": {
+      "main": [
+        [
+          {
+            "node": "Ler ofertas.json do GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ler ofertas.json do GitHub": {
+      "main": [
+        [
+          {
+            "node": "Extrair Ofertas Ativas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extrair Ofertas Ativas": {
+      "main": [
+        [
+          {
+            "node": "Verificar Disponibilidade da Oferta",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Verificar Disponibilidade da Oferta": {
+      "main": [
+        [
+          {
+            "node": "Marcar Ofertas Esgotadas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Marcar Ofertas Esgotadas": {
+      "main": [
+        [
+          {
+            "node": "Houve Alteracao?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Houve Alteracao?": {
+      "main": [
+        [
+          {
+            "node": "Commitar ofertas.json Atualizado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "nodeGroups": [],
+  "settings": {
+    "executionOrder": "v1",
+    "availableInMCP": true,
+    "errorWorkflow": "nJWkfcvLMisfzuto"
+  },
+  "staticData": {
+    "node:Agendamento 09h e 18h": {
+      "recurrenceRules": [
+        null,
+        null
+      ],
+      "recurrenceRuleSignatures": [
+        null,
+        null
+      ]
+    }
+  },
+  "pinData": null,
+  "meta": {
+    "aiBuilderAssisted": true,
+    "builderVariant": "mcp"
+  },
+  "tags": [],
+  "shared": [
+    {
+      "role": "workflow:owner",
+      "workflowId": "0BoCe8PMMkWPeULd",
+      "projectId": "Jk7hgRW78ImYzbFH",
+      "project": {
+        "id": "Jk7hgRW78ImYzbFH",
+        "name": "Pega tudo <pegatudo.loja@gmail.com>",
+        "type": "personal",
+        "icon": null,
+        "description": null,
+        "customTelemetryTags": [],
+        "creatorId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-10-27T19:17:10.666Z",
+        "updatedAt": "2026-10-28T05:07:12.511Z"
+      },
+      "createdAt": "2026-11-27T10:45:48.274Z",
+      "updatedAt": "2026-11-27T10:45:48.274Z"
+    }
+  ],
+  "activeVersion": {
+    "versionId": "89b9f1bb-3244-44c9-82fa-6e92b797a95b",
+    "workflowId": "0BoCe8PMMkWPeULd",
+    "nodes": [
+      {
+        "id": "a6fb88bb-cd36-46cf-a3fa-9d2e2b2d2227",
+        "name": "Agendamento 09h e 18h",
+        "type": "n8n-nodes-base.scheduleTrigger",
+        "typeVersion": 1.4,
+        "position": [
+          0,
+          0
+        ],
+        "parameters": {
+          "rule": {
+            "interval": [
+              {
+                "field": "days",
+                "daysInterval": 1,
+                "triggerAtHour": 9,
+                "triggerAtMinute": 0
+              },
+              {
+                "field": "days",
+                "daysInterval": 1,
+                "triggerAtHour": 18,
+                "triggerAtMinute": 0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "255f06c5-ef4c-460a-81b2-c37bcfd7dd80",
+        "name": "Ler ofertas.json do GitHub",
+        "webhookId": "7726891a-56e0-4554-b56e-b152d7e6a050",
+        "type": "n8n-nodes-base.github",
+        "typeVersion": 1.1,
+        "retryOnFail": true,
+        "maxTries": 3,
+        "waitBetweenTries": 5000,
+        "position": [
+          224,
+          0
+        ],
+        "parameters": {
+          "resource": "file",
+          "operation": "get",
+          "owner": {
+            "__rl": true,
+            "mode": "name",
+            "value": "silvafael773-byte"
+          },
+          "repository": {
+            "__rl": true,
+            "mode": "name",
+            "value": "pegatudo-vitrine"
+          },
+          "filePath": "ofertas.json",
+          "asBinaryProperty": false
+        },
+        "credentials": {
+          "githubApi": {
+            "id": "6gvVOsMmCuo4SUsC",
+            "name": "GitHub account"
+          }
+        }
+      },
+      {
+        "id": "b46126ec-dde1-4af0-80b4-e09def6c1374",
+        "name": "Extrair Ofertas Ativas",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          448,
+          0
+        ],
+        "parameters": {
+          "jsCode": "const ghFile = $input.first().json || {};\nif (!ghFile.content) {\n  return [];\n}\nconst decoded = Buffer.from(String(ghFile.content).replace(/\\n/g, ''), 'base64').toString('utf8');\nconst parsed = JSON.parse(decoded);\nconst ofertas = Array.isArray(parsed.ofertas) ? parsed.ofertas : [];\nreturn ofertas\n  .filter((o) => o && o.ativo !== false && /^https?:\\/\\//i.test(String(o.linkAfiliado || '')))\n  .map((o) => ({ json: { id: o.id, titulo: o.titulo, linkAfiliado: o.linkAfiliado, loja: o.loja } }));"
+        }
+      },
+      {
+        "id": "1a2d1446-649f-4fa9-998e-c0f637be7b02",
+        "name": "Verificar Disponibilidade da Oferta",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.5,
+        "retryOnFail": true,
+        "maxTries": 2,
+        "waitBetweenTries": 3000,
+        "position": [
+          672,
+          0
+        ],
+        "parameters": {
+          "headerParameters": {
+            "parameters": [
+              {
+                "name": "User-Agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+              },
+              {
+                "name": "Accept-Language",
+                "value": "pt-BR,pt;q=0.9"
+              }
+            ]
+          },
+          "method": "GET",
+          "options": {
+            "redirect": {
+              "redirect": {
+                "followRedirects": true,
+                "maxRedirects": 10
+              }
+            },
+            "response": {
+              "response": {
+                "fullResponse": true,
+                "neverError": true
+              }
+            },
+            "timeout": 12000
+          },
+          "sendHeaders": true,
+          "url": "={{ $json.linkAfiliado }}"
+        }
+      },
+      {
+        "id": "28b75774-4e2f-4406-b9c6-5b037333e541",
+        "name": "Marcar Ofertas Esgotadas",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          896,
+          0
+        ],
+        "parameters": {
+          "jsCode": "const status = Number($json.statusCode || 200);\nconst htmlLower = String($json.data || $json.body || '').toLowerCase();\nconst morta =\n  status >= 400 ||\n  htmlLower.includes('publica��o pausada') ||\n  htmlLower.includes('an�ncio pausado') ||\n  htmlLower.includes('produto indispon�vel') ||\n  htmlLower.includes('sem estoque') ||\n  htmlLower.includes('error_page') ||\n  htmlLower.includes('the page you are looking for cannot be found');\nreturn [{ json: { ...$json, ativa: !morta } }];"
+        }
+      },
+      {
+        "id": "ddc4e085-1fd5-421f-9d4e-3036da3ef559",
+        "name": "Houve Alteracao?",
+        "type": "n8n-nodes-base.if",
+        "typeVersion": 2.4,
+        "position": [
+          1120,
+          0
+        ],
+        "parameters": {
+          "conditions": {
+            "options": {
+              "caseSensitive": true,
+              "leftValue": "",
+              "typeValidation": "strict",
+              "version": 1
+            },
+            "conditions": [
+              {
+                "id": "cond-mudou",
+                "leftValue": "={{ $json.mudou }}",
+                "rightValue": true,
+                "operator": {
+                  "type": "boolean",
+                  "operation": "true",
+                  "singleValue": true
+                }
+              }
+            ],
+            "combinator": "and"
+          }
+        }
+      },
+      {
+        "id": "8d1664b0-6e74-47b9-9c48-7e5d05a76371",
+        "name": "Commitar ofertas.json Atualizado",
+        "webhookId": "32f74795-9ecc-49fb-b479-34aaded6a480",
+        "type": "n8n-nodes-base.github",
+        "typeVersion": 1.1,
+        "retryOnFail": true,
+        "maxTries": 3,
+        "waitBetweenTries": 5000,
+        "position": [
+          1344,
+          0
+        ],
+        "parameters": {
+          "resource": "file",
+          "operation": "edit",
+          "owner": {
+            "__rl": true,
+            "mode": "name",
+            "value": "silvafael773-byte"
+          },
+          "repository": {
+            "__rl": true,
+            "mode": "name",
+            "value": "pegatudo-vitrine"
+          },
+          "filePath": "ofertas.json",
+          "fileContent": "={{ $json.updatedJson }}",
+          "commitMessage": "chore: desativar ofertas esgotadas automaticamente"
+        },
+        "credentials": {
+          "githubApi": {
+            "id": "6gvVOsMmCuo4SUsC",
+            "name": "GitHub account"
+          }
+        }
+      }
+    ],
+    "connections": {
+      "Agendamento 09h e 18h": {
+        "main": [
+          [
+            {
+              "node": "Ler ofertas.json do GitHub",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Ler ofertas.json do GitHub": {
+        "main": [
+          [
+            {
+              "node": "Extrair Ofertas Ativas",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Extrair Ofertas Ativas": {
+        "main": [
+          [
+            {
+              "node": "Verificar Disponibilidade da Oferta",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Verificar Disponibilidade da Oferta": {
+        "main": [
+          [
+            {
+              "node": "Marcar Ofertas Esgotadas",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Marcar Ofertas Esgotadas": {
+        "main": [
+          [
+            {
+              "node": "Houve Alteracao?",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Houve Alteracao?": {
+        "main": [
+          [
+            {
+              "node": "Commitar ofertas.json Atualizado",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      }
+    },
+    "nodeGroups": [],
+    "authors": "Pega tudo",
+    "name": null,
+    "description": null,
+    "autosaved": false,
+    "createdAt": "2026-12-06T22:04:56.031Z",
+    "updatedAt": "2026-12-06T22:04:56.031Z",
+    "workflowPublishHistory": [
+      {
+        "id": 220,
+        "workflowId": "0BoCe8PMMkWPeULd",
+        "versionId": "89b9f1bb-3244-44c9-82fa-6e92b797a95b",
+        "event": "activated",
+        "userId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-12-06T22:04:56.357Z"
+      },
+      {
+        "id": 221,
+        "workflowId": "0BoCe8PMMkWPeULd",
+        "versionId": "89b9f1bb-3244-44c9-82fa-6e92b797a95b",
+        "event": "deactivated",
+        "userId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-12-06T22:04:57.067Z"
+      },
+      {
+        "id": 222,
+        "workflowId": "0BoCe8PMMkWPeULd",
+        "versionId": "89b9f1bb-3244-44c9-82fa-6e92b797a95b",
+        "event": "activated",
+        "userId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-12-06T22:04:57.069Z"
+      }
+    ]
+  },
+  "parentFolder": null
+}

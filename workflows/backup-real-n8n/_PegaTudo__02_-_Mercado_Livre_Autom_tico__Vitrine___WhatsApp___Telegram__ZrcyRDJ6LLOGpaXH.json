@@ -1,0 +1,568 @@
+{
+  "id": "ZrcyRDJ6LLOGpaXH",
+  "name": "[PegaTudo] 02 - Mercado Livre Autom�tico (Vitrine + WhatsApp + Telegram)",
+  "description": null,
+  "active": true,
+  "activeVersionId": "0caae803-3ce1-4db4-a037-333eee09f45c",
+  "createdAt": "2026-11-23T18:19:19.489Z",
+  "updatedAt": "2026-12-06T22:04:55.527Z",
+  "isArchived": false,
+  "versionId": "0caae803-3ce1-4db4-a037-333eee09f45c",
+  "versionCounter": 315,
+  "sourceWorkflowId": null,
+  "triggerCount": 1,
+  "nodes": [
+    {
+      "id": "0f6e0b6e-eb28-4d79-96e1-e509240305f1",
+      "name": "Gatilho 30 Minutos",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -128,
+        944
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 30
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "77af7c2e-e86e-4148-944e-b17c98705cb7",
+      "name": "Sorteia Categoria ML",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        112,
+        944
+      ],
+      "parameters": {
+        "jsCode": "const buscas = [\n  \"airfryer mondial\",\n  \"fone bluetooth jbl\",\n  \"smartwatch xiaomi\",\n  \"caixa de som jbl\",\n  \"parafusadeira bosch\",\n  \"echo dot alexa\",\n  \"aspirador de po vertical\",\n  \"ssd nvme 1tb\",\n  \"liquidificador oster\",\n  \"panela de pressao eletrica\"\n];\n\nconst staticData = $getWorkflowStaticData(\"global\");\nif (typeof staticData.indiceBusca !== \"number\") staticData.indiceBusca = 0;\n\nconst termo = buscas[staticData.indiceBusca % buscas.length];\nstaticData.indiceBusca += 1;\n\nreturn [\n  {\n    json: {\n      termo,\n      grupoId: \"120363432249910644@g.us\",\n      linkGrupoVip: \"https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE\"\n    }\n  }\n];"
+      }
+    },
+    {
+      "id": "f62cd468-52f5-42d5-896c-19b8fe124c51",
+      "name": "Busca API Oficial ML",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        352,
+        944
+      ],
+      "parameters": {
+        "jsCode": "const html = String($json.data || $json.body || '');\nconst htmlLower = html.toLowerCase();\nconst termosIndisponiveis = [\n  'publica��o pausada','an�ncio pausado','produto indispon�vel',\n  'sem estoque','n�o est� dispon�vel','p�gina n�o encontrada','verify/traffic/error'\n];\nconst indisponivel = termosIndisponiveis.some(t => htmlLower.includes(t));\nconst temPrecoAtivo = /ui-pdp-price|andes-money-amount__fraction/.test(html);\nconst imgMatch = html.match(/https:\\/\\/http2\\.mlstatic\\.com\\/D_NQ_NP_[^\"'\\\\\\s]+\\.(?:jpg|webp)/i);\nconst imagemReal = imgMatch ? imgMatch[0].replace(/-[A-Z]\\.(jpg|webp)$/i, '-O.jpg') : ($json.imagem || '');\n\nif (indisponivel || !temPrecoAtivo || !imagemReal || !imagemReal.includes('mlstatic.com')) {\n  return [];\n}\nreturn [{ json: { ...$json, imagem: imagemReal } }];"
+      }
+    },
+    {
+      "id": "59fcb806-8e0f-478b-8cd0-60b9120fe08f",
+      "name": "Disparo Evolution API",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        624,
+        944
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://163.176.38.216:8080/message/sendMedia/whatsapp-pegatudo",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "apikey",
+              "value": "477C629A-AC45-44EE-887F-3FB393C08A9B"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ number: $json.grupoId, mediatype: \"image\", mimetype: \"image/jpeg\", caption: $json.textoMensagem, media: $json.urlImagem }) }}",
+        "options": {
+          "timeout": 15000
+        }
+      }
+    },
+    {
+      "id": "ml-tg-1",
+      "name": "Enviar Telegram @pegatudo_ofertas",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "onError": "continueErrorOutput",
+      "position": [
+        880,
+        460
+      ],
+      "parameters": {
+        "specifyBody": "json",
+        "sendBody": true,
+        "method": "POST",
+        "options": {
+          "timeout": 15000
+        },
+        "jsonBody": "={{ JSON.stringify({ chat_id: \"@pegatudo_ofertas\", photo: $json.imagem, caption: $json.textoMensagem, reply_markup: { inline_keyboard: [[ { text: \"?? Comprar no Mercado Livre\", url: $json.linkAfiliado }, { text: \"?? Ver na Vitrine\", url: \"https://pegatudo-vitrine.pages.dev/?oferta=\" + encodeURIComponent(String($json.id || \"\")) } ]] } }) }}",
+        "url": "https://api.telegram.org/bot8722638409:AAGKVvbMnEOqrh1GBX_YZMeDkDf81fDJ1ic/sendPhoto"
+      }
+    },
+    {
+      "id": "ml-gh-read",
+      "name": "Ler ofertas.json e SHA do GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        880,
+        680
+      ],
+      "parameters": {
+        "method": "GET",
+        "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json?ref=main",
+        "nodeCredentialType": "githubApi",
+        "options": {
+          "timeout": 15000
+        },
+        "authentication": "predefinedCredentialType"
+      },
+      "credentials": {
+        "githubApi": {
+          "id": "6gvVOsMmCuo4SUsC",
+          "name": "GitHub account"
+        }
+      }
+    },
+    {
+      "id": "ml-gh-merge",
+      "name": "Mesclar oferta e preparar Base64",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1120,
+        680
+      ],
+      "parameters": {
+        "jsCode": "const item = $('Busca API Oficial ML').first().json;\nconst gh = $input.first().json;\nconst rawContent = String(gh.content || '').replace(/\\n/g, '');\nconst data = JSON.parse(Buffer.from(rawContent, 'base64').toString('utf8'));\nif (!Array.isArray(data.ofertas)) data.ofertas = [];\nconst nowIso = new Date().toISOString();\nconst novaOferta = {\n  id: item.id,\n  loja: 'mercadolivre',\n  categoria: item.categoria || 'ACHADINHOS',\n  titulo: item.titulo,\n  precoDe: item.precoAntigo || 0,\n  precoPor: item.preco || 0,\n  preco_original: item.precoAntigo || 0,\n  imagem: item.imagem,\n  linkAfiliado: item.linkAfiliado,\n  adicionadoEm: nowIso,\n  atualizadoEm: nowIso,\n  ativo: true,\n};\nconst idx = data.ofertas.findIndex((o) => o.id === novaOferta.id || o.linkAfiliado === novaOferta.linkAfiliado);\nif (idx >= 0) data.ofertas[idx] = novaOferta;\nelse data.ofertas.unshift(novaOferta);\nif (data.config) data.config.atualizadoEm = nowIso;\nconst contentBase64 = Buffer.from(JSON.stringify(data, null, 2) + '\\n', 'utf8').toString('base64');\nreturn [{ json: { ...item, sha: gh.sha, contentBase64, commitMessage: `feat: add mercadolivre offer ${novaOferta.id}` } }];"
+      }
+    },
+    {
+      "id": "ml-gh-put",
+      "name": "Atualizar ofertas.json no GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1360,
+        680
+      ],
+      "parameters": {
+        "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json",
+        "method": "PUT",
+        "authentication": "predefinedCredentialType",
+        "jsonBody": "={{ JSON.stringify({ message: $json.commitMessage, content: $json.contentBase64, sha: $json.sha, branch: \"main\" }) }}",
+        "nodeCredentialType": "githubApi",
+        "specifyBody": "json",
+        "options": {
+          "timeout": 15000
+        },
+        "sendBody": true
+      },
+      "credentials": {
+        "githubApi": {
+          "id": "6gvVOsMmCuo4SUsC",
+          "name": "GitHub account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Gatilho 30 Minutos": {
+      "main": [
+        [
+          {
+            "node": "Sorteia Categoria ML",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sorteia Categoria ML": {
+      "main": [
+        [
+          {
+            "node": "Busca API Oficial ML",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Busca API Oficial ML": {
+      "main": [
+        [
+          {
+            "node": "Disparo Evolution API",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Enviar Telegram @pegatudo_ofertas",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Ler ofertas.json e SHA do GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ler ofertas.json e SHA do GitHub": {
+      "main": [
+        [
+          {
+            "node": "Mesclar oferta e preparar Base64",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mesclar oferta e preparar Base64": {
+      "main": [
+        [
+          {
+            "node": "Atualizar ofertas.json no GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "nodeGroups": [],
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "staticData": {
+    "node:A cada 5 Minutos": {
+      "recurrenceRules": [
+        null
+      ],
+      "recurrenceRuleSignatures": [
+        null
+      ]
+    },
+    "node:Gatilho 30 Minutos": {
+      "recurrenceRules": [
+        null
+      ],
+      "recurrenceRuleSignatures": [
+        null
+      ]
+    },
+    "global": {
+      "indiceBusca": 46,
+      "mlbsEnviados": [],
+      "refreshToken": "TG-6b15c72c20cf580001e607c6-40013543",
+      "accessToken": "APP_USR-2224047907251603-120616-a6258747a3b69d0a60254b9b33cee055-40013543",
+      "tokenExpiraEm": 1796610956277
+    }
+  },
+  "pinData": {},
+  "meta": {},
+  "tags": [],
+  "shared": [
+    {
+      "role": "workflow:owner",
+      "workflowId": "ZrcyRDJ6LLOGpaXH",
+      "projectId": "Jk7hgRW78ImYzbFH",
+      "project": {
+        "id": "Jk7hgRW78ImYzbFH",
+        "name": "Pega tudo <pegatudo.loja@gmail.com>",
+        "type": "personal",
+        "icon": null,
+        "description": null,
+        "customTelemetryTags": [],
+        "creatorId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-10-27T19:17:10.666Z",
+        "updatedAt": "2026-10-28T05:07:12.511Z"
+      },
+      "createdAt": "2026-11-23T18:19:19.494Z",
+      "updatedAt": "2026-11-23T18:19:19.494Z"
+    }
+  ],
+  "activeVersion": {
+    "versionId": "0caae803-3ce1-4db4-a037-333eee09f45c",
+    "workflowId": "ZrcyRDJ6LLOGpaXH",
+    "nodes": [
+      {
+        "id": "0f6e0b6e-eb28-4d79-96e1-e509240305f1",
+        "name": "Gatilho 30 Minutos",
+        "type": "n8n-nodes-base.scheduleTrigger",
+        "typeVersion": 1.2,
+        "position": [
+          -128,
+          944
+        ],
+        "parameters": {
+          "rule": {
+            "interval": [
+              {
+                "field": "minutes",
+                "minutesInterval": 30
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "77af7c2e-e86e-4148-944e-b17c98705cb7",
+        "name": "Sorteia Categoria ML",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          112,
+          944
+        ],
+        "parameters": {
+          "jsCode": "const buscas = [\n  \"airfryer mondial\",\n  \"fone bluetooth jbl\",\n  \"smartwatch xiaomi\",\n  \"caixa de som jbl\",\n  \"parafusadeira bosch\",\n  \"echo dot alexa\",\n  \"aspirador de po vertical\",\n  \"ssd nvme 1tb\",\n  \"liquidificador oster\",\n  \"panela de pressao eletrica\"\n];\n\nconst staticData = $getWorkflowStaticData(\"global\");\nif (typeof staticData.indiceBusca !== \"number\") staticData.indiceBusca = 0;\n\nconst termo = buscas[staticData.indiceBusca % buscas.length];\nstaticData.indiceBusca += 1;\n\nreturn [\n  {\n    json: {\n      termo,\n      grupoId: \"120363432249910644@g.us\",\n      linkGrupoVip: \"https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE\"\n    }\n  }\n];"
+        }
+      },
+      {
+        "id": "f62cd468-52f5-42d5-896c-19b8fe124c51",
+        "name": "Busca API Oficial ML",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          352,
+          944
+        ],
+        "parameters": {
+          "jsCode": "const html = String($json.data || $json.body || '');\nconst htmlLower = html.toLowerCase();\nconst termosIndisponiveis = [\n  'publica��o pausada','an�ncio pausado','produto indispon�vel',\n  'sem estoque','n�o est� dispon�vel','p�gina n�o encontrada','verify/traffic/error'\n];\nconst indisponivel = termosIndisponiveis.some(t => htmlLower.includes(t));\nconst temPrecoAtivo = /ui-pdp-price|andes-money-amount__fraction/.test(html);\nconst imgMatch = html.match(/https:\\/\\/http2\\.mlstatic\\.com\\/D_NQ_NP_[^\"'\\\\\\s]+\\.(?:jpg|webp)/i);\nconst imagemReal = imgMatch ? imgMatch[0].replace(/-[A-Z]\\.(jpg|webp)$/i, '-O.jpg') : ($json.imagem || '');\n\nif (indisponivel || !temPrecoAtivo || !imagemReal || !imagemReal.includes('mlstatic.com')) {\n  return [];\n}\nreturn [{ json: { ...$json, imagem: imagemReal } }];"
+        }
+      },
+      {
+        "id": "59fcb806-8e0f-478b-8cd0-60b9120fe08f",
+        "name": "Disparo Evolution API",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [
+          624,
+          944
+        ],
+        "parameters": {
+          "method": "POST",
+          "url": "http://163.176.38.216:8080/message/sendMedia/whatsapp-pegatudo",
+          "sendHeaders": true,
+          "headerParameters": {
+            "parameters": [
+              {
+                "name": "apikey",
+                "value": "477C629A-AC45-44EE-887F-3FB393C08A9B"
+              }
+            ]
+          },
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={{ JSON.stringify({ number: $json.grupoId, mediatype: \"image\", mimetype: \"image/jpeg\", caption: $json.textoMensagem, media: $json.urlImagem }) }}",
+          "options": {
+            "timeout": 15000
+          }
+        }
+      },
+      {
+        "id": "ml-tg-1",
+        "name": "Enviar Telegram @pegatudo_ofertas",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "onError": "continueErrorOutput",
+        "position": [
+          880,
+          460
+        ],
+        "parameters": {
+          "specifyBody": "json",
+          "sendBody": true,
+          "method": "POST",
+          "options": {
+            "timeout": 15000
+          },
+          "jsonBody": "={{ JSON.stringify({ chat_id: \"@pegatudo_ofertas\", photo: $json.imagem, caption: $json.textoMensagem, reply_markup: { inline_keyboard: [[ { text: \"?? Comprar no Mercado Livre\", url: $json.linkAfiliado }, { text: \"?? Ver na Vitrine\", url: \"https://pegatudo-vitrine.pages.dev/?oferta=\" + encodeURIComponent(String($json.id || \"\")) } ]] } }) }}",
+          "url": "https://api.telegram.org/bot8722638409:AAGKVvbMnEOqrh1GBX_YZMeDkDf81fDJ1ic/sendPhoto"
+        }
+      },
+      {
+        "id": "ml-gh-read",
+        "name": "Ler ofertas.json e SHA do GitHub",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [
+          880,
+          680
+        ],
+        "parameters": {
+          "method": "GET",
+          "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json?ref=main",
+          "nodeCredentialType": "githubApi",
+          "options": {
+            "timeout": 15000
+          },
+          "authentication": "predefinedCredentialType"
+        },
+        "credentials": {
+          "githubApi": {
+            "id": "6gvVOsMmCuo4SUsC",
+            "name": "GitHub account"
+          }
+        }
+      },
+      {
+        "id": "ml-gh-merge",
+        "name": "Mesclar oferta e preparar Base64",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          1120,
+          680
+        ],
+        "parameters": {
+          "jsCode": "const item = $('Busca API Oficial ML').first().json;\nconst gh = $input.first().json;\nconst rawContent = String(gh.content || '').replace(/\\n/g, '');\nconst data = JSON.parse(Buffer.from(rawContent, 'base64').toString('utf8'));\nif (!Array.isArray(data.ofertas)) data.ofertas = [];\nconst nowIso = new Date().toISOString();\nconst novaOferta = {\n  id: item.id,\n  loja: 'mercadolivre',\n  categoria: item.categoria || 'ACHADINHOS',\n  titulo: item.titulo,\n  precoDe: item.precoAntigo || 0,\n  precoPor: item.preco || 0,\n  preco_original: item.precoAntigo || 0,\n  imagem: item.imagem,\n  linkAfiliado: item.linkAfiliado,\n  adicionadoEm: nowIso,\n  atualizadoEm: nowIso,\n  ativo: true,\n};\nconst idx = data.ofertas.findIndex((o) => o.id === novaOferta.id || o.linkAfiliado === novaOferta.linkAfiliado);\nif (idx >= 0) data.ofertas[idx] = novaOferta;\nelse data.ofertas.unshift(novaOferta);\nif (data.config) data.config.atualizadoEm = nowIso;\nconst contentBase64 = Buffer.from(JSON.stringify(data, null, 2) + '\\n', 'utf8').toString('base64');\nreturn [{ json: { ...item, sha: gh.sha, contentBase64, commitMessage: `feat: add mercadolivre offer ${novaOferta.id}` } }];"
+        }
+      },
+      {
+        "id": "ml-gh-put",
+        "name": "Atualizar ofertas.json no GitHub",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [
+          1360,
+          680
+        ],
+        "parameters": {
+          "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json",
+          "method": "PUT",
+          "authentication": "predefinedCredentialType",
+          "jsonBody": "={{ JSON.stringify({ message: $json.commitMessage, content: $json.contentBase64, sha: $json.sha, branch: \"main\" }) }}",
+          "nodeCredentialType": "githubApi",
+          "specifyBody": "json",
+          "options": {
+            "timeout": 15000
+          },
+          "sendBody": true
+        },
+        "credentials": {
+          "githubApi": {
+            "id": "6gvVOsMmCuo4SUsC",
+            "name": "GitHub account"
+          }
+        }
+      }
+    ],
+    "connections": {
+      "Gatilho 30 Minutos": {
+        "main": [
+          [
+            {
+              "node": "Sorteia Categoria ML",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Sorteia Categoria ML": {
+        "main": [
+          [
+            {
+              "node": "Busca API Oficial ML",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Busca API Oficial ML": {
+        "main": [
+          [
+            {
+              "node": "Disparo Evolution API",
+              "type": "main",
+              "index": 0
+            },
+            {
+              "node": "Enviar Telegram @pegatudo_ofertas",
+              "type": "main",
+              "index": 0
+            },
+            {
+              "node": "Ler ofertas.json e SHA do GitHub",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Ler ofertas.json e SHA do GitHub": {
+        "main": [
+          [
+            {
+              "node": "Mesclar oferta e preparar Base64",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Mesclar oferta e preparar Base64": {
+        "main": [
+          [
+            {
+              "node": "Atualizar ofertas.json no GitHub",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      }
+    },
+    "nodeGroups": [],
+    "authors": "Pega tudo",
+    "name": null,
+    "description": null,
+    "autosaved": false,
+    "createdAt": "2026-12-06T22:04:55.529Z",
+    "updatedAt": "2026-12-06T22:04:55.529Z",
+    "workflowPublishHistory": [
+      {
+        "id": 216,
+        "workflowId": "ZrcyRDJ6LLOGpaXH",
+        "versionId": "0caae803-3ce1-4db4-a037-333eee09f45c",
+        "event": "activated",
+        "userId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-12-06T22:04:55.663Z"
+      },
+      {
+        "id": 217,
+        "workflowId": "ZrcyRDJ6LLOGpaXH",
+        "versionId": "0caae803-3ce1-4db4-a037-333eee09f45c",
+        "event": "deactivated",
+        "userId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-12-06T22:04:55.847Z"
+      },
+      {
+        "id": 218,
+        "workflowId": "ZrcyRDJ6LLOGpaXH",
+        "versionId": "0caae803-3ce1-4db4-a037-333eee09f45c",
+        "event": "activated",
+        "userId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-12-06T22:04:55.848Z"
+      }
+    ]
+  },
+  "parentFolder": null
+}

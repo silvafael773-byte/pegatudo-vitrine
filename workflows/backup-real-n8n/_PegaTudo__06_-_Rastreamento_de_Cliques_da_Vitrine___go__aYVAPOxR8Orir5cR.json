@@ -1,0 +1,287 @@
+{
+  "id": "aYVAPOxR8Orir5cR",
+  "name": "[PegaTudo] 06 - Rastreamento de Cliques da Vitrine (/go)",
+  "description": "Recebe cliques assincronos da rota /go da vitrine PegaTudo e registra na Data Table PegaTudo_Cliques.",
+  "active": true,
+  "activeVersionId": "61c406b4-3e4c-458a-8acc-7264e64cd6b1",
+  "createdAt": "2026-11-27T11:11:47.979Z",
+  "updatedAt": "2026-12-06T18:41:12.807Z",
+  "isArchived": false,
+  "versionId": "61c406b4-3e4c-458a-8acc-7264e64cd6b1",
+  "versionCounter": 3,
+  "sourceWorkflowId": null,
+  "triggerCount": 1,
+  "nodes": [
+    {
+      "id": "4f86a73e-9542-40e4-90fc-5b12358e3e64",
+      "name": "Receber Clique Vitrine",
+      "webhookId": "3f2d0d9f-a377-41db-a1c4-be281e3f4fb8",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "pegatudo-click",
+        "authentication": "none",
+        "responseMode": "onReceived",
+        "options": {
+          "allowedOrigins": "*"
+        }
+      }
+    },
+    {
+      "id": "6e91bc8b-6abc-420c-bf30-e169dcab7d9e",
+      "name": "Registrar Clique na Tabela",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        224,
+        0
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "insert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "fHu1aMl6qXjSU4F4"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ofertaId": "={{ String($json.body?.id || \"\") }}",
+            "loja": "={{ String($json.body?.loja || \"\") }}",
+            "categoria": "={{ String($json.body?.categoria || \"\") }}",
+            "origem": "={{ String($json.body?.origem || \"grade\") }}"
+          },
+          "schema": [
+            {
+              "id": "ofertaId",
+              "displayName": "ofertaId",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "loja",
+              "displayName": "loja",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "categoria",
+              "displayName": "categoria",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "origem",
+              "displayName": "origem",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Receber Clique Vitrine": {
+      "main": [
+        [
+          {
+            "node": "Registrar Clique na Tabela",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "nodeGroups": [],
+  "settings": {
+    "executionOrder": "v1",
+    "availableInMCP": true,
+    "errorWorkflow": "nJWkfcvLMisfzuto"
+  },
+  "staticData": null,
+  "pinData": null,
+  "meta": {
+    "aiBuilderAssisted": true,
+    "builderVariant": "mcp"
+  },
+  "tags": [],
+  "shared": [
+    {
+      "role": "workflow:owner",
+      "workflowId": "aYVAPOxR8Orir5cR",
+      "projectId": "Jk7hgRW78ImYzbFH",
+      "project": {
+        "id": "Jk7hgRW78ImYzbFH",
+        "name": "Pega tudo <pegatudo.loja@gmail.com>",
+        "type": "personal",
+        "icon": null,
+        "description": null,
+        "customTelemetryTags": [],
+        "creatorId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-10-27T19:17:10.666Z",
+        "updatedAt": "2026-10-28T05:07:12.511Z"
+      },
+      "createdAt": "2026-11-27T11:11:47.983Z",
+      "updatedAt": "2026-11-27T11:11:47.983Z"
+    }
+  ],
+  "activeVersion": {
+    "versionId": "61c406b4-3e4c-458a-8acc-7264e64cd6b1",
+    "workflowId": "aYVAPOxR8Orir5cR",
+    "nodes": [
+      {
+        "id": "4f86a73e-9542-40e4-90fc-5b12358e3e64",
+        "name": "Receber Clique Vitrine",
+        "type": "n8n-nodes-base.webhook",
+        "typeVersion": 2.2,
+        "position": [
+          0,
+          0
+        ],
+        "parameters": {
+          "httpMethod": "POST",
+          "path": "pegatudo-click",
+          "authentication": "none",
+          "responseMode": "onReceived",
+          "options": {
+            "allowedOrigins": "*"
+          }
+        },
+        "webhookId": "3f2d0d9f-a377-41db-a1c4-be281e3f4fb8"
+      },
+      {
+        "id": "6e91bc8b-6abc-420c-bf30-e169dcab7d9e",
+        "name": "Registrar Clique na Tabela",
+        "type": "n8n-nodes-base.dataTable",
+        "typeVersion": 1.1,
+        "position": [
+          224,
+          0
+        ],
+        "parameters": {
+          "resource": "row",
+          "operation": "insert",
+          "dataTableId": {
+            "__rl": true,
+            "mode": "id",
+            "value": "fHu1aMl6qXjSU4F4"
+          },
+          "columns": {
+            "mappingMode": "defineBelow",
+            "value": {
+              "ofertaId": "={{ String($json.body?.id || \"\") }}",
+              "loja": "={{ String($json.body?.loja || \"\") }}",
+              "categoria": "={{ String($json.body?.categoria || \"\") }}",
+              "origem": "={{ String($json.body?.origem || \"grade\") }}"
+            },
+            "schema": [
+              {
+                "id": "ofertaId",
+                "displayName": "ofertaId",
+                "required": false,
+                "defaultMatch": false,
+                "display": true,
+                "type": "string",
+                "canBeUsedToMatch": true
+              },
+              {
+                "id": "loja",
+                "displayName": "loja",
+                "required": false,
+                "defaultMatch": false,
+                "display": true,
+                "type": "string",
+                "canBeUsedToMatch": true
+              },
+              {
+                "id": "categoria",
+                "displayName": "categoria",
+                "required": false,
+                "defaultMatch": false,
+                "display": true,
+                "type": "string",
+                "canBeUsedToMatch": true
+              },
+              {
+                "id": "origem",
+                "displayName": "origem",
+                "required": false,
+                "defaultMatch": false,
+                "display": true,
+                "type": "string",
+                "canBeUsedToMatch": true
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "connections": {
+      "Receber Clique Vitrine": {
+        "main": [
+          [
+            {
+              "node": "Registrar Clique na Tabela",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      }
+    },
+    "nodeGroups": [],
+    "authors": "Pega tudo (via MCP)",
+    "name": "Versao inicial - Click Tracker /go",
+    "description": "Webhook de rastreamento de cliques /go gravando na Data Table PegaTudo_Cliques",
+    "autosaved": false,
+    "createdAt": "2026-11-27T11:11:47.986Z",
+    "updatedAt": "2026-11-27T11:11:47.986Z",
+    "workflowPublishHistory": [
+      {
+        "id": 129,
+        "workflowId": "aYVAPOxR8Orir5cR",
+        "versionId": "61c406b4-3e4c-458a-8acc-7264e64cd6b1",
+        "event": "activated",
+        "userId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-11-27T11:12:47.453Z"
+      },
+      {
+        "id": 182,
+        "workflowId": "aYVAPOxR8Orir5cR",
+        "versionId": "61c406b4-3e4c-458a-8acc-7264e64cd6b1",
+        "event": "deactivated",
+        "userId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-12-06T18:41:12.912Z"
+      },
+      {
+        "id": 183,
+        "workflowId": "aYVAPOxR8Orir5cR",
+        "versionId": "61c406b4-3e4c-458a-8acc-7264e64cd6b1",
+        "event": "activated",
+        "userId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-12-06T18:41:12.913Z"
+      }
+    ]
+  },
+  "parentFolder": null
+}

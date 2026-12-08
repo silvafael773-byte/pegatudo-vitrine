@@ -1,0 +1,555 @@
+{
+  "id": "rIk8Ffz7ocAzDVME",
+  "name": "[HOMOLOG] PegaTudo - Mercado Livre Blindado V2",
+  "active": false,
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0,30 * * * *"
+            }
+          ]
+        }
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e001",
+      "name": "Agendamento a cada 20 min",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json?ref=main",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 15000
+        }
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e008",
+      "name": "Ler ofertas.json e SHA do GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1540,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "i001",
+              "leftValue": "={{ $json.shouldUpdate }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e010",
+      "name": "Ha alteracoes para publicar?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1980,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "PUT",
+        "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { message: $json.commitMessage, content: $json.contentBase64, sha: $json.sha, branch: 'main' } }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 15000
+        }
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e011",
+      "name": "Atualizar ofertas.json no GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2200,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "i002",
+              "leftValue": "={{ $json.isJanelaWhatsApp }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e013",
+      "name": "Dentro da janela WhatsApp?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2640,
+        -140
+      ]
+    },
+    {
+      "parameters": {
+        "batchSize": 1,
+        "options": {}
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e014",
+      "name": "Loop WhatsApp (1 por vez)",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        2860,
+        -140
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 2,
+        "unit": "seconds"
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e015",
+      "name": "Intervalo WhatsApp (2 s)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        3080,
+        -140
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.EVOLUTION_API_URL + '/message/sendText/' + encodeURIComponent($json.EVOLUTION_INSTANCE) }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { number: $json.WHATSAPP_DESTINO, text: $json.whatsappText, delay: 1200, linkPreview: true } }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e016",
+      "name": "Enviar WhatsApp (Evolution API)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        3300,
+        -140
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {},
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e020",
+      "name": "Registrar erro WhatsApp",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        3300,
+        20
+      ]
+    },
+    {
+      "parameters": {
+        "batchSize": 1,
+        "options": {}
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e017",
+      "name": "Loop Telegram (1 por vez)",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        2640,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 1,
+        "unit": "seconds"
+      },
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e018",
+      "name": "Intervalo Telegram (1 s)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        2860,
+        220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "1a7b27c0-7af3-4f91-a3ec-56f841f2e021",
+      "name": "Registrar erro Telegram",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        3080,
+        380
+      ]
+    }
+  ],
+  "connections": {
+    "Agendamento a cada 20 min": {
+      "main": [
+        [
+          {
+            "node": "Configuracao Mercado Livre e canais",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filtro de frequencia SP": {
+      "main": [
+        [
+          {
+            "node": "Assinar busca Mercado Livre (SHA-256 puro)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Assinar busca Mercado Livre (SHA-256 puro)": {
+      "main": [
+        [
+          {
+            "node": "Consultar Mercado Livre GraphQL (produtos + campanhas)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Formatar ofertas Mercado Livre": {
+      "main": [
+        [
+          {
+            "node": "Agrupar ofertas Mercado Livre",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Agrupar ofertas Mercado Livre": {
+      "main": [
+        [
+          {
+            "node": "Ler ofertas.json e SHA do GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ler ofertas.json e SHA do GitHub": {
+      "main": [
+        [
+          {
+            "node": "Mesclar ofertas e preparar Base64",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mesclar ofertas e preparar Base64": {
+      "main": [
+        [
+          {
+            "node": "Ha alteracoes para publicar?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ha alteracoes para publicar?": {
+      "main": [
+        [
+          {
+            "node": "Atualizar ofertas.json no GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Atualizar ofertas.json no GitHub": {
+      "main": [
+        [
+          {
+            "node": "Preparar mensagens dos itens alterados",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preparar mensagens dos itens alterados": {
+      "main": [
+        [
+          {
+            "node": "Dentro da janela WhatsApp?",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Loop Telegram (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dentro da janela WhatsApp?": {
+      "main": [
+        [
+          {
+            "node": "Loop WhatsApp (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Loop WhatsApp (1 por vez)": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Intervalo WhatsApp (2 s)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Intervalo WhatsApp (2 s)": {
+      "main": [
+        [
+          {
+            "node": "Enviar WhatsApp (Evolution API)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enviar WhatsApp (Evolution API)": {
+      "main": [
+        [
+          {
+            "node": "Loop WhatsApp (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Registrar erro WhatsApp",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Registrar erro WhatsApp": {
+      "main": [
+        [
+          {
+            "node": "Loop WhatsApp (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Telegram (1 por vez)": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Intervalo Telegram (1 s)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Intervalo Telegram (1 s)": {
+      "main": [
+        [
+          {
+            "node": "Enviar Telegram @pegatudo_ofertas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enviar Telegram @pegatudo_ofertas": {
+      "main": [
+        [
+          {
+            "node": "Loop Telegram (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Registrar erro Telegram",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Registrar erro Telegram": {
+      "main": [
+        [
+          {
+            "node": "Loop Telegram (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Consultar Mercado Livre GraphQL (produtos + campanhas)": {
+      "main": [
+        [
+          {
+            "node": "Formatar ofertas Mercado Livre",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Configuracao Mercado Livre e canais": {
+      "main": [
+        [
+          {
+            "node": "Filtro de frequencia SP",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Sao_Paulo"
+  },
+  "versionId": "2f786ede-dfc2-4c79-93da-849e1b6ed110",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "pinData": {}
+}

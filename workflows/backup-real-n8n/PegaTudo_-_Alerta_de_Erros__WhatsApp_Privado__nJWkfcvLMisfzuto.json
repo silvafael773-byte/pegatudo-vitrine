@@ -1,0 +1,105 @@
+{
+  "id": "nJWkfcvLMisfzuto",
+  "name": "PegaTudo - Alerta de Erros (WhatsApp Privado)",
+  "description": "Recebe falhas de workflows do PegaTudo via Error Trigger e envia alerta no WhatsApp privado via Evolution API.",
+  "active": false,
+  "activeVersionId": null,
+  "createdAt": "2026-11-27T10:45:28.892Z",
+  "updatedAt": "2026-11-27T10:45:46.724Z",
+  "isArchived": false,
+  "versionId": "d7495ee3-d947-45d0-a9dc-11598f2b955f",
+  "versionCounter": 1,
+  "sourceWorkflowId": null,
+  "triggerCount": 0,
+  "nodes": [
+    {
+      "id": "893cf06d-c837-4542-bcf5-bd4b615e7147",
+      "name": "Capturar Erro de Workflow",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "c2631090-3247-4eb3-aac3-b710cdcbcf79",
+      "name": "Enviar Alerta no WhatsApp Privado",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        224,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://163.176.38.216:8080/message/sendText/whatsapp-pegatudo",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ number: \"5512991239051@s.whatsapp.net\", text: \"⚠️ *ERRO NO WORKFLOW N8N*\\n\\n📌 *Workflow:* \" + ($json.workflow?.name || \"Desconhecido\") + \"\\n❌ *Nó:* \" + ($json.execution?.lastNodeExecuted || \"N/A\") + \"\\n📝 *Motivo:* \" + ($json.execution?.error?.message || \"Erro desconhecido\") + \"\\n🔗 *Execução:* \" + ($json.execution?.url || \"\") }) }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "5LJmvzMiqQlCJodv",
+          "name": "Header Auth account"
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    }
+  ],
+  "connections": {
+    "Capturar Erro de Workflow": {
+      "main": [
+        [
+          {
+            "node": "Enviar Alerta no WhatsApp Privado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "nodeGroups": [],
+  "settings": {
+    "executionOrder": "v1",
+    "availableInMCP": true
+  },
+  "staticData": null,
+  "pinData": null,
+  "meta": {
+    "aiBuilderAssisted": true,
+    "builderVariant": "mcp"
+  },
+  "tags": [],
+  "shared": [
+    {
+      "role": "workflow:owner",
+      "workflowId": "nJWkfcvLMisfzuto",
+      "projectId": "Jk7hgRW78ImYzbFH",
+      "project": {
+        "id": "Jk7hgRW78ImYzbFH",
+        "name": "Pega tudo <pegatudo.loja@gmail.com>",
+        "type": "personal",
+        "icon": null,
+        "description": null,
+        "customTelemetryTags": [],
+        "creatorId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-10-27T19:17:10.666Z",
+        "updatedAt": "2026-10-28T05:07:12.511Z"
+      },
+      "createdAt": "2026-11-27T10:45:28.896Z",
+      "updatedAt": "2026-11-27T10:45:28.896Z"
+    }
+  ],
+  "activeVersion": null,
+  "parentFolder": null
+}

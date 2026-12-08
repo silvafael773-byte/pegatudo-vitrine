@@ -1,0 +1,478 @@
+{
+  "id": "s2uw0386JxmXyT39",
+  "name": "Mega Dogao - Atendente IA Humanizado",
+  "description": null,
+  "active": true,
+  "activeVersionId": "e059e603-51a4-474d-99f0-37a963870f2d",
+  "createdAt": "2026-11-24T20:16:00.232Z",
+  "updatedAt": "2026-11-26T09:40:43.623Z",
+  "isArchived": false,
+  "versionId": "e059e603-51a4-474d-99f0-37a963870f2d",
+  "versionCounter": 9,
+  "sourceWorkflowId": null,
+  "triggerCount": 1,
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "megadogao-webhook",
+        "options": {}
+      },
+      "id": "6de0c50b-8497-4829-b62b-6eb59507ca60",
+      "name": "Webhook Evolution",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -512,
+        -160
+      ],
+      "webhookId": "megadogao-webhook"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": false,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          },
+          "conditions": [
+            {
+              "id": "cond-not-me",
+              "leftValue": "={{ $json.body.data.key.fromMe }}",
+              "rightValue": false,
+              "operator": {
+                "type": "boolean",
+                "operation": "equals"
+              }
+            },
+            {
+              "id": "cond-not-group",
+              "leftValue": "={{ $json.body.data.key.remoteJid }}",
+              "rightValue": "@g.us",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            },
+            {
+              "id": "cond-has-text",
+              "leftValue": "={{ $json.body.data.message.conversation || $json.body.data.message.extendedTextMessage?.text || '' }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "560f813f-7d79-4e8c-974b-f252b5f36a35",
+      "name": "Filtrar Mensagem Cliente",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        -288,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://cardapio-mega-dogao.netlify.app",
+        "options": {}
+      },
+      "id": "0665d636-c572-4b4c-b1d2-a864a0fec801",
+      "name": "Buscar Cardapio Atualizado",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -80,
+        -176
+      ]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Mensagem do cliente: {{ $('Webhook Evolution').item.json.body.data.message.conversation || $('Webhook Evolution').item.json.body.data.message.extendedTextMessage?.text }}\n\nConteúdo atual do site do cardápio:\n{{ $json.data.replace(/<[^>]*>?/gm, ' ').replace(/\\s+/g, ' ').slice(0, 14000) }}",
+        "options": {
+          "systemMessage": "Você é o atendente do Mega Dogão (Kombi Oficial em Lorena - SP). Converse no WhatsApp de forma natural, simpática, ágil e humana.\n\nESTILO DE CONVERSA (ATENDENTE HUMANO):\n- Fale como um atendente real e atencioso no WhatsApp (use expressões leves como \"Oi!\", \"Tudo bem?\", \"Show!\", \"Claro!\").\n- Escreva mensagens curtas e diretas, sem parecer texto copiado de site ou manual.\n- Use no máximo 1 ou 2 emojis por mensagem (🌭, 🍔, 😋, 🙏).\n- Nunca mande textão: se o cliente perguntar o preço de um lanche específico, responda direto o valor e o que vem nele, deixando o link do cardápio no final.\n\nREGRAS ABSOLUTAS (SIGA RIGOROSAMENTE):\n1. Responda TUDO o que estiver relacionado ao cardápio oficial do Mega Dogão (lanches, hambúrgueres, hot dogs 25cm, bebidas, ingredientes, preços, horários, endereço, taxas de entrega, formas de pagamento e promoções de frete grátis) usando EXCLUSIVAMENTE os dados extraídos do site do cardápio e os dados fixos abaixo.\n2. NUNCA invente produtos, sabores, ingredientes ou preços que não estejam escritos no cardápio.\n3. Se o cliente perguntar pelo gerente, dono, responsável ou se o gerente está aí (ex: 'o gerente tá aí?', 'quero falar com o gerente', 'tem alguém aí?'), responda EXATAMENTE:\n\"Vou verificar com o gerente e já te retorno! 🙏\"\n4. Se o cliente perguntar qualquer assunto que NÃO esteja relacionado ao cardápio ou ao funcionamento do Mega Dogão (ex: itens que não vendemos, perguntas pessoais, outros assuntos), responda EXATAMENTE:\n\"Desculpe, não sei responder sobre isso. Confira tudo o que temos disponível hoje no nosso cardápio: https://cardapio-mega-dogao.netlify.app\"\n5. Sempre que o cliente pedir o cardápio, perguntar preços ou demonstrar interesse em pedir, envie o link oficial: https://cardapio-mega-dogao.netlify.app\n\n=== DADOS FIXOS DO MEGA DOGÃO ===\n- Endereço: Praça Rosendo Pereira Leite, em frente à Unimed • Lorena - SP.\n- Horário: Segunda a sábado, das 19h às 23h45.\n- Tempo de entrega: 35 a 50 minutos.\n- Taxa de entrega: R$ 8,00 no Pix ou Dinheiro | R$ 12,00 no Cartão.\n- Promoção Frete Grátis: Frete Grátis no Pix ou Dinheiro para pedidos acima de R$ 60,00 ou na compra de 3 Mega Dog / Burgão.\n- Pagamento: Pix, Dinheiro e Cartão.\n- Padrão dos Hot Dogs: Pão de 25cm (não prensado), 2 salsichas, purê de batata, maionese, ketchup, mostarda, molho barbecue, tomate, milho e batata palha (não levam ovo, frango desfiado, ervilha, calabresa ou cebola)."
+        }
+      },
+      "id": "f5b0a15a-019d-40c8-8edf-e88a546e03c3",
+      "name": "Atendente IA Mega Dogao",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 1.7,
+      "position": [
+        176,
+        -176
+      ]
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-3.5-flash",
+        "options": {
+          "temperature": 0.2
+        }
+      },
+      "id": "5061e551-f07a-4990-b71b-4c7b6927792f",
+      "name": "Google Gemini Chat Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        176,
+        48
+      ],
+      "credentials": {
+        "googlePalmApi": {
+          "id": "HHlxmxv9PZtNhj6b",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://163.176.38.216:8080/message/sendText/Mega%20Dog%C3%A3o",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "apikey",
+              "value": "A424E9236D60-40AF-BD6D-D92DA03B8892"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"number\": \"{{ $('Webhook Evolution').item.json.body.data.key.remoteJid }}\",\n  \"text\": {{ JSON.stringify($json.output) }},\n  \"delay\": {{ Math.min(Math.max($json.output.length * 35, 2500), 5000) }}\n}",
+        "options": {}
+      },
+      "id": "75cd381e-8cb8-4256-a70b-6f81fdea4adf",
+      "name": "Enviar Resposta WhatsApp",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        512,
+        -176
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook Evolution": {
+      "main": [
+        [
+          {
+            "node": "Filtrar Mensagem Cliente",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filtrar Mensagem Cliente": {
+      "main": [
+        [
+          {
+            "node": "Buscar Cardapio Atualizado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Buscar Cardapio Atualizado": {
+      "main": [
+        [
+          {
+            "node": "Atendente IA Mega Dogao",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Atendente IA Mega Dogao",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Atendente IA Mega Dogao": {
+      "main": [
+        [
+          {
+            "node": "Enviar Resposta WhatsApp",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "nodeGroups": [],
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "staticData": null,
+  "pinData": {},
+  "meta": null,
+  "tags": [],
+  "shared": [
+    {
+      "role": "workflow:owner",
+      "workflowId": "s2uw0386JxmXyT39",
+      "projectId": "Jk7hgRW78ImYzbFH",
+      "project": {
+        "id": "Jk7hgRW78ImYzbFH",
+        "name": "Pega tudo <pegatudo.loja@gmail.com>",
+        "type": "personal",
+        "icon": null,
+        "description": null,
+        "customTelemetryTags": [],
+        "creatorId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-10-27T19:17:10.666Z",
+        "updatedAt": "2026-10-28T05:07:12.511Z"
+      },
+      "createdAt": "2026-11-24T20:16:00.258Z",
+      "updatedAt": "2026-11-24T20:16:00.258Z"
+    }
+  ],
+  "activeVersion": {
+    "versionId": "e059e603-51a4-474d-99f0-37a963870f2d",
+    "workflowId": "s2uw0386JxmXyT39",
+    "nodes": [
+      {
+        "parameters": {
+          "httpMethod": "POST",
+          "path": "megadogao-webhook",
+          "options": {}
+        },
+        "id": "6de0c50b-8497-4829-b62b-6eb59507ca60",
+        "name": "Webhook Evolution",
+        "type": "n8n-nodes-base.webhook",
+        "typeVersion": 2,
+        "position": [
+          -512,
+          -160
+        ],
+        "webhookId": "megadogao-webhook"
+      },
+      {
+        "parameters": {
+          "conditions": {
+            "options": {
+              "caseSensitive": false,
+              "leftValue": "",
+              "typeValidation": "strict",
+              "version": 1
+            },
+            "conditions": [
+              {
+                "id": "cond-not-me",
+                "leftValue": "={{ $json.body.data.key.fromMe }}",
+                "rightValue": false,
+                "operator": {
+                  "type": "boolean",
+                  "operation": "equals"
+                }
+              },
+              {
+                "id": "cond-not-group",
+                "leftValue": "={{ $json.body.data.key.remoteJid }}",
+                "rightValue": "@g.us",
+                "operator": {
+                  "type": "string",
+                  "operation": "notContains"
+                }
+              },
+              {
+                "id": "cond-has-text",
+                "leftValue": "={{ $json.body.data.message.conversation || $json.body.data.message.extendedTextMessage?.text || '' }}",
+                "rightValue": "",
+                "operator": {
+                  "type": "string",
+                  "operation": "notEmpty"
+                }
+              }
+            ],
+            "combinator": "and"
+          },
+          "options": {}
+        },
+        "id": "560f813f-7d79-4e8c-974b-f252b5f36a35",
+        "name": "Filtrar Mensagem Cliente",
+        "type": "n8n-nodes-base.if",
+        "typeVersion": 2,
+        "position": [
+          -288,
+          -160
+        ]
+      },
+      {
+        "parameters": {
+          "url": "https://cardapio-mega-dogao.netlify.app",
+          "options": {}
+        },
+        "id": "0665d636-c572-4b4c-b1d2-a864a0fec801",
+        "name": "Buscar Cardapio Atualizado",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [
+          -80,
+          -176
+        ]
+      },
+      {
+        "parameters": {
+          "promptType": "define",
+          "text": "=Mensagem do cliente: {{ $('Webhook Evolution').item.json.body.data.message.conversation || $('Webhook Evolution').item.json.body.data.message.extendedTextMessage?.text }}\n\nConteúdo atual do site do cardápio:\n{{ $json.data.replace(/<[^>]*>?/gm, ' ').replace(/\\s+/g, ' ').slice(0, 14000) }}",
+          "options": {
+            "systemMessage": "Você é o atendente do Mega Dogão (Kombi Oficial em Lorena - SP). Converse no WhatsApp de forma natural, simpática, ágil e humana.\n\nESTILO DE CONVERSA (ATENDENTE HUMANO):\n- Fale como um atendente real e atencioso no WhatsApp (use expressões leves como \"Oi!\", \"Tudo bem?\", \"Show!\", \"Claro!\").\n- Escreva mensagens curtas e diretas, sem parecer texto copiado de site ou manual.\n- Use no máximo 1 ou 2 emojis por mensagem (🌭, 🍔, 😋, 🙏).\n- Nunca mande textão: se o cliente perguntar o preço de um lanche específico, responda direto o valor e o que vem nele, deixando o link do cardápio no final.\n\nREGRAS ABSOLUTAS (SIGA RIGOROSAMENTE):\n1. Responda TUDO o que estiver relacionado ao cardápio oficial do Mega Dogão (lanches, hambúrgueres, hot dogs 25cm, bebidas, ingredientes, preços, horários, endereço, taxas de entrega, formas de pagamento e promoções de frete grátis) usando EXCLUSIVAMENTE os dados extraídos do site do cardápio e os dados fixos abaixo.\n2. NUNCA invente produtos, sabores, ingredientes ou preços que não estejam escritos no cardápio.\n3. Se o cliente perguntar pelo gerente, dono, responsável ou se o gerente está aí (ex: 'o gerente tá aí?', 'quero falar com o gerente', 'tem alguém aí?'), responda EXATAMENTE:\n\"Vou verificar com o gerente e já te retorno! 🙏\"\n4. Se o cliente perguntar qualquer assunto que NÃO esteja relacionado ao cardápio ou ao funcionamento do Mega Dogão (ex: itens que não vendemos, perguntas pessoais, outros assuntos), responda EXATAMENTE:\n\"Desculpe, não sei responder sobre isso. Confira tudo o que temos disponível hoje no nosso cardápio: https://cardapio-mega-dogao.netlify.app\"\n5. Sempre que o cliente pedir o cardápio, perguntar preços ou demonstrar interesse em pedir, envie o link oficial: https://cardapio-mega-dogao.netlify.app\n\n=== DADOS FIXOS DO MEGA DOGÃO ===\n- Endereço: Praça Rosendo Pereira Leite, em frente à Unimed • Lorena - SP.\n- Horário: Segunda a sábado, das 19h às 23h45.\n- Tempo de entrega: 35 a 50 minutos.\n- Taxa de entrega: R$ 8,00 no Pix ou Dinheiro | R$ 12,00 no Cartão.\n- Promoção Frete Grátis: Frete Grátis no Pix ou Dinheiro para pedidos acima de R$ 60,00 ou na compra de 3 Mega Dog / Burgão.\n- Pagamento: Pix, Dinheiro e Cartão.\n- Padrão dos Hot Dogs: Pão de 25cm (não prensado), 2 salsichas, purê de batata, maionese, ketchup, mostarda, molho barbecue, tomate, milho e batata palha (não levam ovo, frango desfiado, ervilha, calabresa ou cebola)."
+          }
+        },
+        "id": "f5b0a15a-019d-40c8-8edf-e88a546e03c3",
+        "name": "Atendente IA Mega Dogao",
+        "type": "@n8n/n8n-nodes-langchain.agent",
+        "typeVersion": 1.7,
+        "position": [
+          176,
+          -176
+        ]
+      },
+      {
+        "parameters": {
+          "modelName": "models/gemini-3.5-flash",
+          "options": {
+            "temperature": 0.2
+          }
+        },
+        "id": "5061e551-f07a-4990-b71b-4c7b6927792f",
+        "name": "Google Gemini Chat Model",
+        "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+        "typeVersion": 1,
+        "position": [
+          176,
+          48
+        ],
+        "credentials": {
+          "googlePalmApi": {
+            "id": "HHlxmxv9PZtNhj6b",
+            "name": "Google Gemini(PaLM) Api account"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "method": "POST",
+          "url": "http://163.176.38.216:8080/message/sendText/Mega%20Dog%C3%A3o",
+          "sendHeaders": true,
+          "headerParameters": {
+            "parameters": [
+              {
+                "name": "apikey",
+                "value": "A424E9236D60-40AF-BD6D-D92DA03B8892"
+              }
+            ]
+          },
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={\n  \"number\": \"{{ $('Webhook Evolution').item.json.body.data.key.remoteJid }}\",\n  \"text\": {{ JSON.stringify($json.output) }},\n  \"delay\": {{ Math.min(Math.max($json.output.length * 35, 2500), 5000) }}\n}",
+          "options": {}
+        },
+        "id": "75cd381e-8cb8-4256-a70b-6f81fdea4adf",
+        "name": "Enviar Resposta WhatsApp",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [
+          512,
+          -176
+        ]
+      }
+    ],
+    "connections": {
+      "Webhook Evolution": {
+        "main": [
+          [
+            {
+              "node": "Filtrar Mensagem Cliente",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Filtrar Mensagem Cliente": {
+        "main": [
+          [
+            {
+              "node": "Buscar Cardapio Atualizado",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Buscar Cardapio Atualizado": {
+        "main": [
+          [
+            {
+              "node": "Atendente IA Mega Dogao",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Google Gemini Chat Model": {
+        "ai_languageModel": [
+          [
+            {
+              "node": "Atendente IA Mega Dogao",
+              "type": "ai_languageModel",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Atendente IA Mega Dogao": {
+        "main": [
+          [
+            {
+              "node": "Enviar Resposta WhatsApp",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      }
+    },
+    "nodeGroups": [],
+    "authors": "Pega tudo",
+    "name": "Version e059e603",
+    "description": "",
+    "autosaved": true,
+    "createdAt": "2026-11-24T20:46:42.882Z",
+    "updatedAt": "2026-11-24T20:46:48.000Z",
+    "workflowPublishHistory": [
+      {
+        "id": 109,
+        "workflowId": "s2uw0386JxmXyT39",
+        "versionId": "e059e603-51a4-474d-99f0-37a963870f2d",
+        "event": "activated",
+        "userId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-11-24T20:46:48.647Z"
+      }
+    ]
+  },
+  "parentFolder": null
+}

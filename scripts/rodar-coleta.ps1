@@ -1,0 +1,1 @@
+﻿Set-Location "C:\Users\Rafael\Desktop\pegatudo-vitrine"; node scripts/coletor-residencial.cjs; git pull --no-rebase --no-edit origin main; if ($LASTEXITCODE -ne 0) { git checkout --theirs ofertas.json; git add ofertas.json; git commit --no-edit }; git add ofertas.json .gitignore; git commit -m "chore: atualiza ofertas.json" --allow-empty; git push origin main

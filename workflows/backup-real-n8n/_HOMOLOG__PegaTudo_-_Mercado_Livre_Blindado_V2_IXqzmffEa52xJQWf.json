@@ -1,0 +1,428 @@
+{
+  "id": "IXqzmffEa52xJQWf",
+  "name": "[HOMOLOG] PegaTudo - Mercado Livre Blindado V2",
+  "description": null,
+  "active": false,
+  "activeVersionId": null,
+  "createdAt": "2026-12-07T18:45:46.672Z",
+  "updatedAt": "2026-12-07T18:46:07.525Z",
+  "isArchived": false,
+  "versionId": "f43461d2-8549-4b93-880d-58588043dd38",
+  "versionCounter": 3,
+  "sourceWorkflowId": null,
+  "triggerCount": 0,
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0,30 * * * *"
+            }
+          ]
+        }
+      },
+      "id": "3d789d28-a264-499c-83ac-ff2de24d70a4",
+      "name": "Agendamento a cada 20 min",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        144
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json?ref=main",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 15000
+        }
+      },
+      "id": "8f5cec00-995c-42dd-8943-4b9bfb2a60d3",
+      "name": "Ler ofertas.json e SHA do GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1552,
+        144
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "i001",
+              "leftValue": "={{ $json.shouldUpdate }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "647a79cc-3d91-41b3-99f1-504ddc5fc600",
+      "name": "Ha alteracoes para publicar?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1984,
+        144
+      ]
+    },
+    {
+      "parameters": {
+        "method": "PUT",
+        "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { message: $json.commitMessage, content: $json.contentBase64, sha: $json.sha, branch: 'main' } }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 15000
+        }
+      },
+      "id": "6cbb96be-b47a-4387-b15e-a9998844d2ef",
+      "name": "Atualizar ofertas.json no GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2208,
+        144
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "i002",
+              "leftValue": "={{ $json.isJanelaWhatsApp }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "8dfc3547-31fa-45e1-9e56-4854a723236b",
+      "name": "Dentro da janela WhatsApp?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2640,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "b1c7e0df-a833-43a2-b204-d9cc6c42cb85",
+      "name": "Loop WhatsApp (1 por vez)",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        2864,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 2
+      },
+      "id": "c8580aa7-40f3-4eaa-ae0c-5ba7b7160602",
+      "name": "Intervalo WhatsApp (2 s)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        3088,
+        0
+      ],
+      "webhookId": "8a69e8a4-c555-4b20-939e-d1cfdb1471f1"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.EVOLUTION_API_URL + '/message/sendText/' + encodeURIComponent($json.EVOLUTION_INSTANCE) }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { number: $json.WHATSAPP_DESTINO, text: $json.whatsappText, delay: 1200, linkPreview: true } }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "5aadc814-66fd-4aa6-9e66-0358045eafcb",
+      "name": "Enviar WhatsApp (Evolution API)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        3312,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {},
+      "id": "9eea83c6-6c8f-4432-8eb1-b14ae62c792c",
+      "name": "Registrar erro WhatsApp",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        3312,
+        160
+      ]
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "7ff66f45-45c1-419f-a09e-46dc06f4e298",
+      "name": "Loop Telegram (1 por vez)",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        2640,
+        368
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 1
+      },
+      "id": "17c29239-ec4a-4cef-92d7-4011df3edc84",
+      "name": "Intervalo Telegram (1 s)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        2864,
+        368
+      ],
+      "webhookId": "ad79db6e-897d-4ef7-96be-b487dd82c9a4"
+    },
+    {
+      "parameters": {},
+      "id": "75a40dce-312b-4b7a-96dc-bb56074f2ff6",
+      "name": "Registrar erro Telegram",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        3088,
+        528
+      ]
+    }
+  ],
+  "connections": {
+    "Ha alteracoes para publicar?": {
+      "main": [
+        [
+          {
+            "node": "Atualizar ofertas.json no GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dentro da janela WhatsApp?": {
+      "main": [
+        [
+          {
+            "node": "Loop WhatsApp (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop WhatsApp (1 por vez)": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Intervalo WhatsApp (2 s)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Intervalo WhatsApp (2 s)": {
+      "main": [
+        [
+          {
+            "node": "Enviar WhatsApp (Evolution API)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enviar WhatsApp (Evolution API)": {
+      "main": [
+        [
+          {
+            "node": "Loop WhatsApp (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Registrar erro WhatsApp",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Registrar erro WhatsApp": {
+      "main": [
+        [
+          {
+            "node": "Loop WhatsApp (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Telegram (1 por vez)": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Intervalo Telegram (1 s)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Registrar erro Telegram": {
+      "main": [
+        [
+          {
+            "node": "Loop Telegram (1 por vez)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "nodeGroups": [],
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "staticData": null,
+  "pinData": {},
+  "meta": null,
+  "tags": [],
+  "shared": [
+    {
+      "role": "workflow:owner",
+      "workflowId": "IXqzmffEa52xJQWf",
+      "projectId": "Jk7hgRW78ImYzbFH",
+      "project": {
+        "id": "Jk7hgRW78ImYzbFH",
+        "name": "Pega tudo <pegatudo.loja@gmail.com>",
+        "type": "personal",
+        "icon": null,
+        "description": null,
+        "customTelemetryTags": [],
+        "creatorId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-10-27T19:17:10.666Z",
+        "updatedAt": "2026-10-28T05:07:12.511Z"
+      },
+      "createdAt": "2026-12-07T18:45:46.674Z",
+      "updatedAt": "2026-12-07T18:45:46.674Z"
+    }
+  ],
+  "activeVersion": null,
+  "parentFolder": null
+}

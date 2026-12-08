@@ -1,0 +1,48 @@
+{
+  "id": "QfB7GF98DnPt1PFb",
+  "name": "[HOMOLOG] PegaTudo - Mercado Livre Blindado",
+  "description": null,
+  "active": false,
+  "activeVersionId": null,
+  "createdAt": "2026-12-07T18:20:17.519Z",
+  "updatedAt": "2026-12-07T18:25:09.000Z",
+  "isArchived": true,
+  "versionId": "1ef937b7-a34a-4464-ad10-d27f6893b467",
+  "versionCounter": 3,
+  "sourceWorkflowId": null,
+  "triggerCount": 0,
+  "nodes": [],
+  "connections": {},
+  "nodeGroups": [],
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "staticData": null,
+  "pinData": {},
+  "meta": null,
+  "tags": [],
+  "shared": [
+    {
+      "role": "workflow:owner",
+      "workflowId": "QfB7GF98DnPt1PFb",
+      "projectId": "Jk7hgRW78ImYzbFH",
+      "project": {
+        "id": "Jk7hgRW78ImYzbFH",
+        "name": "Pega tudo <pegatudo.loja@gmail.com>",
+        "type": "personal",
+        "icon": null,
+        "description": null,
+        "customTelemetryTags": [],
+        "creatorId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-10-27T19:17:10.666Z",
+        "updatedAt": "2026-10-28T05:07:12.511Z"
+      },
+      "createdAt": "2026-12-07T18:20:17.523Z",
+      "updatedAt": "2026-12-07T18:20:17.523Z"
+    }
+  ],
+  "activeVersion": null,
+  "parentFolder": null
+}

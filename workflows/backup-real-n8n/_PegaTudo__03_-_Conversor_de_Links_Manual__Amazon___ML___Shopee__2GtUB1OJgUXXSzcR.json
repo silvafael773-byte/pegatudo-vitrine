@@ -1,0 +1,505 @@
+{
+  "id": "2GtUB1OJgUXXSzcR",
+  "name": "[PegaTudo] 03 - Conversor de Links Manual (Amazon / ML / Shopee)",
+  "description": null,
+  "active": true,
+  "activeVersionId": "20b473a7-1523-47da-b9de-016142a07cfd",
+  "createdAt": "2026-12-06T18:08:17.390Z",
+  "updatedAt": "2026-12-06T21:18:19.634Z",
+  "isArchived": false,
+  "versionId": "20b473a7-1523-47da-b9de-016142a07cfd",
+  "versionCounter": 5,
+  "sourceWorkflowId": null,
+  "triggerCount": 1,
+  "nodes": [
+    {
+      "id": "wh-1",
+      "name": "Webhook Conversor",
+      "webhookId": "b2b52c71-bbba-442f-9915-c8a0919402a0",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        220,
+        300
+      ],
+      "parameters": {
+        "path": "pegatudo-conversor",
+        "responseMode": "onReceived",
+        "options": {},
+        "httpMethod": "POST"
+      }
+    },
+    {
+      "id": "code-1",
+      "name": "Validar e Aplicar Tag Afiliado",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        460,
+        300
+      ],
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body || $input.first().json || {};\nconst rawUrl = String(body.url || '').trim();\nif (!rawUrl) throw new Error('Informe o campo url no payload.');\n\nconst baseUrl = rawUrl.split('#')[0].split('?')[0];\nlet loja = 'outros';\nlet linkAfiliado = rawUrl;\n\nif (/amazon\\.com\\.br|amzn\\.to/i.test(rawUrl)) {\n  loja = 'amazon';\n  if (/amazon\\.com\\.br/i.test(rawUrl)) {\n    linkAfiliado = `${baseUrl}?tag=pegatudo-20`;\n  }\n} else if (/mercadolivre\\.com\\.br|mercadolibre\\.com/i.test(rawUrl)) {\n  loja = 'mercadolivre';\n  linkAfiliado = `${baseUrl}?matt_tool=45230315&matt_word=vitrine_site`;\n} else if (/shopee\\.com\\.br|s\\.shopee\\.com\\.br/i.test(rawUrl)) {\n  loja = 'shopee';\n}\n\nlet imagem = String(body.imagem || '').trim();\nif (loja === 'mercadolivre' && imagem) {\n  imagem = imagem.replace(/-I\\.jpg(\\?.*)?$/i, '-O.jpg$1');\n}\n\nconst titulo = String(body.titulo || 'Oferta PegaTudo').trim();\nconst preco = Number(body.preco || 0);\nconst precoAntigo = Number(body.precoAntigo || 0);\nconst desconto = precoAntigo > preco && preco > 0 ? Math.round(((precoAntigo - preco) / precoAntigo) * 100) : 0;\nconst id = (loja.toUpperCase() + '-' + Date.now()).slice(0, 32);\n\nconst fmt = (v) => Number(v || 0).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });\nconst whatsappText = [\n  `🔥 *${titulo}*`,\n  `🛍️ Loja: *${loja.toUpperCase()}*`,\n  preco > 0 ? `💰 Por apenas *${fmt(preco)}*${desconto > 0 ? ` (-${desconto}% OFF)` : ''}` : '',\n  '',\n  `🛒 Comprar: ${linkAfiliado}`,\n].filter(Boolean).join('\\n');\n\nreturn [{\n  json: {\n    id,\n    loja,\n    titulo,\n    preco,\n    precoAntigo,\n    desconto,\n    imagem,\n    linkAfiliado,\n    categoria: String(body.categoria || 'ACHADINHOS').toUpperCase(),\n    whatsappText,\n  },\n}];"
+      }
+    },
+    {
+      "id": "wa-1",
+      "name": "Enviar WhatsApp (Evolution API)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "onError": "continueErrorOutput",
+      "position": [
+        720,
+        200
+      ],
+      "parameters": {
+        "specifyBody": "json",
+        "method": "POST",
+        "authentication": "genericCredentialType",
+        "jsonBody": "={{ JSON.stringify({ number: \"120363432249910644@g.us\", mediatype: \"image\", media: $json.imagem, caption: $json.whatsappText, delay: 1200 }) }}",
+        "url": "http://163.176.38.216:8080/message/sendMedia/whatsapp-pegatudo",
+        "options": {
+          "timeout": 15000
+        },
+        "sendBody": true,
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "5LJmvzMiqQlCJodv",
+          "name": "Header Auth account"
+        }
+      }
+    },
+    {
+      "id": "tg-1",
+      "name": "Enviar Telegram @pegatudo_ofertas",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "onError": "continueErrorOutput",
+      "position": [
+        720,
+        420
+      ],
+      "parameters": {
+        "specifyBody": "json",
+        "sendBody": true,
+        "method": "POST",
+        "options": {
+          "timeout": 15000
+        },
+        "jsonBody": "={{ JSON.stringify({ chat_id: \"@pegatudo_ofertas\", photo: $json.imagem, caption: $json.whatsappText, reply_markup: { inline_keyboard: [[ { text: \"🛒 Comprar na Loja\", url: $json.linkAfiliado }, { text: \"👀 Ver na Vitrine\", url: \"https://pegatudo-vitrine.pages.dev/?oferta=\" + encodeURIComponent(String($json.id || \"\")) } ]] } }) }}",
+        "url": "https://api.telegram.org/bot8722638409:AAGKVvbMnEOqrh1GBX_YZMeDkDf81fDJ1ic/sendPhoto"
+      }
+    },
+    {
+      "id": "gh-read-1",
+      "name": "Ler ofertas.json e SHA do GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        720,
+        620
+      ],
+      "parameters": {
+        "method": "GET",
+        "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json?ref=main",
+        "nodeCredentialType": "githubApi",
+        "options": {
+          "timeout": 15000
+        },
+        "authentication": "predefinedCredentialType"
+      },
+      "credentials": {
+        "githubApi": {
+          "id": "6gvVOsMmCuo4SUsC",
+          "name": "GitHub account"
+        }
+      }
+    },
+    {
+      "id": "gh-merge-1",
+      "name": "Mesclar oferta e preparar Base64",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        960,
+        620
+      ],
+      "parameters": {
+        "jsCode": "const item = $('Validar e Aplicar Tag Afiliado').first().json;\nconst gh = $input.first().json;\nconst rawContent = String(gh.content || '').replace(/\\n/g, '');\nconst data = JSON.parse(Buffer.from(rawContent, 'base64').toString('utf8'));\nif (!Array.isArray(data.ofertas)) data.ofertas = [];\nconst nowIso = new Date().toISOString();\nconst novaOferta = {\n  id: item.id,\n  loja: item.loja,\n  categoria: item.categoria,\n  titulo: item.titulo,\n  precoDe: item.precoAntigo || 0,\n  precoPor: item.preco || 0,\n  preco_original: item.precoAntigo || 0,\n  imagem: item.imagem,\n  linkAfiliado: item.linkAfiliado,\n  adicionadoEm: nowIso,\n  atualizadoEm: nowIso,\n  ativo: true,\n};\nconst idx = data.ofertas.findIndex((o) => o.id === novaOferta.id || o.linkAfiliado === novaOferta.linkAfiliado);\nif (idx >= 0) data.ofertas[idx] = novaOferta;\nelse data.ofertas.unshift(novaOferta);\nif (data.config) data.config.atualizadoEm = nowIso;\nconst contentBase64 = Buffer.from(JSON.stringify(data, null, 2) + '\\n', 'utf8').toString('base64');\nreturn [{ json: { ...item, sha: gh.sha, contentBase64, commitMessage: `feat: add ${novaOferta.loja} offer ${novaOferta.id}` } }];"
+      }
+    },
+    {
+      "id": "gh-put-1",
+      "name": "Atualizar ofertas.json no GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1200,
+        620
+      ],
+      "parameters": {
+        "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json",
+        "method": "PUT",
+        "authentication": "predefinedCredentialType",
+        "jsonBody": "={{ JSON.stringify({ message: $json.commitMessage, content: $json.contentBase64, sha: $json.sha, branch: \"main\" }) }}",
+        "nodeCredentialType": "githubApi",
+        "specifyBody": "json",
+        "options": {
+          "timeout": 15000
+        },
+        "sendBody": true
+      },
+      "credentials": {
+        "githubApi": {
+          "id": "6gvVOsMmCuo4SUsC",
+          "name": "GitHub account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Webhook Conversor": {
+      "main": [
+        [
+          {
+            "node": "Validar e Aplicar Tag Afiliado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validar e Aplicar Tag Afiliado": {
+      "main": [
+        [
+          {
+            "node": "Enviar WhatsApp (Evolution API)",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Enviar Telegram @pegatudo_ofertas",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Ler ofertas.json e SHA do GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ler ofertas.json e SHA do GitHub": {
+      "main": [
+        [
+          {
+            "node": "Mesclar oferta e preparar Base64",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mesclar oferta e preparar Base64": {
+      "main": [
+        [
+          {
+            "node": "Atualizar ofertas.json no GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "nodeGroups": [],
+  "settings": {
+    "executionOrder": "v1",
+    "availableInMCP": true
+  },
+  "staticData": null,
+  "pinData": null,
+  "meta": null,
+  "tags": [],
+  "shared": [
+    {
+      "role": "workflow:owner",
+      "workflowId": "2GtUB1OJgUXXSzcR",
+      "projectId": "Jk7hgRW78ImYzbFH",
+      "project": {
+        "id": "Jk7hgRW78ImYzbFH",
+        "name": "Pega tudo <pegatudo.loja@gmail.com>",
+        "type": "personal",
+        "icon": null,
+        "description": null,
+        "customTelemetryTags": [],
+        "creatorId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-10-27T19:17:10.666Z",
+        "updatedAt": "2026-10-28T05:07:12.511Z"
+      },
+      "createdAt": "2026-12-06T18:08:17.394Z",
+      "updatedAt": "2026-12-06T18:08:17.394Z"
+    }
+  ],
+  "activeVersion": {
+    "versionId": "20b473a7-1523-47da-b9de-016142a07cfd",
+    "workflowId": "2GtUB1OJgUXXSzcR",
+    "nodes": [
+      {
+        "id": "wh-1",
+        "name": "Webhook Conversor",
+        "webhookId": "b2b52c71-bbba-442f-9915-c8a0919402a0",
+        "type": "n8n-nodes-base.webhook",
+        "typeVersion": 2,
+        "position": [
+          220,
+          300
+        ],
+        "parameters": {
+          "path": "pegatudo-conversor",
+          "responseMode": "onReceived",
+          "options": {},
+          "httpMethod": "POST"
+        }
+      },
+      {
+        "id": "code-1",
+        "name": "Validar e Aplicar Tag Afiliado",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          460,
+          300
+        ],
+        "parameters": {
+          "jsCode": "const body = $input.first().json.body || $input.first().json || {};\nconst rawUrl = String(body.url || '').trim();\nif (!rawUrl) throw new Error('Informe o campo url no payload.');\n\nconst baseUrl = rawUrl.split('#')[0].split('?')[0];\nlet loja = 'outros';\nlet linkAfiliado = rawUrl;\n\nif (/amazon\\.com\\.br|amzn\\.to/i.test(rawUrl)) {\n  loja = 'amazon';\n  if (/amazon\\.com\\.br/i.test(rawUrl)) {\n    linkAfiliado = `${baseUrl}?tag=pegatudo-20`;\n  }\n} else if (/mercadolivre\\.com\\.br|mercadolibre\\.com/i.test(rawUrl)) {\n  loja = 'mercadolivre';\n  linkAfiliado = `${baseUrl}?matt_tool=45230315&matt_word=vitrine_site`;\n} else if (/shopee\\.com\\.br|s\\.shopee\\.com\\.br/i.test(rawUrl)) {\n  loja = 'shopee';\n}\n\nlet imagem = String(body.imagem || '').trim();\nif (loja === 'mercadolivre' && imagem) {\n  imagem = imagem.replace(/-I\\.jpg(\\?.*)?$/i, '-O.jpg$1');\n}\n\nconst titulo = String(body.titulo || 'Oferta PegaTudo').trim();\nconst preco = Number(body.preco || 0);\nconst precoAntigo = Number(body.precoAntigo || 0);\nconst desconto = precoAntigo > preco && preco > 0 ? Math.round(((precoAntigo - preco) / precoAntigo) * 100) : 0;\nconst id = (loja.toUpperCase() + '-' + Date.now()).slice(0, 32);\n\nconst fmt = (v) => Number(v || 0).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });\nconst whatsappText = [\n  `🔥 *${titulo}*`,\n  `🛍️ Loja: *${loja.toUpperCase()}*`,\n  preco > 0 ? `💰 Por apenas *${fmt(preco)}*${desconto > 0 ? ` (-${desconto}% OFF)` : ''}` : '',\n  '',\n  `🛒 Comprar: ${linkAfiliado}`,\n].filter(Boolean).join('\\n');\n\nreturn [{\n  json: {\n    id,\n    loja,\n    titulo,\n    preco,\n    precoAntigo,\n    desconto,\n    imagem,\n    linkAfiliado,\n    categoria: String(body.categoria || 'ACHADINHOS').toUpperCase(),\n    whatsappText,\n  },\n}];"
+        }
+      },
+      {
+        "id": "wa-1",
+        "name": "Enviar WhatsApp (Evolution API)",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "onError": "continueErrorOutput",
+        "position": [
+          720,
+          200
+        ],
+        "parameters": {
+          "specifyBody": "json",
+          "method": "POST",
+          "authentication": "genericCredentialType",
+          "jsonBody": "={{ JSON.stringify({ number: \"120363432249910644@g.us\", mediatype: \"image\", media: $json.imagem, caption: $json.whatsappText, delay: 1200 }) }}",
+          "url": "http://163.176.38.216:8080/message/sendMedia/whatsapp-pegatudo",
+          "options": {
+            "timeout": 15000
+          },
+          "sendBody": true,
+          "genericAuthType": "httpHeaderAuth"
+        },
+        "credentials": {
+          "httpHeaderAuth": {
+            "id": "5LJmvzMiqQlCJodv",
+            "name": "Header Auth account"
+          }
+        }
+      },
+      {
+        "id": "tg-1",
+        "name": "Enviar Telegram @pegatudo_ofertas",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "onError": "continueErrorOutput",
+        "position": [
+          720,
+          420
+        ],
+        "parameters": {
+          "specifyBody": "json",
+          "sendBody": true,
+          "method": "POST",
+          "options": {
+            "timeout": 15000
+          },
+          "jsonBody": "={{ JSON.stringify({ chat_id: \"@pegatudo_ofertas\", photo: $json.imagem, caption: $json.whatsappText, reply_markup: { inline_keyboard: [[ { text: \"🛒 Comprar na Loja\", url: $json.linkAfiliado }, { text: \"👀 Ver na Vitrine\", url: \"https://pegatudo-vitrine.pages.dev/?oferta=\" + encodeURIComponent(String($json.id || \"\")) } ]] } }) }}",
+          "url": "https://api.telegram.org/bot8722638409:AAGKVvbMnEOqrh1GBX_YZMeDkDf81fDJ1ic/sendPhoto"
+        }
+      },
+      {
+        "id": "gh-read-1",
+        "name": "Ler ofertas.json e SHA do GitHub",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [
+          720,
+          620
+        ],
+        "parameters": {
+          "method": "GET",
+          "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json?ref=main",
+          "nodeCredentialType": "githubApi",
+          "options": {
+            "timeout": 15000
+          },
+          "authentication": "predefinedCredentialType"
+        },
+        "credentials": {
+          "githubApi": {
+            "id": "6gvVOsMmCuo4SUsC",
+            "name": "GitHub account"
+          }
+        }
+      },
+      {
+        "id": "gh-merge-1",
+        "name": "Mesclar oferta e preparar Base64",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          960,
+          620
+        ],
+        "parameters": {
+          "jsCode": "const item = $('Validar e Aplicar Tag Afiliado').first().json;\nconst gh = $input.first().json;\nconst rawContent = String(gh.content || '').replace(/\\n/g, '');\nconst data = JSON.parse(Buffer.from(rawContent, 'base64').toString('utf8'));\nif (!Array.isArray(data.ofertas)) data.ofertas = [];\nconst nowIso = new Date().toISOString();\nconst novaOferta = {\n  id: item.id,\n  loja: item.loja,\n  categoria: item.categoria,\n  titulo: item.titulo,\n  precoDe: item.precoAntigo || 0,\n  precoPor: item.preco || 0,\n  preco_original: item.precoAntigo || 0,\n  imagem: item.imagem,\n  linkAfiliado: item.linkAfiliado,\n  adicionadoEm: nowIso,\n  atualizadoEm: nowIso,\n  ativo: true,\n};\nconst idx = data.ofertas.findIndex((o) => o.id === novaOferta.id || o.linkAfiliado === novaOferta.linkAfiliado);\nif (idx >= 0) data.ofertas[idx] = novaOferta;\nelse data.ofertas.unshift(novaOferta);\nif (data.config) data.config.atualizadoEm = nowIso;\nconst contentBase64 = Buffer.from(JSON.stringify(data, null, 2) + '\\n', 'utf8').toString('base64');\nreturn [{ json: { ...item, sha: gh.sha, contentBase64, commitMessage: `feat: add ${novaOferta.loja} offer ${novaOferta.id}` } }];"
+        }
+      },
+      {
+        "id": "gh-put-1",
+        "name": "Atualizar ofertas.json no GitHub",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [
+          1200,
+          620
+        ],
+        "parameters": {
+          "url": "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/ofertas.json",
+          "method": "PUT",
+          "authentication": "predefinedCredentialType",
+          "jsonBody": "={{ JSON.stringify({ message: $json.commitMessage, content: $json.contentBase64, sha: $json.sha, branch: \"main\" }) }}",
+          "nodeCredentialType": "githubApi",
+          "specifyBody": "json",
+          "options": {
+            "timeout": 15000
+          },
+          "sendBody": true
+        },
+        "credentials": {
+          "githubApi": {
+            "id": "6gvVOsMmCuo4SUsC",
+            "name": "GitHub account"
+          }
+        }
+      }
+    ],
+    "connections": {
+      "Webhook Conversor": {
+        "main": [
+          [
+            {
+              "node": "Validar e Aplicar Tag Afiliado",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Validar e Aplicar Tag Afiliado": {
+        "main": [
+          [
+            {
+              "node": "Enviar WhatsApp (Evolution API)",
+              "type": "main",
+              "index": 0
+            },
+            {
+              "node": "Enviar Telegram @pegatudo_ofertas",
+              "type": "main",
+              "index": 0
+            },
+            {
+              "node": "Ler ofertas.json e SHA do GitHub",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Ler ofertas.json e SHA do GitHub": {
+        "main": [
+          [
+            {
+              "node": "Mesclar oferta e preparar Base64",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Mesclar oferta e preparar Base64": {
+        "main": [
+          [
+            {
+              "node": "Atualizar ofertas.json no GitHub",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      }
+    },
+    "nodeGroups": [],
+    "authors": "Pega tudo",
+    "name": null,
+    "description": null,
+    "autosaved": false,
+    "createdAt": "2026-12-06T21:18:19.636Z",
+    "updatedAt": "2026-12-06T21:18:19.636Z",
+    "workflowPublishHistory": [
+      {
+        "id": 212,
+        "workflowId": "2GtUB1OJgUXXSzcR",
+        "versionId": "20b473a7-1523-47da-b9de-016142a07cfd",
+        "event": "activated",
+        "userId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-12-06T21:18:19.777Z"
+      },
+      {
+        "id": 213,
+        "workflowId": "2GtUB1OJgUXXSzcR",
+        "versionId": "20b473a7-1523-47da-b9de-016142a07cfd",
+        "event": "deactivated",
+        "userId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-12-06T21:18:42.469Z"
+      },
+      {
+        "id": 214,
+        "workflowId": "2GtUB1OJgUXXSzcR",
+        "versionId": "20b473a7-1523-47da-b9de-016142a07cfd",
+        "event": "activated",
+        "userId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-12-06T21:18:42.666Z"
+      },
+      {
+        "id": 225,
+        "workflowId": "2GtUB1OJgUXXSzcR",
+        "versionId": "20b473a7-1523-47da-b9de-016142a07cfd",
+        "event": "deactivated",
+        "userId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-12-06T22:04:57.521Z"
+      },
+      {
+        "id": 226,
+        "workflowId": "2GtUB1OJgUXXSzcR",
+        "versionId": "20b473a7-1523-47da-b9de-016142a07cfd",
+        "event": "activated",
+        "userId": "bda73730-b3c3-4b74-ac84-dabef8e10205",
+        "createdAt": "2026-12-06T22:04:57.522Z"
+      }
+    ]
+  },
+  "parentFolder": null
+}
