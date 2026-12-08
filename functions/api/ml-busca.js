@@ -12,6 +12,18 @@
       }
     };
 
+    const parseNum = (v, fallback = 0) => {
+      if (typeof v === "number") return Number.isFinite(v) ? v : fallback;
+      const limpo = String(v ?? "")
+        .replace(/R\$/gi, "")
+        .replace(/\s+/g, "")
+        .replace(/\.(?=\d{3}(\D|$))/g, "")
+        .replace(",", ".")
+        .trim();
+      const n = Number(limpo);
+      return Number.isFinite(n) ? n : fallback;
+    };
+
     const [vitResLocal, catResLocal] = await Promise.all([
       fetch(`${url.origin}/ofertas.json`).catch(() => null),
       fetch(`${url.origin}/categorias.json`).catch(() => null)
@@ -38,19 +50,35 @@
 
     const normalizadas = [...listaVitrine, ...extras].map((o, idx) => {
       if (!o || typeof o !== "object") return null;
+      if (o.ativo === false) return null;
+
       const titulo = String(o.titulo || o.title || o.nome || o.name || "").trim();
-      const preco = Number(o.preco ?? o.price ?? o.valor ?? 0);
-      const precoAntigo = Number(o.precoAntigo ?? o.oldPrice ?? o.original_price ?? 0);
+      const preco = parseNum(o.precoPor ?? o.preco ?? o.price ?? o.valor, 0);
+      const precoAntigo = parseNum(o.precoDe ?? o.precoAntigo ?? o.preco_original ?? o.oldPrice ?? o.original_price, 0);
+
       let imagem = String(
         o.imagem || o.image || o.foto || o.thumbnail || o.secure_thumbnail || o.pictures?.[0]?.url || ""
       ).trim();
       if (imagem.startsWith("http://")) {
         imagem = imagem.replace(/^http:\/\//i, "https://");
       }
+
       const linkAfiliado = String(o.linkAfiliado || o.link || o.url || o.affiliateLink || "").trim();
       const id = String(o.id || `OF-${idx + 1}`).trim();
       const loja = String(o.loja || o.store || "mercadolivre").toLowerCase().trim();
-      return { ...o, id, titulo, preco, precoAntigo, imagem, linkAfiliado, loja };
+
+      return {
+        ...o,
+        id,
+        titulo,
+        preco,
+        precoPor: preco,
+        precoDe: precoAntigo || preco,
+        precoAntigo: precoAntigo || preco,
+        imagem,
+        linkAfiliado,
+        loja
+      };
     }).filter(o =>
       o &&
       o.titulo &&
