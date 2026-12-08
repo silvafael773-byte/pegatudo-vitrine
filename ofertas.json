@@ -1,11 +1,4 @@
 {
-  "config": {
-    "nomeSite": "PegaTudo Ofertas - 4 Marketplaces",
-    "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
-    "instagram": "https://instagram.com/pega.tudo.loja",
-    "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T20:54:18.299Z"
-  },
   "ofertas": [
     {
       "id": "AMAZON-1796591945896",
@@ -1738,6 +1731,106 @@
       "atualizadoEm": "2026-12-07T05:20:02.308Z",
       "notificadoEm": "2026-12-07T05:20:02.622Z",
       "ativo": true
+    },
+    {
+      "id": "ML-16602518",
+      "loja": "mercadolivre",
+      "titulo": "Liquidificador Oster OLIQ610 1400w Full 3,2L Cor Preto",
+      "preco": 299,
+      "precoAntigo": 0,
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_864038-MLA100027785333_122025-AB.webp",
+      "linkAfiliado": "https://www.mercadolivre.com.br/liquidificador-oster-oliq610-1400w-full-32l-cor-preto/p/MLB16602518?matt_tool=45230315&matt_word=vitrine_site",
+      "criadoEm": "2026-12-07T21:21:54.524Z"
+    },
+    {
+      "id": "ML-18607536",
+      "loja": "mercadolivre",
+      "titulo": "Ventilador Parede 50cm 6Pás Monta Fácil Preto Ventisol",
+      "preco": 326,
+      "precoAntigo": 0,
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_719817-MLA113216396562_072026-AB.webp",
+      "linkAfiliado": "https://www.mercadolivre.com.br/ventilador-parede-50cm-6pas-monta-facil-preto-ventisol/p/MLB18607536?matt_tool=45230315&matt_word=vitrine_site",
+      "criadoEm": "2026-12-07T21:21:54.524Z"
+    },
+    {
+      "id": "ML-18238727",
+      "loja": "mercadolivre",
+      "titulo": "Aspirador de Pó Vertical Electrolux 1450W STK15 com Fio Portátil de Mão 2 em 1 e 1,6 Litros de capacidade com Filtro Hep",
+      "preco": 269,
+      "precoAntigo": 0,
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_738236-MLA116379124521_082026-AB.webp",
+      "linkAfiliado": "https://www.mercadolivre.com.br/aspirador-de-po-vertical-electrolux-1450w-stk15-com-fio-portatil-de-mao-2-em-1-e-16-litros-de-capacidade-com-filtro-hepa-cinza-escuro/p/MLB18238727?matt_tool=45230315&matt_word=vitrine_site",
+      "criadoEm": "2026-12-07T21:21:54.524Z"
+    },
+    {
+      "id": "ML-64641216",
+      "loja": "mercadolivre",
+      "titulo": "Ventilador de Coluna Britânia 6 Pás de 40cm 160W BVC41A",
+      "preco": 223,
+      "precoAntigo": 0,
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_702322-MLA105457895165_012026-AB.webp",
+      "linkAfiliado": "https://www.mercadolivre.com.br/ventilador-de-coluna-britania-6-pas-de-40cm-160w-bvc41a/p/MLB64641216?matt_tool=45230315&matt_word=vitrine_site",
+      "criadoEm": "2026-12-07T21:21:54.524Z"
+    },
+    {
+      "id": "ML-44163075",
+      "loja": "mercadolivre",
+      "titulo": "Liquidificador Portátil 700w C/ 2 Jarras To Go Blender Oster",
+      "preco": 149,
+      "precoAntigo": 0,
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_998922-MLA91839365783_092025-AB.webp",
+      "linkAfiliado": "https://www.mercadolivre.com.br/liquidificador-portatil-700w-c-2-jarras-to-go-blender-oster/p/MLB44163075?matt_tool=45230315&matt_word=vitrine_site",
+      "criadoEm": "2026-12-07T21:21:54.524Z"
+    },
+    {
+      "id": "ML-17417858",
+      "loja": "mercadolivre",
+      "titulo": "Ventilador de Teto Ventex Valen LED 3 Pás Branco Silencioso",
+      "preco": 429,
+      "precoAntigo": 0,
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_626063-MLA96099645005_102025-AB.webp",
+      "linkAfiliado": "https://www.mercadolivre.com.br/ventilador-de-teto-ventex-valen-led-3-pas-branco-silencioso/p/MLB17417858?matt_tool=45230315&matt_word=vitrine_site",
+      "criadoEm": "2026-12-07T21:21:54.524Z"
+    },
+    {
+      "id": "ML-45588278",
+      "loja": "mercadolivre",
+      "titulo": "Chaleira de Vidro com Tampa de Bambu 1 Litro - Transparente",
+      "preco": 39,
+      "precoAntigo": 0,
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_655572-MLA117893391861_092026-AB.webp",
+      "linkAfiliado": "https://www.mercadolivre.com.br/chaleira-de-vidro-com-tampa-de-bambu-1-litro-transparente/p/MLB45588278?matt_tool=45230315&matt_word=vitrine_site",
+      "criadoEm": "2026-12-07T21:21:54.524Z"
+    },
+    {
+      "id": "ML-63018082",
+      "loja": "mercadolivre",
+      "titulo": "Wap Carpet Cleaner Pro 25 Extratora De Carpetes E Estofados",
+      "preco": 1635,
+      "precoAntigo": 0,
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_718536-MLA115589115681_082026-AB.webp",
+      "linkAfiliado": "https://www.mercadolivre.com.br/wap-carpet-cleaner-pro-25-extratora-de-carpetes-e-estofados/p/MLB63018082?matt_tool=45230315&matt_word=vitrine_site",
+      "criadoEm": "2026-12-07T21:21:54.524Z"
+    },
+    {
+      "id": "ML-13775187",
+      "loja": "mercadolivre",
+      "titulo": "Aspirador de Pó Vertical Sem Fio Electrolux Ergorapido 2 em 1 Bocal Pet até 45 min Dourado (ERG26) Bivolt",
+      "preco": 1450,
+      "precoAntigo": 0,
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_794500-MLA96140290021_102025-AB.webp",
+      "linkAfiliado": "https://www.mercadolivre.com.br/aspirador-de-po-vertical-sem-fio-electrolux-ergorapido-2-em-1-bocal-pet-ate-45-min-dourado-erg26-bivolt/p/MLB13775187?matt_tool=45230315&matt_word=vitrine_site",
+      "criadoEm": "2026-12-07T21:21:54.524Z"
+    },
+    {
+      "id": "ML-50415617",
+      "loja": "mercadolivre",
+      "titulo": "Chaleira Inox 2 Litros Com Apito - Aço Inox Cor Vermelho",
+      "preco": 44,
+      "precoAntigo": 0,
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_753964-MLA100080029219_122025-AB.webp",
+      "linkAfiliado": "https://www.mercadolivre.com.br/chaleira-inox-2-litros-com-apito-aco-inox-cor-vermelho/p/MLB50415617?matt_tool=45230315&matt_word=vitrine_site",
+      "criadoEm": "2026-12-07T21:21:54.524Z"
     }
   ]
 }
