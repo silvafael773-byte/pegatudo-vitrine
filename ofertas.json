@@ -716,6 +716,71 @@
       "atualizadoEm": "2026-12-08T05:21:36.329Z"
     },
     {
+      "id": "SHOPEE-53616416772",
+      "loja": "shopee",
+      "titulo": "Toalha Banhão Gigante E Rosto 100% Algodão Alta Absorção Toque Macio Aveludada Enxuga Bem Wave/Premier Habitat",
+      "precoDe": 0,
+      "precoPor": 19.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 19.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mv3ffh8i3vghf8",
+      "linkAfiliado": "https://s.shopee.com.br/5qAJpACTaq",
+      "vendedor": "Fonte Boa Casa",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-08T06:00:04.467Z",
+      "atualizadoEm": "2026-12-08T06:00:04.467Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58254930910",
+      "loja": "shopee",
+      "titulo": "Kit 400 Toalhas Umedecidas Chameguinho Baby Lenço Umedecido para Bebê Higiene Infantil",
+      "precoDe": 0,
+      "precoPor": 29.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 29.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-msihol3qbu9z7c",
+      "linkAfiliado": "https://s.shopee.com.br/5LE3EFENbn",
+      "vendedor": "Kittes Store",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-08T06:00:04.467Z",
+      "atualizadoEm": "2026-12-08T06:00:04.467Z",
+      "notificadoEm": "2026-12-08T06:00:04.948Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23693223002",
+      "loja": "shopee",
+      "titulo": "Toalha Umedecida Meu Bebê Ultra 500 Folhas",
+      "precoDe": 0,
+      "precoPor": 47.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 47.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw7-lz575a3eoft2f3",
+      "linkAfiliado": "https://s.shopee.com.br/6VQ0cO9wF2",
+      "vendedor": "Droga Clara",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-08T06:00:04.467Z",
+      "atualizadoEm": "2026-12-08T06:00:04.467Z",
+      "notificadoEm": "2026-12-08T06:00:04.948Z",
+      "ativo": true
+    },
+    {
       "id": "SHOPEE-58204705757",
       "loja": "shopee",
       "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B",
@@ -1131,12 +1196,16 @@
       "loja": "shopee",
       "titulo": "Kit 2 Toalhas de Banho Gigante 1.40 x 70 Cm 100% Algodão",
       "precoDe": 0,
-      "precoPor": 31.9,
+      "precoPor": 31.89,
       "preco_original": 0,
       "historico_precos": [
         {
           "data": "2026-12-08",
           "preco": 31.9
+        },
+        {
+          "data": "2026-12-08",
+          "preco": 31.89
         }
       ],
       "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwpze1ju3ekyaa",
@@ -1144,7 +1213,7 @@
       "vendedor": "Liz Textil",
       "categoria": "CAMA_MESA_BANHO",
       "adicionadoEm": "2026-12-08T02:00:05.197Z",
-      "atualizadoEm": "2026-12-08T02:00:05.197Z",
+      "atualizadoEm": "2026-12-08T06:00:04.467Z",
       "ativo": true,
       "preco": 31.9,
       "precoAntigo": 0,
@@ -1177,6 +1246,6 @@
     }
   ],
   "config": {
-    "atualizadoEm": "2026-12-08T05:40:02.446Z"
+    "atualizadoEm": "2026-12-08T06:00:04.948Z"
   }
 }
