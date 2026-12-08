@@ -371,12 +371,16 @@
   {
     "id": "ML-1055308843",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "iPhone 17 256 GB - Sálvia - Distribuidor Autorizado",
-    "preco": 7999,
-    "precoAntigo": 0,
+    "precoDe": 7999,
+    "precoPor": 7999,
+    "preco_original": 7999,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_764583-MLA96087649261_102025-E.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/iphone-17-256gb-salvia-distribuidor-autorizado/p/MLB1055308843?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-08T06:08:35.372Z"
+    "adicionadoEm": "2026-12-08T14:35:56.911Z",
+    "atualizadoEm": "2026-12-08T14:35:56.911Z",
+    "ativo": true
   },
   {
     "id": "ML-1066130044",
