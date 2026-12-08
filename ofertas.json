@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-07T23:40:05.437Z"
+    "atualizadoEm": "2026-12-08T00:40:05.354Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,70 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22893738408",
+      "loja": "shopee",
+      "titulo": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "precoDe": 0,
+      "precoPor": 14.89,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 14.89
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6peqntiscvk4c",
+      "linkAfiliado": "https://s.shopee.com.br/4Vew9Df2jp",
+      "vendedor": "Nosso Lar Enxovais",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-08T00:40:05.037Z",
+      "atualizadoEm": "2026-12-08T00:40:05.037Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-16692338189",
+      "loja": "shopee",
+      "titulo": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
+      "precoDe": 0,
+      "precoPor": 15.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 15.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mo7pypmcmww19c",
+      "linkAfiliado": "https://s.shopee.com.br/40ifYIgwkk",
+      "vendedor": "Casa_Completa_Enxovais",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-08T00:40:05.037Z",
+      "atualizadoEm": "2026-12-08T00:40:05.037Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22893873080",
+      "loja": "shopee",
+      "titulo": "Jogo de Lençol 400 fios Toque Suave e Acetinado Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "precoDe": 0,
+      "precoPor": 15.89,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 15.89
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m82atd2bm5f53a",
+      "linkAfiliado": "https://s.shopee.com.br/4B25kbgJPn",
+      "vendedor": "Nosso Lar Enxovais",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-08T00:40:05.037Z",
+      "atualizadoEm": "2026-12-08T00:40:05.037Z",
+      "notificadoEm": "2026-12-08T00:40:05.354Z",
       "ativo": true
     },
     {
@@ -1688,71 +1752,6 @@
       "adicionadoEm": "2026-12-07T07:00:02.877Z",
       "atualizadoEm": "2026-12-07T07:00:02.877Z",
       "notificadoEm": "2026-12-07T07:00:03.491Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23093489477",
-      "loja": "shopee",
-      "titulo": "Mini Aspirador de Pó Portátil Automotivo Casa Sem Fio 3 em 1 Recarregável Potente 6000Pa",
-      "precoDe": 0,
-      "precoPor": 27.58,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 27.58
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-821gg-mgrz45xmvwgd75",
-      "linkAfiliado": "https://s.shopee.com.br/1qeB7vm1l7",
-      "vendedor": "lojamegas",
-      "categoria": "ELETRODOMESTICOS",
-      "adicionadoEm": "2026-12-07T07:00:02.877Z",
-      "atualizadoEm": "2026-12-07T07:00:02.877Z",
-      "notificadoEm": "2026-12-07T07:00:03.491Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23298660358",
-      "loja": "shopee",
-      "titulo": "Mini Aspirador de Pó Portátil Automotivo Casa Sem Fio 3 em 1 Recarregável Potente 6000Pa",
-      "precoDe": 0,
-      "precoPor": 25.88,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 25.88
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rash-mb5rcz7ytftub4",
-      "linkAfiliado": "https://s.shopee.com.br/1LhuX0nvm2",
-      "vendedor": "ONE LIGHT SHOP",
-      "categoria": "ELETRODOMESTICOS",
-      "adicionadoEm": "2026-12-07T07:00:02.877Z",
-      "atualizadoEm": "2026-12-07T07:00:02.877Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22398841957",
-      "loja": "shopee",
-      "titulo": "SSD KINGSTON 240GB A400 INTERNO SATA 3 6GB/S NF-E SSD KINGSTON 240GB INTERNO SATA3",
-      "precoDe": 0,
-      "precoPor": 229,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 229
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdq2hourgywpee",
-      "linkAfiliado": "https://s.shopee.com.br/40ifx1CmB7",
-      "vendedor": "goku variedades",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-07T06:40:01.484Z",
-      "atualizadoEm": "2026-12-07T06:40:01.484Z",
-      "notificadoEm": "2026-12-07T06:40:01.883Z",
       "ativo": true
     }
   ]
