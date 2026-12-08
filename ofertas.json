@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-08T02:40:03.169Z"
+    "atualizadoEm": "2026-12-08T03:00:04.261Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,70 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-18499695542",
+      "loja": "shopee",
+      "titulo": "Mini Aspirador De Pó 3 em 1 a Vacuo Usb Portátil Recarregavel -SE8010",
+      "precoDe": 0,
+      "precoPor": 23.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 23.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7renx-m8c8ne7qdez9a8",
+      "linkAfiliado": "https://s.shopee.com.br/1gKkvcmf64",
+      "vendedor": "HUAJIE LOJA",
+      "categoria": "ELETRODOMESTICOS",
+      "adicionadoEm": "2026-12-08T03:00:03.932Z",
+      "atualizadoEm": "2026-12-08T03:00:03.932Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23093489477",
+      "loja": "shopee",
+      "titulo": "Mini Aspirador de Pó Portátil Automotivo Casa Sem Fio 3 em 1 Recarregável Potente 6000Pa",
+      "precoDe": 0,
+      "precoPor": 27.58,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 27.58
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-821gg-mgrz45xmvwgd75",
+      "linkAfiliado": "https://s.shopee.com.br/1qeB7vm1l7",
+      "vendedor": "lojamegas",
+      "categoria": "ELETRODOMESTICOS",
+      "adicionadoEm": "2026-12-08T03:00:03.932Z",
+      "atualizadoEm": "2026-12-08T03:00:03.932Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23298660358",
+      "loja": "shopee",
+      "titulo": "Mini Aspirador de Pó Portátil Automotivo Casa Sem Fio 3 em 1 Recarregável Potente 6000Pa",
+      "precoDe": 0,
+      "precoPor": 25.88,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 25.88
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rash-mb5rcz7ytftub4",
+      "linkAfiliado": "https://s.shopee.com.br/1LhuX0nvm2",
+      "vendedor": "ONE LIGHT SHOP",
+      "categoria": "ELETRODOMESTICOS",
+      "adicionadoEm": "2026-12-08T03:00:03.932Z",
+      "atualizadoEm": "2026-12-08T03:00:03.932Z",
+      "notificadoEm": "2026-12-08T03:00:04.261Z",
       "ativo": true
     },
     {
@@ -1069,7 +1133,7 @@
       "loja": "shopee",
       "titulo": "20/100 Unidades Sacos De Malha Não Tecido Descartáveis Convenientes Capas De Filtro De Aspirador De Pó Portátil Para",
       "precoDe": 0,
-      "precoPor": 18.99,
+      "precoPor": 10,
       "preco_original": 0,
       "historico_precos": [
         {
@@ -1079,6 +1143,10 @@
         {
           "data": "2026-12-07",
           "preco": 18.99
+        },
+        {
+          "data": "2026-12-08",
+          "preco": 10
         }
       ],
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mosbsvypswe866",
@@ -1086,7 +1154,7 @@
       "vendedor": "Três Esquilinhos",
       "categoria": "ELETRODOMESTICOS",
       "adicionadoEm": "2026-12-07T15:00:05.106Z",
-      "atualizadoEm": "2026-12-07T19:00:04.926Z",
+      "atualizadoEm": "2026-12-08T03:00:03.932Z",
       "notificadoEm": "2026-12-07T15:00:05.487Z",
       "ativo": true
     },
@@ -1697,71 +1765,6 @@
       "adicionadoEm": "2026-12-07T09:40:01.593Z",
       "atualizadoEm": "2026-12-07T21:40:04.928Z",
       "notificadoEm": "2026-12-07T09:40:01.985Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58207663151",
-      "loja": "shopee",
-      "titulo": "Kit 50 a 300 Formas Descartável Para Airfryer Antiaderente Não Suja Cozinha Fritadedira Promoção",
-      "precoDe": 0,
-      "precoPor": 11.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 11.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82626-mm9sym8py58v5c",
-      "linkAfiliado": "https://s.shopee.com.br/6VQ17ySctE",
-      "vendedor": "Universo do Lar*",
-      "categoria": "CASA",
-      "adicionadoEm": "2026-12-07T09:40:01.593Z",
-      "atualizadoEm": "2026-12-07T09:40:01.593Z",
-      "notificadoEm": "2026-12-07T09:40:01.985Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-20199206047",
-      "loja": "shopee",
-      "titulo": "Air Fryer Britânia 4,2L Dura Mais 1500W BFR38",
-      "precoDe": 0,
-      "precoPor": 199,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 199
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudi8zi45c034a",
-      "linkAfiliado": "https://s.shopee.com.br/6L6avfTGED",
-      "vendedor": "Britânia Oficial",
-      "categoria": "CASA",
-      "adicionadoEm": "2026-12-07T09:40:01.593Z",
-      "atualizadoEm": "2026-12-07T09:40:01.593Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-21869498082",
-      "loja": "shopee",
-      "titulo": "Pulseira Oceano Silicone Para Smart Watch e Iwo 38mm 40mm 41mm 42mm 44mm 45mm 49mm Ultra serie 8",
-      "precoDe": 0,
-      "precoPor": 10.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 10.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-22120-hqk2lecqgelv33",
-      "linkAfiliado": "https://s.shopee.com.br/4LLVzeubMS",
-      "vendedor": "Lily Space",
-      "categoria": "ELETRONICOS",
-      "adicionadoEm": "2026-12-07T09:20:02.853Z",
-      "atualizadoEm": "2026-12-07T09:20:02.853Z",
-      "notificadoEm": "2026-12-07T09:20:03.303Z",
       "ativo": true
     }
   ]
