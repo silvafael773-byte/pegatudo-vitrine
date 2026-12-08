@@ -1,4 +1,11 @@
 {
+  "config": {
+    "nomeSite": "PegaTudo Ofertas - 4 Marketplaces",
+    "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
+    "instagram": "https://instagram.com/pega.tudo.loja",
+    "telegram": "https://t.me/pegatudo_ofertas",
+    "atualizadoEm": "2026-12-08T03:40:04.658Z"
+  },
   "ofertas": [
     {
       "id": "AMAZON-1796591945896",
@@ -12,6 +19,808 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58264628974",
+      "loja": "shopee",
+      "titulo": "Body splash Feminino Perfume Deo Colônia Flooratta Red 200ML",
+      "precoDe": 0,
+      "precoPor": 29.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 29.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mqw9v9ijy0w65b",
+      "linkAfiliado": "https://s.shopee.com.br/40ifkf11KY",
+      "vendedor": "Oásis.perfumaria",
+      "categoria": "BELEZA",
+      "adicionadoEm": "2026-12-08T03:40:04.083Z",
+      "atualizadoEm": "2026-12-08T03:40:04.083Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22094238842",
+      "loja": "shopee",
+      "titulo": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
+      "precoDe": 0,
+      "precoPor": 25.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 25.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
+      "linkAfiliado": "https://s.shopee.com.br/4B25wy0Nzb",
+      "vendedor": "Primacial",
+      "categoria": "BELEZA",
+      "adicionadoEm": "2026-12-08T03:40:04.083Z",
+      "atualizadoEm": "2026-12-08T03:40:04.083Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22598544943",
+      "loja": "shopee",
+      "titulo": "Perfume Feminino ÁRABES Sabah 100ML Eau de Parfum Edp",
+      "precoDe": 0,
+      "precoPor": 132.1,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 132.1
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma5yywimmow1b5",
+      "linkAfiliado": "https://s.shopee.com.br/3g5pM32I0W",
+      "vendedor": "A.star",
+      "categoria": "BELEZA",
+      "adicionadoEm": "2026-12-08T03:40:04.083Z",
+      "atualizadoEm": "2026-12-08T03:40:04.083Z",
+      "notificadoEm": "2026-12-08T03:40:04.658Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58219769155",
+      "loja": "shopee",
+      "titulo": "Mouse Recarregável Sem Fio 2.4GHz USB com Nano Receptor – Ultra Slim e Ergonômico",
+      "precoDe": 0,
+      "precoPor": 17.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 17.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mu0peq09y1ab51",
+      "linkAfiliado": "https://s.shopee.com.br/7pvO1qlJ6f",
+      "vendedor": "Ultra LULU",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-08T03:20:01.736Z",
+      "atualizadoEm": "2026-12-08T03:20:01.736Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-21797411616",
+      "loja": "shopee",
+      "titulo": "Kit Teclado e Mouse Sem Fio Bluetooth Colorido Macaron Para PC iPad Tablet Notebook",
+      "precoDe": 0,
+      "precoPor": 42.66,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 42.66
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98q-lm6cuz4t24ob4a",
+      "linkAfiliado": "https://s.shopee.com.br/7Kz7QvnD7a",
+      "vendedor": "NEZHA SHOP",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-08T03:20:01.736Z",
+      "atualizadoEm": "2026-12-08T03:20:01.736Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22494557125",
+      "loja": "shopee",
+      "titulo": "Kit Teclado e Mouse Sem Fio Bluetooth Ultrafino Portátil Recarregável Celular Notebook Computador",
+      "precoDe": 0,
+      "precoPor": 44.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 44.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mmrvjyqa1og72d",
+      "linkAfiliado": "https://s.shopee.com.br/7VIXdEmZmd",
+      "vendedor": "VELORA OFC",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-08T03:20:01.736Z",
+      "atualizadoEm": "2026-12-08T03:20:01.736Z",
+      "notificadoEm": "2026-12-08T03:20:02.196Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-18499695542",
+      "loja": "shopee",
+      "titulo": "Mini Aspirador De Pó 3 em 1 a Vacuo Usb Portátil Recarregavel -SE8010",
+      "precoDe": 0,
+      "precoPor": 23.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 23.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7renx-m8c8ne7qdez9a8",
+      "linkAfiliado": "https://s.shopee.com.br/1gKkvcmf64",
+      "vendedor": "HUAJIE LOJA",
+      "categoria": "ELETRODOMESTICOS",
+      "adicionadoEm": "2026-12-08T03:00:03.932Z",
+      "atualizadoEm": "2026-12-08T03:00:03.932Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23093489477",
+      "loja": "shopee",
+      "titulo": "Mini Aspirador de Pó Portátil Automotivo Casa Sem Fio 3 em 1 Recarregável Potente 6000Pa",
+      "precoDe": 0,
+      "precoPor": 27.58,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 27.58
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-821gg-mgrz45xmvwgd75",
+      "linkAfiliado": "https://s.shopee.com.br/1qeB7vm1l7",
+      "vendedor": "lojamegas",
+      "categoria": "ELETRODOMESTICOS",
+      "adicionadoEm": "2026-12-08T03:00:03.932Z",
+      "atualizadoEm": "2026-12-08T03:00:03.932Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23298660358",
+      "loja": "shopee",
+      "titulo": "Mini Aspirador de Pó Portátil Automotivo Casa Sem Fio 3 em 1 Recarregável Potente 6000Pa",
+      "precoDe": 0,
+      "precoPor": 25.88,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 25.88
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rash-mb5rcz7ytftub4",
+      "linkAfiliado": "https://s.shopee.com.br/1LhuX0nvm2",
+      "vendedor": "ONE LIGHT SHOP",
+      "categoria": "ELETRODOMESTICOS",
+      "adicionadoEm": "2026-12-08T03:00:03.932Z",
+      "atualizadoEm": "2026-12-08T03:00:03.932Z",
+      "notificadoEm": "2026-12-08T03:00:04.261Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22398841957",
+      "loja": "shopee",
+      "titulo": "SSD KINGSTON 240GB A400 INTERNO SATA 3 6GB/S NF-E SSD KINGSTON 240GB INTERNO SATA3",
+      "precoDe": 0,
+      "precoPor": 229,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 229
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdq2hourgywpee",
+      "linkAfiliado": "https://s.shopee.com.br/40ifx1CmB7",
+      "vendedor": "goku variedades",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-08T02:40:02.823Z",
+      "atualizadoEm": "2026-12-08T02:40:02.823Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22198882258",
+      "loja": "shopee",
+      "titulo": "HD SSD 240GB SATA3 interno Western Digital WD Green WDS240G3G0A 240GB Verde",
+      "precoDe": 0,
+      "precoPor": 218,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 218
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me1mx2yyeps2a5",
+      "linkAfiliado": "https://s.shopee.com.br/4VewXwAsAE",
+      "vendedor": "KEYNES IMPORT",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-08T02:40:02.823Z",
+      "atualizadoEm": "2026-12-08T02:40:02.823Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23194154229",
+      "loja": "shopee",
+      "titulo": "PC Gamer Completo, Intel Core i5, GT 210, 12GB de Ram, SSD 480GB, Monitor 19",
+      "precoDe": 0,
+      "precoPor": 1259.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 1259.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb16s1yqi0svcb",
+      "linkAfiliado": "https://s.shopee.com.br/4LLWLdBVVD",
+      "vendedor": "Multi Varejão",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-08T02:40:02.823Z",
+      "atualizadoEm": "2026-12-08T02:40:02.823Z",
+      "notificadoEm": "2026-12-08T02:40:03.169Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22397182247",
+      "loja": "shopee",
+      "titulo": "Carregador iPhone Turbo Tipo-C 20W + Cabo Lightining para IPhone Carga rápida",
+      "precoDe": 0,
+      "precoPor": 18.49,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 18.49
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbkw-lpcg9rytbas79a",
+      "linkAfiliado": "https://s.shopee.com.br/5fqtNkQ5dd",
+      "vendedor": "ZSZ_SHOP",
+      "categoria": "CELULARES",
+      "adicionadoEm": "2026-12-08T02:20:04.699Z",
+      "atualizadoEm": "2026-12-08T02:20:04.699Z",
+      "notificadoEm": "2026-12-08T02:20:05.159Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58259749592",
+      "loja": "shopee",
+      "titulo": "Kit Carregador 67W Turbo + Cabo Tipo-C Carga Rápida Universal Xiaomi Redmi Note E Poco X7 Android",
+      "precoDe": 0,
+      "precoPor": 29.51,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 29.51
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-mr8vmek85csha1",
+      "linkAfiliado": "https://s.shopee.com.br/5VXTBRQiyc",
+      "vendedor": "Reis Empire",
+      "categoria": "CELULARES",
+      "adicionadoEm": "2026-12-08T02:20:04.699Z",
+      "atualizadoEm": "2026-12-08T02:20:04.699Z",
+      "notificadoEm": "2026-12-08T02:20:05.159Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58263335250",
+      "loja": "shopee",
+      "titulo": "Carregador Turbo 20w Compatível iPhone + Cabo Lightning",
+      "precoDe": 0,
+      "precoPor": 26.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 26.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lw-mqx4vub9getg4c",
+      "linkAfiliado": "https://s.shopee.com.br/5LE2z8RMJb",
+      "vendedor": "JXZL CELL",
+      "categoria": "CELULARES",
+      "adicionadoEm": "2026-12-08T02:20:04.699Z",
+      "atualizadoEm": "2026-12-08T02:20:04.699Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-53616416772",
+      "loja": "shopee",
+      "titulo": "Toalha Banhão Gigante E Rosto 100% Algodão Alta Absorção Toque Macio Aveludada Enxuga Bem Wave/Premier Habitat",
+      "precoDe": 0,
+      "precoPor": 19.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 19.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mv3ffh8i3vghf8",
+      "linkAfiliado": "https://s.shopee.com.br/5qAJpACTaq",
+      "vendedor": "Fonte Boa Casa",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-08T02:00:05.197Z",
+      "atualizadoEm": "2026-12-08T02:00:05.197Z",
+      "notificadoEm": "2026-12-08T02:00:05.679Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-16610445000",
+      "loja": "shopee",
+      "titulo": "Kit 5 Toalhas Umedecidas Turminha da Bagunça 120 Folhas com Tampa Lenço Umedecido",
+      "precoDe": 0,
+      "precoPor": 34.65,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 34.65
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mutdymfnjqiq85",
+      "linkAfiliado": "https://s.shopee.com.br/5fqtcrD6vp",
+      "vendedor": "Atacado do Lenço Umedecido",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-08T02:00:05.197Z",
+      "atualizadoEm": "2026-12-08T02:00:05.197Z",
+      "notificadoEm": "2026-12-08T02:00:05.679Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23993058946",
+      "loja": "shopee",
+      "titulo": "Kit 2 Toalhas de Banho Gigante 1.40 x 70 Cm 100% Algodão",
+      "precoDe": 0,
+      "precoPor": 31.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 31.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwpze1ju3ekyaa",
+      "linkAfiliado": "https://s.shopee.com.br/5VXTQYDkGo",
+      "vendedor": "Liz Textil",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-08T02:00:05.197Z",
+      "atualizadoEm": "2026-12-08T02:00:05.197Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22794275506",
+      "loja": "shopee",
+      "titulo": "Kit 100 Forma de airfryer descartavel antiaderente de papel cozinha quadrado fritadeira cozimento",
+      "precoDe": 0,
+      "precoPor": 16.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 16.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mvhiu678rkea1f",
+      "linkAfiliado": "https://s.shopee.com.br/50bDLDYKw4",
+      "vendedor": "HomeSmart",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-08T01:40:05.381Z",
+      "atualizadoEm": "2026-12-08T01:40:05.381Z",
+      "notificadoEm": "2026-12-08T01:40:05.719Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58250184742",
+      "loja": "shopee",
+      "titulo": "Kit 100/200/300 Forro de Papel Descartável para Airfryer Antiaderente,Quadrado,Anti-Óleo Sem Limpeza",
+      "precoDe": 0,
+      "precoPor": 14.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 14.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-821ee-mggvnhpoe5n07f",
+      "linkAfiliado": "https://s.shopee.com.br/5AudXWXhb7",
+      "vendedor": "VidaBem",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-08T01:40:05.381Z",
+      "atualizadoEm": "2026-12-08T01:40:05.381Z",
+      "notificadoEm": "2026-12-08T01:40:05.719Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23798203051",
+      "loja": "shopee",
+      "titulo": "Kit 100 forma de airfryer descartavel antiaderente de papel cozinha quadrado fritadeira cozimento",
+      "precoDe": 0,
+      "precoPor": 14.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 14.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-msc0ajin7hms37",
+      "linkAfiliado": "https://s.shopee.com.br/4fyMwbZbc2",
+      "vendedor": "Casa&C Shop",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-08T01:40:05.381Z",
+      "atualizadoEm": "2026-12-08T01:40:05.381Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22593614484",
+      "loja": "shopee",
+      "titulo": "Smartwatch D20 - Relógio Inteligente y68 Esportivo Bluetooth Android/iOS - Com foto Na Tela",
+      "precoDe": 0,
+      "precoPor": 19.3,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 19.3
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffv-m43cb4hjqxjrce",
+      "linkAfiliado": "https://s.shopee.com.br/5LE3BUqnKY",
+      "vendedor": "TOP LOJA ELETRONICO",
+      "categoria": "ELETRONICOS",
+      "adicionadoEm": "2026-12-08T01:20:01.753Z",
+      "atualizadoEm": "2026-12-08T01:20:01.753Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-20898106259",
+      "loja": "shopee",
+      "titulo": "Smartwatch D20 - Relógio Inteligente y68 Esportivo Bluetooth Android/iOS - Com foto Na Tela",
+      "precoDe": 0,
+      "precoPor": 22.5,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 22.5
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7renh-m8cd1s3yauttf9",
+      "linkAfiliado": "https://s.shopee.com.br/5VXTNnq9zb",
+      "vendedor": "WUDI SHOP",
+      "categoria": "ELETRONICOS",
+      "adicionadoEm": "2026-12-08T01:20:01.753Z",
+      "atualizadoEm": "2026-12-08T01:20:01.753Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23399193375",
+      "loja": "shopee",
+      "titulo": "2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio",
+      "precoDe": 0,
+      "precoPor": 39.8,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 39.8
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhq4f2lhz40397",
+      "linkAfiliado": "https://s.shopee.com.br/50bCmss40W",
+      "vendedor": "LUNANA Shop",
+      "categoria": "ELETRONICOS",
+      "adicionadoEm": "2026-12-08T01:20:01.753Z",
+      "atualizadoEm": "2026-12-08T01:20:01.753Z",
+      "notificadoEm": "2026-12-08T01:20:02.102Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22893738408",
+      "loja": "shopee",
+      "titulo": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "precoDe": 0,
+      "precoPor": 14.89,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 14.89
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6peqntiscvk4c",
+      "linkAfiliado": "https://s.shopee.com.br/4Vew9Df2jp",
+      "vendedor": "Nosso Lar Enxovais",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-08T00:40:05.037Z",
+      "atualizadoEm": "2026-12-08T00:40:05.037Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-16692338189",
+      "loja": "shopee",
+      "titulo": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
+      "precoDe": 0,
+      "precoPor": 15.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 15.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mo7pypmcmww19c",
+      "linkAfiliado": "https://s.shopee.com.br/40ifYIgwkk",
+      "vendedor": "Casa_Completa_Enxovais",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-08T00:40:05.037Z",
+      "atualizadoEm": "2026-12-08T00:40:05.037Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22893873080",
+      "loja": "shopee",
+      "titulo": "Jogo de Lençol 400 fios Toque Suave e Acetinado Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "precoDe": 0,
+      "precoPor": 15.89,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 15.89
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m82atd2bm5f53a",
+      "linkAfiliado": "https://s.shopee.com.br/4B25kbgJPn",
+      "vendedor": "Nosso Lar Enxovais",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-08T00:40:05.037Z",
+      "atualizadoEm": "2026-12-08T00:40:05.037Z",
+      "notificadoEm": "2026-12-08T00:40:05.354Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-6276111419",
+      "loja": "shopee",
+      "titulo": "Mini Teclado Controle Sem Fio Para Smart Tv Pc",
+      "precoDe": 0,
+      "precoPor": 23.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 23.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-22110-nr8cqyq5r9jve7",
+      "linkAfiliado": "https://s.shopee.com.br/80EoE9kfle",
+      "vendedor": "ADS-store",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T23:20:04.291Z",
+      "atualizadoEm": "2026-12-07T23:20:04.291Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22594721498",
+      "loja": "shopee",
+      "titulo": "Mouse Sem Fio Home Office - Recarregável com Bateria Interna e LED RGB",
+      "precoDe": 0,
+      "precoPor": 21.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 21.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi86cl1tjf2a2d",
+      "linkAfiliado": "https://s.shopee.com.br/8AYEQSk2Qh",
+      "vendedor": "7k2yqrp1dc",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T23:20:04.291Z",
+      "atualizadoEm": "2026-12-07T23:20:04.291Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-21899576987",
+      "loja": "shopee",
+      "titulo": "Kit Teclado e Mouse Sem Fio Bluetooth Colorido Macaron Para PC iPad Tablet Notebook",
+      "precoDe": 0,
+      "precoPor": 38.78,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 38.78
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4kg0bicwo5141",
+      "linkAfiliado": "https://s.shopee.com.br/7fbxpXlwRc",
+      "vendedor": "nosso tesouro",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T23:20:04.291Z",
+      "atualizadoEm": "2026-12-07T23:20:04.291Z",
+      "notificadoEm": "2026-12-07T23:20:04.637Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22597756226",
+      "loja": "shopee",
+      "titulo": "SSD 128GB 256GB 480GB 512GB 1TB Original Com Windows e Office",
+      "precoDe": 260,
+      "precoPor": 260,
+      "preco_original": 260,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 260
+        },
+        {
+          "data": "2026-12-07",
+          "preco": 174
+        },
+        {
+          "data": "2026-12-08",
+          "preco": 260
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81zu3-mkppkdfmuk8w8f",
+      "linkAfiliado": "https://s.shopee.com.br/2gDIMZHqsz",
+      "vendedor": "Sul_Capixaba",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T22:40:04.906Z",
+      "atualizadoEm": "2026-12-08T02:40:02.823Z",
+      "ativo": true,
+      "notificadoEm": "2026-12-07T22:40:05.270Z"
+    },
+    {
+      "id": "SHOPEE-23998289187",
+      "loja": "shopee",
+      "titulo": "Computador Gamer Intel Core I5 8gb Ram SSD 120GB Gamer GT 210 + Monitor 15\"",
+      "precoDe": 0,
+      "precoPor": 1322.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 1322.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md692wsu81dt58",
+      "linkAfiliado": "https://s.shopee.com.br/3B9YxUFws6",
+      "vendedor": "Varejao Informatica",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T22:40:04.906Z",
+      "atualizadoEm": "2026-12-07T22:40:04.906Z",
+      "notificadoEm": "2026-12-07T22:40:05.270Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-20297464007",
+      "loja": "shopee",
+      "titulo": "Notebook VAIO FE16 AMD Ryzen 7 5825U, Linux, 8GB RAM 256GB M.2 NVMe 16\" IPS - Cinza Grafite fe 16",
+      "precoDe": 0,
+      "precoPor": 3477.18,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 3477.18
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81zup-mkv2xqtnpf5ue9",
+      "linkAfiliado": "https://s.shopee.com.br/30q8lBGaD5",
+      "vendedor": "Positivo Tecnologia",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T22:40:04.906Z",
+      "atualizadoEm": "2026-12-07T22:40:04.906Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58220337424",
+      "loja": "shopee",
+      "titulo": "Notebook Lenovo IdeaPad Slim 3 AMD Ryzen 5 7535HS, 8GB, SSD 512GB, 15.3\" WUXGA 1920x1200, Linux - 83MMS00300",
+      "precoDe": 0,
+      "precoPor": 4528.24,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 4528.24
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-mu98c23dumtga9",
+      "linkAfiliado": "https://s.shopee.com.br/3VmPM6EgCC",
+      "vendedor": "Kabum",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-07T22:40:04.906Z",
+      "atualizadoEm": "2026-12-07T22:40:04.906Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-21099722220",
+      "loja": "shopee",
+      "titulo": "1/2/3 Forma De Silicone Para Air Fryer Forno Microondas Fritadeira Assadeira Reutilizável Antiaderente Flexível",
+      "precoDe": 0,
+      "precoPor": 10,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 10
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfhr-m9qclgofme5o57",
+      "linkAfiliado": "https://s.shopee.com.br/5fqu8RVna9",
+      "vendedor": "ANJIN IMPORTS",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-07T21:40:04.928Z",
+      "atualizadoEm": "2026-12-07T21:40:04.928Z",
+      "notificadoEm": "2026-12-07T21:40:05.446Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-18199069887",
+      "loja": "shopee",
+      "titulo": "Fritadeira Elétrica Air Fryer Mondial Family AF-30 3,5L Preta - 220V",
+      "precoDe": 0,
+      "precoPor": 207.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 207.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-msvuazmvauioc6",
+      "linkAfiliado": "https://s.shopee.com.br/5VXTw8WQv8",
+      "vendedor": "Le biscuit®",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-07T21:40:04.928Z",
+      "atualizadoEm": "2026-12-07T21:40:04.928Z",
+      "notificadoEm": "2026-12-07T21:40:05.446Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-21198282551",
+      "loja": "shopee",
+      "titulo": "Forma De Silicone 1 ou 3 peças Para Air Fryer Forno Fritadeira Assadeira Reutilizável Antiaderente Flexível",
+      "precoDe": 0,
+      "precoPor": 10.8,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-07",
+          "preco": 10.8
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824iu-me96xd96itj808",
+      "linkAfiliado": "https://s.shopee.com.br/5LE3jpX4G7",
+      "vendedor": "Mix Essencial Variedades",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-07T21:40:04.928Z",
+      "atualizadoEm": "2026-12-07T21:40:04.928Z",
       "ativo": true
     },
     {
@@ -233,12 +1042,16 @@
       "loja": "shopee",
       "titulo": "Cabo Usb 3.0 Para Sata Leitor Hd Ssd 2.5' Preto Premium",
       "precoDe": 0,
-      "precoPor": 21.99,
+      "precoPor": 26.9,
       "preco_original": 0,
       "historico_precos": [
         {
           "data": "2026-12-07",
           "preco": 21.99
+        },
+        {
+          "data": "2026-12-07",
+          "preco": 26.9
         }
       ],
       "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgbgrthkxoufba",
@@ -246,29 +1059,8 @@
       "vendedor": "TG HOME SHOP",
       "categoria": "INFORMATICA",
       "adicionadoEm": "2026-12-07T18:40:04.486Z",
-      "atualizadoEm": "2026-12-07T18:40:04.486Z",
+      "atualizadoEm": "2026-12-07T22:40:04.906Z",
       "notificadoEm": "2026-12-07T18:40:04.833Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22597756226",
-      "loja": "shopee",
-      "titulo": "SSD 128GB 256GB 480GB 512GB 1TB Original Com Windows e Office",
-      "precoDe": 0,
-      "precoPor": 260,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 260
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81zu3-mkppkdfmuk8w8f",
-      "linkAfiliado": "https://s.shopee.com.br/2gDIMZHqsz",
-      "vendedor": "Sul_Capixaba",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-07T18:40:04.486Z",
-      "atualizadoEm": "2026-12-07T18:40:04.486Z",
       "ativo": true
     },
     {
@@ -469,7 +1261,7 @@
       "loja": "shopee",
       "titulo": "20/100 Unidades Sacos De Malha Não Tecido Descartáveis Convenientes Capas De Filtro De Aspirador De Pó Portátil Para",
       "precoDe": 0,
-      "precoPor": 18.99,
+      "precoPor": 10,
       "preco_original": 0,
       "historico_precos": [
         {
@@ -479,6 +1271,10 @@
         {
           "data": "2026-12-07",
           "preco": 18.99
+        },
+        {
+          "data": "2026-12-08",
+          "preco": 10
         }
       ],
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mosbsvypswe866",
@@ -486,7 +1282,7 @@
       "vendedor": "Três Esquilinhos",
       "categoria": "ELETRODOMESTICOS",
       "adicionadoEm": "2026-12-07T15:00:05.106Z",
-      "atualizadoEm": "2026-12-07T19:00:04.926Z",
+      "atualizadoEm": "2026-12-08T03:00:03.932Z",
       "notificadoEm": "2026-12-07T15:00:05.487Z",
       "ativo": true
     },
@@ -712,12 +1508,16 @@
       "loja": "shopee",
       "titulo": "Smartwatch D20 - Relógio Inteligente y68 Esportivo Bluetooth Android/iOS - Com foto Na Tela",
       "precoDe": 0,
-      "precoPor": 19.3,
+      "precoPor": 19.98,
       "preco_original": 0,
       "historico_precos": [
         {
           "data": "2026-12-07",
           "preco": 19.3
+        },
+        {
+          "data": "2026-12-08",
+          "preco": 19.98
         }
       ],
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfhn-m43c9ujazr8i8f",
@@ -725,7 +1525,7 @@
       "vendedor": "TOP LOJA  jero",
       "categoria": "ELETRONICOS",
       "adicionadoEm": "2026-12-07T13:20:04.721Z",
-      "atualizadoEm": "2026-12-07T13:20:04.721Z",
+      "atualizadoEm": "2026-12-08T01:20:01.753Z",
       "ativo": true
     },
     {
@@ -948,889 +1748,6 @@
       "atualizadoEm": "2026-12-07T15:00:05.106Z",
       "notificadoEm": "2026-12-07T11:00:04.720Z",
       "ativo": true
-    },
-    {
-      "id": "SHOPEE-19499549872",
-      "loja": "shopee",
-      "titulo": "Robô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inteligente E Silencioso",
-      "precoDe": 0,
-      "precoPor": 42.69,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 42.69
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2wi3azb4nid1e",
-      "linkAfiliado": "https://s.shopee.com.br/907Lf6KkDY",
-      "vendedor": "JX VERDE",
-      "categoria": "ELETRODOMESTICOS",
-      "adicionadoEm": "2026-12-07T11:00:04.043Z",
-      "atualizadoEm": "2026-12-07T11:00:04.043Z",
-      "notificadoEm": "2026-12-07T11:00:04.720Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-20599305295",
-      "loja": "shopee",
-      "titulo": "Mini Aspirador De Pó Robô Automático Inteligente Doméstico E Recarregável",
-      "precoDe": 0,
-      "precoPor": 39.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 39.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lxv4xwxj3rte78",
-      "linkAfiliado": "https://s.shopee.com.br/9AQlrPK6sb",
-      "vendedor": "Kaym Black",
-      "categoria": "ELETRODOMESTICOS",
-      "adicionadoEm": "2026-12-07T11:00:04.043Z",
-      "atualizadoEm": "2026-12-07T11:00:04.043Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22499533305",
-      "loja": "shopee",
-      "titulo": "Carregador Veicular Universal Turbo com 3 USB e 1 Porta QC3.0, Carregamento Rápido para Celulares",
-      "precoDe": 0,
-      "precoPor": 12.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 12.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pd-mp0j3o3g5afi9e",
-      "linkAfiliado": "https://s.shopee.com.br/5AucmpRzea",
-      "vendedor": "SuperX.X",
-      "categoria": "CELULARES",
-      "adicionadoEm": "2026-12-07T10:20:04.462Z",
-      "atualizadoEm": "2026-12-07T10:20:04.462Z",
-      "notificadoEm": "2026-12-07T10:20:04.796Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58220655673",
-      "loja": "shopee",
-      "titulo": "Carregador Turbo 168w 125w 68w 50w Super Rápido USB Tipo C",
-      "precoDe": 0,
-      "precoPor": 24.98,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 24.98
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mw4r7v0kdo8z46",
-      "linkAfiliado": "https://s.shopee.com.br/50bCaWSczZ",
-      "vendedor": "ELUXISCN  SHOP",
-      "categoria": "CELULARES",
-      "adicionadoEm": "2026-12-07T10:20:04.462Z",
-      "atualizadoEm": "2026-12-07T10:20:04.462Z",
-      "notificadoEm": "2026-12-07T10:20:04.796Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58200879255",
-      "loja": "shopee",
-      "titulo": "Carregador de Carregamento Turbo 30w Fonte 3A Torre Carregar Celular Tipo-C com Cabo Lightning(ios)",
-      "precoDe": 0,
-      "precoPor": 24.98,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 24.98
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mpfk4paqdm9v32",
-      "linkAfiliado": "https://s.shopee.com.br/4qHmODTGKY",
-      "vendedor": "ENDLESS",
-      "categoria": "CELULARES",
-      "adicionadoEm": "2026-12-07T10:20:04.462Z",
-      "atualizadoEm": "2026-12-07T10:20:04.462Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58204705757",
-      "loja": "shopee",
-      "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B",
-      "precoDe": 0,
-      "precoPor": 349.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 315.9
-        },
-        {
-          "data": "2026-12-07",
-          "preco": 349.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-muw81q77356v3f",
-      "linkAfiliado": "https://s.shopee.com.br/6fjRKHRzYF",
-      "vendedor": "Philco Oficial",
-      "categoria": "CASA",
-      "adicionadoEm": "2026-12-07T09:40:01.593Z",
-      "atualizadoEm": "2026-12-07T13:40:05.588Z",
-      "notificadoEm": "2026-12-07T09:40:01.985Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58207663151",
-      "loja": "shopee",
-      "titulo": "Kit 50 a 300 Formas Descartável Para Airfryer Antiaderente Não Suja Cozinha Fritadedira Promoção",
-      "precoDe": 0,
-      "precoPor": 11.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 11.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82626-mm9sym8py58v5c",
-      "linkAfiliado": "https://s.shopee.com.br/6VQ17ySctE",
-      "vendedor": "Universo do Lar*",
-      "categoria": "CASA",
-      "adicionadoEm": "2026-12-07T09:40:01.593Z",
-      "atualizadoEm": "2026-12-07T09:40:01.593Z",
-      "notificadoEm": "2026-12-07T09:40:01.985Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-20199206047",
-      "loja": "shopee",
-      "titulo": "Air Fryer Britânia 4,2L Dura Mais 1500W BFR38",
-      "precoDe": 0,
-      "precoPor": 199,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 199
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudi8zi45c034a",
-      "linkAfiliado": "https://s.shopee.com.br/6L6avfTGED",
-      "vendedor": "Britânia Oficial",
-      "categoria": "CASA",
-      "adicionadoEm": "2026-12-07T09:40:01.593Z",
-      "atualizadoEm": "2026-12-07T09:40:01.593Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-21869498082",
-      "loja": "shopee",
-      "titulo": "Pulseira Oceano Silicone Para Smart Watch e Iwo 38mm 40mm 41mm 42mm 44mm 45mm 49mm Ultra serie 8",
-      "precoDe": 0,
-      "precoPor": 10.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 10.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-22120-hqk2lecqgelv33",
-      "linkAfiliado": "https://s.shopee.com.br/4LLVzeubMS",
-      "vendedor": "Lily Space",
-      "categoria": "ELETRONICOS",
-      "adicionadoEm": "2026-12-07T09:20:02.853Z",
-      "atualizadoEm": "2026-12-07T09:20:02.853Z",
-      "notificadoEm": "2026-12-07T09:20:03.303Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22093160276",
-      "loja": "shopee",
-      "titulo": "2026 Nova Série 8 Relógio T800 Ultra Smart Watch Esportivo Sem Fio À Prova D'água T800 Ultra2 MAX",
-      "precoDe": 0,
-      "precoPor": 43.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 43.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdym-lxrzfhio6fhl9d",
-      "linkAfiliado": "https://s.shopee.com.br/4VewBxty1V",
-      "vendedor": "-BML-",
-      "categoria": "ELETRONICOS",
-      "adicionadoEm": "2026-12-07T09:20:02.853Z",
-      "atualizadoEm": "2026-12-07T09:20:02.853Z",
-      "notificadoEm": "2026-12-07T09:20:03.303Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-14831203028",
-      "loja": "shopee",
-      "titulo": "Pulseira de silicone para Smartwatch 44mm 40mm 38mm 42mm cinto de borracha smartwatch pulseira iwatch",
-      "precoDe": 0,
-      "precoPor": 7.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 7.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/b1ed91ed9ff02a3b583b6891da086210",
-      "linkAfiliado": "https://s.shopee.com.br/40ifb2vs2Q",
-      "vendedor": "Lily Space",
-      "categoria": "ELETRONICOS",
-      "adicionadoEm": "2026-12-07T09:20:02.853Z",
-      "atualizadoEm": "2026-12-07T09:20:02.853Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23299009693",
-      "loja": "shopee",
-      "titulo": "Aparador Buffet Cantinho Do Café Decorativo Pés Em Madeira Elegante 2 Portas Achadinho Decorações",
-      "precoDe": 0,
-      "precoPor": 329.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 329.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mnekktotzy103f",
-      "linkAfiliado": "https://s.shopee.com.br/AAJIeWWJR6",
-      "vendedor": "Achadinhos Das Decorações",
-      "categoria": "ACHADINHOS",
-      "adicionadoEm": "2026-12-07T09:00:01.752Z",
-      "atualizadoEm": "2026-12-07T09:00:01.752Z",
-      "notificadoEm": "2026-12-07T09:00:02.262Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23194185885",
-      "loja": "shopee",
-      "titulo": "Arandela de Parede Preta com Lente Verde 3 Frisos Bivolt Interna e Externa com Lâmpada LED G9 5 W Inclusa",
-      "precoDe": 0,
-      "precoPor": 37.47,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 37.47
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mvuk244tu5fk34",
-      "linkAfiliado": "https://s.shopee.com.br/9zzsSDWwm5",
-      "vendedor": "TeodoroDecor",
-      "categoria": "ACHADINHOS",
-      "adicionadoEm": "2026-12-07T09:00:01.752Z",
-      "atualizadoEm": "2026-12-07T09:00:01.752Z",
-      "notificadoEm": "2026-12-07T09:00:02.262Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-20597732782",
-      "loja": "shopee",
-      "titulo": "Aparador Buffet Retrô Cantinho Do Café Lívia 3 Portas Prateleira Organizadora Prático Achadinho",
-      "precoDe": 0,
-      "precoPor": 268.33,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 268.33
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mwa3j1k7gu8048",
-      "linkAfiliado": "https://s.shopee.com.br/AUw938V2lC",
-      "vendedor": "Lojas GB2 Móveis",
-      "categoria": "ACHADINHOS",
-      "adicionadoEm": "2026-12-07T09:00:01.752Z",
-      "atualizadoEm": "2026-12-07T09:00:01.752Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-10220123465",
-      "loja": "shopee",
-      "titulo": "Jogo de Lençol Queen 400 fios Luna 3 Peças Casal Solteiro Ponto Palito Micro Percal",
-      "precoDe": 0,
-      "precoPor": 25.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 25.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0w19ysrf2cgbd",
-      "linkAfiliado": "https://s.shopee.com.br/4qHmXpdm3z",
-      "vendedor": "Enxovais_Santana",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T08:40:02.322Z",
-      "atualizadoEm": "2026-12-07T08:40:02.322Z",
-      "notificadoEm": "2026-12-07T08:40:02.791Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23698029372",
-      "loja": "shopee",
-      "titulo": "JOGO DE CAMA Queen 500 Fios Percal Toque Algodão + 2 Fronhas 50x70 | Cobre Leito Luxo Sem Elástico",
-      "precoDe": 0,
-      "precoPor": 39.28,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 39.28
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mnmy209iybcya0",
-      "linkAfiliado": "https://s.shopee.com.br/LpNBYuuC8",
-      "vendedor": "AS CONFECCOES TEXTIL",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T08:40:02.322Z",
-      "atualizadoEm": "2026-12-07T08:40:02.322Z",
-      "notificadoEm": "2026-12-07T08:40:02.791Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-19472058506",
-      "loja": "shopee",
-      "titulo": "Kit Lencol Jogo de Cama Berço Solteiro Casal Queen King 400 fios Toque Macio com Ponto Palito",
-      "precoDe": 0,
-      "precoPor": 17.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 17.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbn2-lmxhsa24dgyr30",
-      "linkAfiliado": "https://s.shopee.com.br/W8nNruGrB",
-      "vendedor": "Casa_Completa_Enxovais",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T08:40:02.322Z",
-      "atualizadoEm": "2026-12-07T08:40:02.322Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58264628974",
-      "loja": "shopee",
-      "titulo": "Body splash Feminino Perfume Deo Colônia Flooratta Red 200ML",
-      "precoDe": 0,
-      "precoPor": 29.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 29.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mqw9v9ijy0w65b",
-      "linkAfiliado": "https://s.shopee.com.br/40ifkf11KY",
-      "vendedor": "Oásis.perfumaria",
-      "categoria": "BELEZA",
-      "adicionadoEm": "2026-12-07T07:40:03.809Z",
-      "atualizadoEm": "2026-12-07T07:40:03.809Z",
-      "notificadoEm": "2026-12-07T07:40:04.141Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22094238842",
-      "loja": "shopee",
-      "titulo": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
-      "precoDe": 0,
-      "precoPor": 24.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 24.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
-      "linkAfiliado": "https://s.shopee.com.br/4B25wy0Nzb",
-      "vendedor": "Primacial",
-      "categoria": "BELEZA",
-      "adicionadoEm": "2026-12-07T07:40:03.809Z",
-      "atualizadoEm": "2026-12-07T07:40:03.809Z",
-      "notificadoEm": "2026-12-07T07:40:04.141Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22598544943",
-      "loja": "shopee",
-      "titulo": "Perfume Feminino ÁRABES Sabah 100ML Eau de Parfum Edp",
-      "precoDe": 0,
-      "precoPor": 132.1,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 132.1
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma5yywimmow1b5",
-      "linkAfiliado": "https://s.shopee.com.br/3g5pM32I0W",
-      "vendedor": "A.star",
-      "categoria": "BELEZA",
-      "adicionadoEm": "2026-12-07T07:40:03.809Z",
-      "atualizadoEm": "2026-12-07T07:40:03.809Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58219769155",
-      "loja": "shopee",
-      "titulo": "Mouse Recarregável Sem Fio 2.4GHz USB com Nano Receptor – Ultra Slim e Ergonômico",
-      "precoDe": 0,
-      "precoPor": 17.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 17.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mu0peq09y1ab51",
-      "linkAfiliado": "https://s.shopee.com.br/7pvO1qlJ6f",
-      "vendedor": "Ultra LULU",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-07T07:20:03.717Z",
-      "atualizadoEm": "2026-12-07T07:20:03.717Z",
-      "notificadoEm": "2026-12-07T07:20:04.010Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-21797411616",
-      "loja": "shopee",
-      "titulo": "Kit Teclado e Mouse Sem Fio Bluetooth Colorido Macaron Para PC iPad Tablet Notebook",
-      "precoDe": 0,
-      "precoPor": 42.66,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 42.66
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98q-lm6cuz4t24ob4a",
-      "linkAfiliado": "https://s.shopee.com.br/7Kz7QvnD7a",
-      "vendedor": "NEZHA SHOP",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-07T07:20:03.717Z",
-      "atualizadoEm": "2026-12-07T07:20:03.717Z",
-      "notificadoEm": "2026-12-07T07:20:04.010Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22494557125",
-      "loja": "shopee",
-      "titulo": "Kit Teclado e Mouse Sem Fio Bluetooth Ultrafino Portátil Recarregável Celular Notebook Computador",
-      "precoDe": 0,
-      "precoPor": 44.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 44.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mmrvjyqa1og72d",
-      "linkAfiliado": "https://s.shopee.com.br/7VIXdEmZmd",
-      "vendedor": "VELORA OFC",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-07T07:20:03.717Z",
-      "atualizadoEm": "2026-12-07T07:20:03.717Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-18499695542",
-      "loja": "shopee",
-      "titulo": "Mini Aspirador De Pó 3 em 1 a Vacuo Usb Portátil Recarregavel -SE8010",
-      "precoDe": 0,
-      "precoPor": 23.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 23.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7renx-m8c8ne7qdez9a8",
-      "linkAfiliado": "https://s.shopee.com.br/1gKkvcmf64",
-      "vendedor": "HUAJIE LOJA",
-      "categoria": "ELETRODOMESTICOS",
-      "adicionadoEm": "2026-12-07T07:00:02.877Z",
-      "atualizadoEm": "2026-12-07T07:00:02.877Z",
-      "notificadoEm": "2026-12-07T07:00:03.491Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23093489477",
-      "loja": "shopee",
-      "titulo": "Mini Aspirador de Pó Portátil Automotivo Casa Sem Fio 3 em 1 Recarregável Potente 6000Pa",
-      "precoDe": 0,
-      "precoPor": 27.58,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 27.58
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-821gg-mgrz45xmvwgd75",
-      "linkAfiliado": "https://s.shopee.com.br/1qeB7vm1l7",
-      "vendedor": "lojamegas",
-      "categoria": "ELETRODOMESTICOS",
-      "adicionadoEm": "2026-12-07T07:00:02.877Z",
-      "atualizadoEm": "2026-12-07T07:00:02.877Z",
-      "notificadoEm": "2026-12-07T07:00:03.491Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23298660358",
-      "loja": "shopee",
-      "titulo": "Mini Aspirador de Pó Portátil Automotivo Casa Sem Fio 3 em 1 Recarregável Potente 6000Pa",
-      "precoDe": 0,
-      "precoPor": 25.88,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 25.88
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rash-mb5rcz7ytftub4",
-      "linkAfiliado": "https://s.shopee.com.br/1LhuX0nvm2",
-      "vendedor": "ONE LIGHT SHOP",
-      "categoria": "ELETRODOMESTICOS",
-      "adicionadoEm": "2026-12-07T07:00:02.877Z",
-      "atualizadoEm": "2026-12-07T07:00:02.877Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22398841957",
-      "loja": "shopee",
-      "titulo": "SSD KINGSTON 240GB A400 INTERNO SATA 3 6GB/S NF-E SSD KINGSTON 240GB INTERNO SATA3",
-      "precoDe": 0,
-      "precoPor": 229,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 229
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdq2hourgywpee",
-      "linkAfiliado": "https://s.shopee.com.br/40ifx1CmB7",
-      "vendedor": "goku variedades",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-07T06:40:01.484Z",
-      "atualizadoEm": "2026-12-07T06:40:01.484Z",
-      "notificadoEm": "2026-12-07T06:40:01.883Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22198882258",
-      "loja": "shopee",
-      "titulo": "HD SSD 240GB SATA3 interno Western Digital WD Green WDS240G3G0A 240GB Verde",
-      "precoDe": 0,
-      "precoPor": 218,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 218
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me1mx2yyeps2a5",
-      "linkAfiliado": "https://s.shopee.com.br/4VewXwAsAE",
-      "vendedor": "KEYNES IMPORT",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-07T06:40:01.484Z",
-      "atualizadoEm": "2026-12-07T06:40:01.484Z",
-      "notificadoEm": "2026-12-07T06:40:01.883Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23194154229",
-      "loja": "shopee",
-      "titulo": "PC Gamer Completo, Intel Core i5, GT 210, 12GB de Ram, SSD 480GB, Monitor 19",
-      "precoDe": 0,
-      "precoPor": 1259.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 1259.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb16s1yqi0svcb",
-      "linkAfiliado": "https://s.shopee.com.br/4LLWLdBVVD",
-      "vendedor": "Multi Varejão",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-07T06:40:01.484Z",
-      "atualizadoEm": "2026-12-07T06:40:01.484Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22397182247",
-      "loja": "shopee",
-      "titulo": "Carregador iPhone Turbo Tipo-C 20W + Cabo Lightining para IPhone Carga rápida",
-      "precoDe": 0,
-      "precoPor": 18.49,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 18.49
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbkw-lpcg9rytbas79a",
-      "linkAfiliado": "https://s.shopee.com.br/5fqtNkQ5dd",
-      "vendedor": "ZSZ_SHOP",
-      "categoria": "CELULARES",
-      "adicionadoEm": "2026-12-07T06:20:03.734Z",
-      "atualizadoEm": "2026-12-07T06:20:03.734Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58259749592",
-      "loja": "shopee",
-      "titulo": "Kit Carregador 67W Turbo + Cabo Tipo-C Carga Rápida Universal Xiaomi Redmi Note E Poco X7 Android",
-      "precoDe": 0,
-      "precoPor": 29.51,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 29.51
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-mr8vmek85csha1",
-      "linkAfiliado": "https://s.shopee.com.br/5VXTBRQiyc",
-      "vendedor": "Reis Empire",
-      "categoria": "CELULARES",
-      "adicionadoEm": "2026-12-07T06:20:03.734Z",
-      "atualizadoEm": "2026-12-07T06:20:03.734Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58263335250",
-      "loja": "shopee",
-      "titulo": "Carregador Turbo 20w Compatível iPhone + Cabo Lightning",
-      "precoDe": 0,
-      "precoPor": 26.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 26.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lw-mqx4vub9getg4c",
-      "linkAfiliado": "https://s.shopee.com.br/5LE2z8RMJb",
-      "vendedor": "JXZL CELL",
-      "categoria": "CELULARES",
-      "adicionadoEm": "2026-12-07T06:20:03.734Z",
-      "atualizadoEm": "2026-12-07T06:20:03.734Z",
-      "notificadoEm": "2026-12-07T06:20:04.144Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58254930910",
-      "loja": "shopee",
-      "titulo": "Kit 400 Toalhas Umedecidas Chameguinho Baby Lenço Umedecido para Bebê Higiene Infantil",
-      "precoDe": 0,
-      "precoPor": 29.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 29.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-msihol3qbu9z7c",
-      "linkAfiliado": "https://s.shopee.com.br/5LE3EFENbn",
-      "vendedor": "Kittes Store",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T06:00:02.496Z",
-      "atualizadoEm": "2026-12-07T06:00:02.496Z",
-      "notificadoEm": "2026-12-07T06:00:02.885Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23693223002",
-      "loja": "shopee",
-      "titulo": "Toalha Umedecida Meu Bebê Ultra 500 Folhas",
-      "precoDe": 0,
-      "precoPor": 47.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 47.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw7-lz575a3eoft2f3",
-      "linkAfiliado": "https://s.shopee.com.br/6VQ0cO9wF2",
-      "vendedor": "Droga Clara",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T06:00:02.496Z",
-      "atualizadoEm": "2026-12-07T06:00:02.496Z",
-      "notificadoEm": "2026-12-07T06:00:02.885Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58267776581",
-      "loja": "shopee",
-      "titulo": "Toalha Jacquard Coração Banhão 75x1,50m 311g/m² Maciez Alta Absorção 100% Algodão Premium",
-      "precoDe": 0,
-      "precoPor": 26.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 26.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-msvy65ycrw9267",
-      "linkAfiliado": "https://s.shopee.com.br/6L6aQ5AZa1",
-      "vendedor": "Pink Toalhas",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T06:00:02.496Z",
-      "atualizadoEm": "2026-12-07T06:00:02.496Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58262895607",
-      "loja": "shopee",
-      "titulo": "Smartwatch WL23 PRO(46mm)2026 3 Pulseiras inteligente GPS unisex Esportes Faz Recebe Chamada",
-      "precoDe": 0,
-      "precoPor": 49.98,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 49.98
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mpp5kpuip537a4",
-      "linkAfiliado": "https://s.shopee.com.br/5AuczBrQfZ",
-      "vendedor": "benedo",
-      "categoria": "ELETRONICOS",
-      "adicionadoEm": "2026-12-07T05:20:02.308Z",
-      "atualizadoEm": "2026-12-07T05:20:02.308Z",
-      "notificadoEm": "2026-12-07T05:20:02.622Z",
-      "ativo": true
-    },
-    {
-      "id": "ML-16602518",
-      "loja": "mercadolivre",
-      "titulo": "Liquidificador Oster OLIQ610 1400w Full 3,2L Cor Preto",
-      "preco": 299,
-      "precoAntigo": 0,
-      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_864038-MLA100027785333_122025-AB.webp",
-      "linkAfiliado": "https://www.mercadolivre.com.br/liquidificador-oster-oliq610-1400w-full-32l-cor-preto/p/MLB16602518?matt_tool=45230315&matt_word=vitrine_site",
-      "criadoEm": "2026-12-07T21:21:54.524Z"
-    },
-    {
-      "id": "ML-18607536",
-      "loja": "mercadolivre",
-      "titulo": "Ventilador Parede 50cm 6Pás Monta Fácil Preto Ventisol",
-      "preco": 326,
-      "precoAntigo": 0,
-      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_719817-MLA113216396562_072026-AB.webp",
-      "linkAfiliado": "https://www.mercadolivre.com.br/ventilador-parede-50cm-6pas-monta-facil-preto-ventisol/p/MLB18607536?matt_tool=45230315&matt_word=vitrine_site",
-      "criadoEm": "2026-12-07T21:21:54.524Z"
-    },
-    {
-      "id": "ML-18238727",
-      "loja": "mercadolivre",
-      "titulo": "Aspirador de Pó Vertical Electrolux 1450W STK15 com Fio Portátil de Mão 2 em 1 e 1,6 Litros de capacidade com Filtro Hep",
-      "preco": 269,
-      "precoAntigo": 0,
-      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_738236-MLA116379124521_082026-AB.webp",
-      "linkAfiliado": "https://www.mercadolivre.com.br/aspirador-de-po-vertical-electrolux-1450w-stk15-com-fio-portatil-de-mao-2-em-1-e-16-litros-de-capacidade-com-filtro-hepa-cinza-escuro/p/MLB18238727?matt_tool=45230315&matt_word=vitrine_site",
-      "criadoEm": "2026-12-07T21:21:54.524Z"
-    },
-    {
-      "id": "ML-64641216",
-      "loja": "mercadolivre",
-      "titulo": "Ventilador de Coluna Britânia 6 Pás de 40cm 160W BVC41A",
-      "preco": 223,
-      "precoAntigo": 0,
-      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_702322-MLA105457895165_012026-AB.webp",
-      "linkAfiliado": "https://www.mercadolivre.com.br/ventilador-de-coluna-britania-6-pas-de-40cm-160w-bvc41a/p/MLB64641216?matt_tool=45230315&matt_word=vitrine_site",
-      "criadoEm": "2026-12-07T21:21:54.524Z"
-    },
-    {
-      "id": "ML-44163075",
-      "loja": "mercadolivre",
-      "titulo": "Liquidificador Portátil 700w C/ 2 Jarras To Go Blender Oster",
-      "preco": 149,
-      "precoAntigo": 0,
-      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_998922-MLA91839365783_092025-AB.webp",
-      "linkAfiliado": "https://www.mercadolivre.com.br/liquidificador-portatil-700w-c-2-jarras-to-go-blender-oster/p/MLB44163075?matt_tool=45230315&matt_word=vitrine_site",
-      "criadoEm": "2026-12-07T21:21:54.524Z"
-    },
-    {
-      "id": "ML-17417858",
-      "loja": "mercadolivre",
-      "titulo": "Ventilador de Teto Ventex Valen LED 3 Pás Branco Silencioso",
-      "preco": 429,
-      "precoAntigo": 0,
-      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_626063-MLA96099645005_102025-AB.webp",
-      "linkAfiliado": "https://www.mercadolivre.com.br/ventilador-de-teto-ventex-valen-led-3-pas-branco-silencioso/p/MLB17417858?matt_tool=45230315&matt_word=vitrine_site",
-      "criadoEm": "2026-12-07T21:21:54.524Z"
-    },
-    {
-      "id": "ML-45588278",
-      "loja": "mercadolivre",
-      "titulo": "Chaleira de Vidro com Tampa de Bambu 1 Litro - Transparente",
-      "preco": 39,
-      "precoAntigo": 0,
-      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_655572-MLA117893391861_092026-AB.webp",
-      "linkAfiliado": "https://www.mercadolivre.com.br/chaleira-de-vidro-com-tampa-de-bambu-1-litro-transparente/p/MLB45588278?matt_tool=45230315&matt_word=vitrine_site",
-      "criadoEm": "2026-12-07T21:21:54.524Z"
-    },
-    {
-      "id": "ML-63018082",
-      "loja": "mercadolivre",
-      "titulo": "Wap Carpet Cleaner Pro 25 Extratora De Carpetes E Estofados",
-      "preco": 1635,
-      "precoAntigo": 0,
-      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_718536-MLA115589115681_082026-AB.webp",
-      "linkAfiliado": "https://www.mercadolivre.com.br/wap-carpet-cleaner-pro-25-extratora-de-carpetes-e-estofados/p/MLB63018082?matt_tool=45230315&matt_word=vitrine_site",
-      "criadoEm": "2026-12-07T21:21:54.524Z"
-    },
-    {
-      "id": "ML-13775187",
-      "loja": "mercadolivre",
-      "titulo": "Aspirador de Pó Vertical Sem Fio Electrolux Ergorapido 2 em 1 Bocal Pet até 45 min Dourado (ERG26) Bivolt",
-      "preco": 1450,
-      "precoAntigo": 0,
-      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_794500-MLA96140290021_102025-AB.webp",
-      "linkAfiliado": "https://www.mercadolivre.com.br/aspirador-de-po-vertical-sem-fio-electrolux-ergorapido-2-em-1-bocal-pet-ate-45-min-dourado-erg26-bivolt/p/MLB13775187?matt_tool=45230315&matt_word=vitrine_site",
-      "criadoEm": "2026-12-07T21:21:54.524Z"
-    },
-    {
-      "id": "ML-50415617",
-      "loja": "mercadolivre",
-      "titulo": "Chaleira Inox 2 Litros Com Apito - Aço Inox Cor Vermelho",
-      "preco": 44,
-      "precoAntigo": 0,
-      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_753964-MLA100080029219_122025-AB.webp",
-      "linkAfiliado": "https://www.mercadolivre.com.br/chaleira-inox-2-litros-com-apito-aco-inox-cor-vermelho/p/MLB50415617?matt_tool=45230315&matt_word=vitrine_site",
-      "criadoEm": "2026-12-07T21:21:54.524Z"
     }
   ]
 }
