@@ -1,6 +1,21 @@
 {
-  "atualizacao": "2026-12-08T05:50:39.196Z",
+  "atualizacao": "2026-12-08T05:53:53.832Z",
   "ofertas": [
+    {
+      "id": "AMZ-B0DYC2GV1Z",
+      "loja": "amazon",
+      "categoria": "ELETRONICOS",
+      "titulo": "4,4 de 5 estrelas",
+      "preco": 0,
+      "precoPor": 0,
+      "precoDe": 0,
+      "precoAntigo": 0,
+      "imagem": "https://m.media-amazon.com/images/I/61HAcKycmFL._AC_SL500_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0DYC2GV1Z?tag=pegatudo-20",
+      "linkAfiliado": "https://www.amazon.com.br/dp/B0DYC2GV1Z?tag=pegatudo-20",
+      "ativo": true,
+      "atualizadoEm": "2026-12-08T05:53:53.832Z"
+    },
     {
       "id": "AMAZON-1796591945896",
       "loja": "amazon",
@@ -15,20 +30,6 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "ativo": true,
       "atualizadoEm": "2026-12-08T05:50:39.196Z"
-    },
-    {
-      "id": "AMZ-B0DYC2GV1Z",
-      "loja": "amazon",
-      "categoria": "ELETRONICOS",
-      "titulo": "4,4 de 5 estrelas",
-      "precoDe": 0,
-      "precoPor": 1349,
-      "preco_original": 0,
-      "imagem": "https://m.media-amazon.com/images/I/61HAcKycmFL._AC_SL500_.jpg",
-      "linkAfiliado": "https://www.amazon.com.br/dp/B0DYC2GV1Z?tag=pegatudo-20",
-      "adicionadoEm": "2026-12-08T05:41:08.223Z",
-      "atualizadoEm": "2026-12-08T05:41:08.223Z",
-      "ativo": true
     },
     {
       "id": "ML-50196682",
