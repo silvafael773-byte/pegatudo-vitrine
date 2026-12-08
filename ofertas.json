@@ -1080,12 +1080,16 @@
   {
     "id": "ML-31472572",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "Sony PlayStation DualSense CFI-ZCT1W Controle Sem Fio Sterling Silver Cor Cinza",
-    "preco": 569,
-    "precoAntigo": 0,
+    "precoDe": 569,
+    "precoPor": 569,
+    "preco_original": 569,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_715920-MLA96137773555_102025-E.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/sony-playstation-dualsense-cfi-zct1w-controle-sem-fio-sterling-silver-cor-cinza/p/MLB31472572?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-08T14:08:38.952Z"
+    "adicionadoEm": "2026-12-08T14:35:26.102Z",
+    "atualizadoEm": "2026-12-08T14:35:26.102Z",
+    "ativo": true
   },
   {
     "id": "ML-27166077",
