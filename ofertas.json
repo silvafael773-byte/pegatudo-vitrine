@@ -1809,12 +1809,16 @@
   {
     "id": "ML-32333269",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "Nintendo Gift Card eShop R$ 50 (Digital)",
-    "preco": 50,
-    "precoAntigo": 0,
+    "precoDe": 0,
+    "precoPor": 50,
+    "preco_original": 0,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_845854-MLA115155718544_082026-AB.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/nintendo-gift-card-eshop-r-50-digital/p/MLB32333269?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-08T05:21:19.764Z"
+    "adicionadoEm": "2026-12-08T05:22:25.175Z",
+    "atualizadoEm": "2026-12-08T05:22:25.175Z",
+    "ativo": true
   },
   {
     "id": "ML-81754706",
