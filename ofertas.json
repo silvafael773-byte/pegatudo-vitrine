@@ -794,6 +794,71 @@
       "criadoEm": "2026-12-08T16:08:29.491Z"
     },
     {
+      "id": "SHOPEE-58204705757",
+      "loja": "shopee",
+      "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B",
+      "precoDe": 0,
+      "precoPor": 349.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 349.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-muw81q77356v3f",
+      "linkAfiliado": "https://s.shopee.com.br/6fjRKHRzYF",
+      "vendedor": "Philco Oficial",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-08T21:40:04.306Z",
+      "atualizadoEm": "2026-12-08T21:40:04.306Z",
+      "notificadoEm": "2026-12-08T21:40:04.764Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58207663151",
+      "loja": "shopee",
+      "titulo": "Kit 50 a 300 Formas Descartável Para Airfryer Antiaderente Não Suja Cozinha Fritadedira Promoção",
+      "precoDe": 0,
+      "precoPor": 11.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 11.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82626-mm9sym8py58v5c",
+      "linkAfiliado": "https://s.shopee.com.br/6VQ17ySctE",
+      "vendedor": "Universo do Lar*",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-08T21:40:04.306Z",
+      "atualizadoEm": "2026-12-08T21:40:04.306Z",
+      "notificadoEm": "2026-12-08T21:40:04.764Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23592875532",
+      "loja": "shopee",
+      "titulo": "1/2/3 Formas de Silicone Quadrada 18x18cm Assadeira Air Fryer e Forno Forma para Fritadeira Elétrica com Alça",
+      "precoDe": 0,
+      "precoPor": 10,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 10
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcc8-lsk6nq2atlh5cd",
+      "linkAfiliado": "https://s.shopee.com.br/6AnAjMTtZC",
+      "vendedor": "Zyoou Market",
+      "categoria": "CASA",
+      "adicionadoEm": "2026-12-08T21:40:04.306Z",
+      "atualizadoEm": "2026-12-08T21:40:04.306Z",
+      "ativo": true
+    },
+    {
       "id": "SHOPEE-22593614484",
       "loja": "shopee",
       "titulo": "Smartwatch D20 - Relógio Inteligente y68 Esportivo Bluetooth Android/iOS - Com foto Na Tela",
@@ -941,75 +1006,9 @@
       "adicionadoEm": "2026-12-08T19:00:05.796Z",
       "atualizadoEm": "2026-12-08T19:00:05.796Z",
       "ativo": true
-    },
-    {
-      "id": "SHOPEE-22791523448",
-      "loja": "shopee",
-      "titulo": "Mini Aspirador De pó Portátil Automotivo e Casa Potente Recarregável",
-      "precoDe": 0,
-      "precoPor": 20.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-08",
-          "preco": 20.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mlcl5xgwbp530f",
-      "linkAfiliado": "https://s.shopee.com.br/2BH1WXkl59",
-      "vendedor": "ANJ.GG store",
-      "categoria": "ELETRODOMESTICOS",
-      "adicionadoEm": "2026-12-08T19:00:05.796Z",
-      "atualizadoEm": "2026-12-08T19:00:05.796Z",
-      "notificadoEm": "2026-12-08T19:00:06.306Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-18499695542",
-      "loja": "shopee",
-      "titulo": "Mini Aspirador De Pó 3 em 1 a Vacuo Usb Portátil Recarregavel -SE8010",
-      "precoDe": 0,
-      "precoPor": 23.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-08",
-          "preco": 23.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7renx-m8c8ne7qdez9a8",
-      "linkAfiliado": "https://s.shopee.com.br/1gKkvcmf64",
-      "vendedor": "HUAJIE LOJA",
-      "categoria": "ELETRODOMESTICOS",
-      "adicionadoEm": "2026-12-08T19:00:05.796Z",
-      "atualizadoEm": "2026-12-08T19:00:05.796Z",
-      "notificadoEm": "2026-12-08T19:00:06.306Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22398841957",
-      "loja": "shopee",
-      "titulo": "SSD KINGSTON 240GB A400 INTERNO SATA 3 6GB/S NF-E SSD KINGSTON 240GB INTERNO SATA3",
-      "precoDe": 0,
-      "precoPor": 229,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-08",
-          "preco": 229
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdq2hourgywpee",
-      "linkAfiliado": "https://s.shopee.com.br/40ifx1CmB7",
-      "vendedor": "goku variedades",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-08T18:40:04.548Z",
-      "atualizadoEm": "2026-12-08T18:40:04.548Z",
-      "notificadoEm": "2026-12-08T18:40:04.945Z",
-      "ativo": true
     }
   ],
   "config": {
-    "atualizadoEm": "2026-12-08T21:20:05.864Z"
+    "atualizadoEm": "2026-12-08T21:40:04.764Z"
   }
 }
