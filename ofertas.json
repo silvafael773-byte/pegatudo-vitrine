@@ -1,6 +1,21 @@
 {
-  "atualizacao": "2026-12-08T05:54:50.202Z",
+  "atualizacao": "2026-12-08T05:57:23.215Z",
   "ofertas": [
+    {
+      "id": "AMZ-B0859Q9L1P",
+      "loja": "amazon",
+      "categoria": "CASA E COZINHA",
+      "titulo": "Copo Termico de Cerveja Stanley Sem Tampa 473ml",
+      "preco": 139,
+      "precoPor": 139,
+      "precoDe": 185,
+      "precoAntigo": 185,
+      "imagem": "https://m.media-amazon.com/images/I/51m7+R5X2BL._AC_SL500_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0859Q9L1P?tag=pegatudo-20",
+      "linkAfiliado": "https://www.amazon.com.br/dp/B0859Q9L1P?tag=pegatudo-20",
+      "ativo": true,
+      "atualizadoEm": "2026-12-08T05:57:23.215Z"
+    },
     {
       "id": "AMZ-B07W55D46H",
       "loja": "amazon",
