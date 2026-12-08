@@ -794,6 +794,71 @@
       "criadoEm": "2026-12-08T16:08:29.491Z"
     },
     {
+      "id": "SHOPEE-22199220609",
+      "loja": "shopee",
+      "titulo": "B&BRobô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inteligente E Silencioso",
+      "precoDe": 0,
+      "precoPor": 39.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 39.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-821dm-mh9dj2twkavd00",
+      "linkAfiliado": "https://s.shopee.com.br/20xbKElOQ6",
+      "vendedor": "Lume & Lume",
+      "categoria": "ELETRODOMESTICOS",
+      "adicionadoEm": "2026-12-08T19:00:05.796Z",
+      "atualizadoEm": "2026-12-08T19:00:05.796Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22791523448",
+      "loja": "shopee",
+      "titulo": "Mini Aspirador De pó Portátil Automotivo e Casa Potente Recarregável",
+      "precoDe": 0,
+      "precoPor": 20.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 20.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mlcl5xgwbp530f",
+      "linkAfiliado": "https://s.shopee.com.br/2BH1WXkl59",
+      "vendedor": "ANJ.GG store",
+      "categoria": "ELETRODOMESTICOS",
+      "adicionadoEm": "2026-12-08T19:00:05.796Z",
+      "atualizadoEm": "2026-12-08T19:00:05.796Z",
+      "notificadoEm": "2026-12-08T19:00:06.306Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-18499695542",
+      "loja": "shopee",
+      "titulo": "Mini Aspirador De Pó 3 em 1 a Vacuo Usb Portátil Recarregavel -SE8010",
+      "precoDe": 0,
+      "precoPor": 23.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 23.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7renx-m8c8ne7qdez9a8",
+      "linkAfiliado": "https://s.shopee.com.br/1gKkvcmf64",
+      "vendedor": "HUAJIE LOJA",
+      "categoria": "ELETRODOMESTICOS",
+      "adicionadoEm": "2026-12-08T19:00:05.796Z",
+      "atualizadoEm": "2026-12-08T19:00:05.796Z",
+      "notificadoEm": "2026-12-08T19:00:06.306Z",
+      "ativo": true
+    },
+    {
       "id": "SHOPEE-22398841957",
       "loja": "shopee",
       "titulo": "SSD KINGSTON 240GB A400 INTERNO SATA 3 6GB/S NF-E SSD KINGSTON 240GB INTERNO SATA3",
@@ -944,74 +1009,9 @@
       "atualizadoEm": "2026-12-08T16:40:04.762Z",
       "notificadoEm": "2026-12-08T16:40:05.348Z",
       "ativo": true
-    },
-    {
-      "id": "SHOPEE-16692338189",
-      "loja": "shopee",
-      "titulo": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
-      "precoDe": 0,
-      "precoPor": 15.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-08",
-          "preco": 15.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mo7pypmcmww19c",
-      "linkAfiliado": "https://s.shopee.com.br/40ifYIgwkk",
-      "vendedor": "Casa_Completa_Enxovais",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-08T16:40:04.762Z",
-      "atualizadoEm": "2026-12-08T16:40:04.762Z",
-      "notificadoEm": "2026-12-08T16:40:05.348Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22893873080",
-      "loja": "shopee",
-      "titulo": "Jogo de Lençol 400 fios Toque Suave e Acetinado Berço Solteiro Casal Queen King 02 e 03 Peças",
-      "precoDe": 0,
-      "precoPor": 15.89,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-08",
-          "preco": 15.89
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m82atd2bm5f53a",
-      "linkAfiliado": "https://s.shopee.com.br/4B25kbgJPn",
-      "vendedor": "Nosso Lar Enxovais",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-08T16:40:04.762Z",
-      "atualizadoEm": "2026-12-08T16:40:04.762Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58269277355",
-      "loja": "shopee",
-      "titulo": "Aspirador 3 em 1 De Pó Usb Portátil Completo Premium Carro E Casa 2000mAh",
-      "precoDe": 0,
-      "precoPor": 22.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-08",
-          "preco": 22.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82593-mtpkqnksszr7a1",
-      "linkAfiliado": "https://s.shopee.com.br/2Vtrv9jUPB",
-      "vendedor": "Multi Living",
-      "categoria": "ELETRODOMESTICOS",
-      "adicionadoEm": "2026-12-08T15:00:04.960Z",
-      "atualizadoEm": "2026-12-08T15:00:04.960Z",
-      "notificadoEm": "2026-12-08T15:00:05.305Z",
-      "ativo": true
     }
   ],
   "config": {
-    "atualizadoEm": "2026-12-08T18:40:04.945Z"
+    "atualizadoEm": "2026-12-08T19:00:06.306Z"
   }
 }
