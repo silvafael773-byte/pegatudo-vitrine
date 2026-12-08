@@ -1,20 +1,20 @@
 {
-  "atualizacao": "2026-12-08T05:53:53.832Z",
+  "atualizacao": "2026-12-08T05:54:50.202Z",
   "ofertas": [
     {
-      "id": "AMZ-B0DYC2GV1Z",
+      "id": "AMZ-B07W55D46H",
       "loja": "amazon",
-      "categoria": "ELETRONICOS",
-      "titulo": "4,4 de 5 estrelas",
-      "preco": 0,
-      "precoPor": 0,
-      "precoDe": 0,
-      "precoAntigo": 0,
-      "imagem": "https://m.media-amazon.com/images/I/61HAcKycmFL._AC_SL500_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0DYC2GV1Z?tag=pegatudo-20",
-      "linkAfiliado": "https://www.amazon.com.br/dp/B0DYC2GV1Z?tag=pegatudo-20",
+      "categoria": "INFORMATICA",
+      "titulo": "Mouse Sem Fio Logitech M170 Preto USB",
+      "preco": 69.9,
+      "precoPor": 69.9,
+      "precoDe": 99.9,
+      "precoAntigo": 99.9,
+      "imagem": "https://m.media-amazon.com/images/I/516LU0H963L._AC_SL500_.jpg",
+      "link": "https://www.amazon.com.br/dp/B07W55D46H?tag=pegatudo-20",
+      "linkAfiliado": "https://www.amazon.com.br/dp/B07W55D46H?tag=pegatudo-20",
       "ativo": true,
-      "atualizadoEm": "2026-12-08T05:53:53.832Z"
+      "atualizadoEm": "2026-12-08T05:54:50.202Z"
     },
     {
       "id": "AMAZON-1796591945896",
