@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-08T04:20:03.269Z"
+    "atualizadoEm": "2026-12-08T04:40:05.142Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,71 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-27794250681",
+      "loja": "shopee",
+      "titulo": "Jogo de Lençol 400 Fios ponto palito Tecido Leve Suave Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "precoDe": 0,
+      "precoPor": 16.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 16.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkce515eat4w1c",
+      "linkAfiliado": "https://s.shopee.com.br/50bCk8d8iy",
+      "vendedor": "Nosso Lar Enxovais",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-08T04:40:04.557Z",
+      "atualizadoEm": "2026-12-08T04:40:04.557Z",
+      "notificadoEm": "2026-12-08T04:40:05.142Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-21497454288",
+      "loja": "shopee",
+      "titulo": "Jogo De Lençol Solteiro Casal Queen 400 fios 3 Peças Micro Percal Toque Macio",
+      "precoDe": 0,
+      "precoPor": 25.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 25.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0sr7gtc30jla1",
+      "linkAfiliado": "https://s.shopee.com.br/5AucwRcVO1",
+      "vendedor": "Gabi Pires Enxovais",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-08T04:40:04.557Z",
+      "atualizadoEm": "2026-12-08T04:40:04.557Z",
+      "notificadoEm": "2026-12-08T04:40:05.142Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23393729993",
+      "loja": "shopee",
+      "titulo": "Jogo De Lençol Todos os Tamanhos Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "precoDe": 0,
+      "precoPor": 16.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 16.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6mjvwhbrckn7c",
+      "linkAfiliado": "https://s.shopee.com.br/4fyMLWePOw",
+      "vendedor": "Rhavi Enxovais",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-08T04:40:04.557Z",
+      "atualizadoEm": "2026-12-08T04:40:04.557Z",
       "ativo": true
     },
     {
@@ -1678,71 +1743,6 @@
       "adicionadoEm": "2026-12-07T12:40:04.856Z",
       "atualizadoEm": "2026-12-07T12:40:04.856Z",
       "notificadoEm": "2026-12-07T12:40:05.733Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-18099658757",
-      "loja": "shopee",
-      "titulo": "Kit Jogo De Cama Berço, Solteiro, Casal, Queen e King de 02 e 03 Pçs Cores Promoção",
-      "precoDe": 0,
-      "precoPor": 31.89,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 31.89
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfxujjur9nus5e",
-      "linkAfiliado": "https://s.shopee.com.br/BVwzFvXX9",
-      "vendedor": "STYLLO CASA ENXOVAIS",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T12:40:04.856Z",
-      "atualizadoEm": "2026-12-07T12:40:04.856Z",
-      "notificadoEm": "2026-12-07T12:40:05.733Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22197398647",
-      "loja": "shopee",
-      "titulo": "Kit Jogo Lençol 400 fios Micropercal Ponto Palito : Solteiro 2 Peças - Casal ; Queen ou King 3 Peças",
-      "precoDe": 0,
-      "precoPor": 26.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 26.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltf8zb5vrxtr14",
-      "linkAfiliado": "https://s.shopee.com.br/1153ymsMqK",
-      "vendedor": "Relíquias do Interior",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-07T12:40:04.856Z",
-      "atualizadoEm": "2026-12-07T12:40:04.856Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58203349505",
-      "loja": "shopee",
-      "titulo": "Porta Frios Duplo Preto para Presunto e Queijo Com Fundo Removível Para Conservar e Organizar a Geladeira Hermetico",
-      "precoDe": 0,
-      "precoPor": 17.53,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 17.53
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37",
-      "linkAfiliado": "https://s.shopee.com.br/3VmOaA9gmJ",
-      "vendedor": "Vip  Todo Dia",
-      "categoria": "ELETRODOMESTICOS",
-      "adicionadoEm": "2026-12-07T12:20:04.927Z",
-      "atualizadoEm": "2026-12-07T12:20:04.927Z",
-      "notificadoEm": "2026-12-07T12:20:05.375Z",
       "ativo": true
     }
   ]
