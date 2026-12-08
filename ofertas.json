@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-08T04:40:05.142Z"
+    "atualizadoEm": "2026-12-08T04:46:57.077Z"
   },
   "ofertas": [
     {
@@ -1020,23 +1020,16 @@
     },
     {
       "id": "SHOPEE-23397600706",
-      "loja": "shopee",
+      "loja": "mercadolivre",
+      "categoria": "CASA",
       "titulo": "Cesto De Roupa 40x70 30x50Cm Caixa Dobrável Brinquedos Cesto Diversa Organizador Cozinha Quarto Casa",
-      "precoDe": 0,
+      "precoDe": 11.8,
       "precoPor": 11.8,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 11.8
-        }
-      ],
+      "preco_original": 11.8,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mabeeeswsx4mc1",
       "linkAfiliado": "https://s.shopee.com.br/2gDHadCrTC",
-      "vendedor": "ES Official Shop",
-      "categoria": "CASA",
-      "adicionadoEm": "2026-12-07T20:20:05.211Z",
-      "atualizadoEm": "2026-12-07T20:20:05.211Z",
+      "adicionadoEm": "2026-12-08T04:46:57.077Z",
+      "atualizadoEm": "2026-12-08T04:46:57.077Z",
       "ativo": true
     },
     {
