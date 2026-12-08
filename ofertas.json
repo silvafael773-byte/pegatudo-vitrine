@@ -1,6 +1,21 @@
 {
-  "atualizacao": "2026-12-08T05:29:51.253Z",
+  "atualizacao": "2026-12-08T05:44:19.054Z",
   "ofertas": [
+    {
+      "id": "AMAZON-1796591945896",
+      "loja": "amazon",
+      "categoria": "ELETRONICOS",
+      "titulo": "Echo Dot 5a geracao com Alexa",
+      "preco": 349,
+      "precoPor": 349,
+      "precoDe": 429,
+      "precoAntigo": 429,
+      "imagem": "https://m.media-amazon.com/images/I/71xoR4A6q-L._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
+      "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
+      "ativo": true,
+      "atualizadoEm": "2026-12-08T05:44:19.054Z"
+    },
     {
       "id": "AMZ-B0DYC2GV1Z",
       "loja": "amazon",
@@ -14,23 +29,6 @@
       "adicionadoEm": "2026-12-08T05:41:08.223Z",
       "atualizadoEm": "2026-12-08T05:41:08.223Z",
       "ativo": true
-    },
-    {
-      "id": "AMAZON-1796591945896",
-      "loja": "amazon",
-      "categoria": "ELETRONICOS",
-      "titulo": "Echo Dot 5a geracao com Alexa",
-      "precoDe": 429,
-      "precoPor": 349,
-      "preco_original": 429,
-      "imagem": "https://m.media-amazon.com/images/I/71xoR4A6q-L._AC_SL1000_.jpg",
-      "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
-      "adicionadoEm": "2026-12-06T21:19:09.809Z",
-      "atualizadoEm": "2026-12-06T21:19:09.809Z",
-      "ativo": true,
-      "preco": 349,
-      "precoAntigo": 429,
-      "link": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20"
     },
     {
       "id": "ML-50196682",
