@@ -1,29 +1,35 @@
-﻿export async function onRequestGet(context) {
-  const url = new URL(context.request.url);
-  const lojaFiltro = (url.searchParams.get("loja") || "").toLowerCase();
-
-  const parseSafe = async (res, fallback) => {
-    try {
-      if (!res || !res.ok) return fallback;
-      const txt = (await res.text()).replace(/^\uFEFF/, "").replace(/,\s*([\]}])/g, "$1");
-      return JSON.parse(txt);
-    } catch (e) {
-      return fallback;
-    }
-  };
-
+﻿export async function onRequest(context) {
   try {
-    const [vitRes, catRes] = await Promise.all([
-      fetch("https://raw.githubusercontent.com/silvafael773-byte/pegatudo-vitrine/main/ofertas.json", { headers: { "User-Agent": "PegaTudo/2.2" } }),
-      fetch("https://raw.githubusercontent.com/silvafael773-byte/pegatudo-vitrine/main/data/catalogo-lojas.json", { headers: { "User-Agent": "PegaTudo/2.2" } })
+    const url = new URL(context.request.url);
+    const lojaFiltro = (url.searchParams.get("loja") || "").toLowerCase().trim();
+
+    const parseSafe = async (res, fallback) => {
+      try {
+        if (!res || !res.ok) return fallback;
+        return await res.json();
+      } catch {
+        return fallback;
+      }
+    };
+
+    const [vitResLocal, catResLocal] = await Promise.all([
+      fetch(`${url.origin}/ofertas.json`).catch(() => null),
+      fetch(`${url.origin}/categorias.json`).catch(() => null)
     ]);
 
-    const vitRaw = await parseSafe(vitRes, []);
+    let vitRaw = await parseSafe(vitResLocal, null);
+    if (!vitRaw) {
+      const vitResGh = await fetch(
+        "https://raw.githubusercontent.com/silvafael773-byte/pegatudo-vitrine/main/ofertas.json"
+      ).catch(() => null);
+      vitRaw = await parseSafe(vitResGh, []);
+    }
+
     const listaVitrine = Array.isArray(vitRaw)
       ? vitRaw
       : (vitRaw?.ofertas || vitRaw?.items || vitRaw?.produtos || Object.values(vitRaw || {}).find(Array.isArray) || []);
 
-    const catLojas = await parseSafe(catRes, {});
+    const catLojas = await parseSafe(catResLocal, {});
     const extras = [
       ...(catLojas.mercadolivre || []).map(x => ({ ...x, loja: "mercadolivre" })),
       ...(catLojas.amazon || []).map(x => ({ ...x, loja: "amazon" })),
@@ -35,12 +41,24 @@
       const titulo = String(o.titulo || o.title || o.nome || o.name || "").trim();
       const preco = Number(o.preco ?? o.price ?? o.valor ?? 0);
       const precoAntigo = Number(o.precoAntigo ?? o.oldPrice ?? o.original_price ?? 0);
-      const imagem = String(o.imagem || o.image || o.foto || o.thumbnail || "").trim();
+      let imagem = String(
+        o.imagem || o.image || o.foto || o.thumbnail || o.secure_thumbnail || o.pictures?.[0]?.url || ""
+      ).trim();
+      if (imagem.startsWith("http://")) {
+        imagem = imagem.replace(/^http:\/\//i, "https://");
+      }
       const linkAfiliado = String(o.linkAfiliado || o.link || o.url || o.affiliateLink || "").trim();
       const id = String(o.id || `OF-${idx + 1}`).trim();
-      const loja = String(o.loja || o.store || "shopee").toLowerCase().trim();
+      const loja = String(o.loja || o.store || "mercadolivre").toLowerCase().trim();
       return { ...o, id, titulo, preco, precoAntigo, imagem, linkAfiliado, loja };
-    }).filter(o => o && o.titulo && o.preco > 0 && o.imagem.startsWith("http"));
+    }).filter(o =>
+      o &&
+      o.titulo &&
+      o.preco > 0 &&
+      o.linkAfiliado.startsWith("http") &&
+      /^https:\/\/.+/i.test(o.imagem) &&
+      !o.imagem.includes("data:image")
+    );
 
     let candidatas = normalizadas;
     if (lojaFiltro) {
@@ -48,31 +66,24 @@
       if (f.length > 0) candidatas = f;
     }
 
-    const embaralhadas = candidatas.sort(() => Math.random() - 0.5);
-    for (const item of embaralhadas.slice(0, 10)) {
-      try {
-        const imgCheck = await fetch(item.imagem, {
-          method: "GET",
-          headers: { "User-Agent": "Mozilla/5.0", "Range": "bytes=0-1024" }
-        });
-        const ctype = imgCheck.headers.get("content-type") || "";
-        if (imgCheck.ok && (ctype.startsWith("image/") || /\.(jpg|jpeg|png|webp)(\?|$)/i.test(item.imagem))) {
-          return Response.json({
-            ok: true,
-            totalVitrine: normalizadas.length,
-            item: {
-              ...item,
-              linkVitrine: `https://pegatudo-vitrine.pages.dev/go?id=${encodeURIComponent(item.id)}`
-            }
-          });
-        }
-      } catch (e) {}
+    if (candidatas.length === 0) {
+      return Response.json({
+        ok: false,
+        motivo: "nenhuma_oferta_com_imagem_valida",
+        totalVitrine: normalizadas.length
+      });
     }
 
+    const embaralhadas = candidatas.sort(() => Math.random() - 0.5);
+    const escolhida = embaralhadas[0];
+
     return Response.json({
-      ok: false,
-      motivo: "nenhuma_oferta_com_imagem_valida",
-      totalVitrine: normalizadas.length
+      ok: true,
+      totalVitrine: normalizadas.length,
+      item: {
+        ...escolhida,
+        linkVitrine: `https://pegatudo-vitrine.pages.dev/go?id=${encodeURIComponent(escolhida.id)}`
+      }
     });
   } catch (err) {
     return Response.json({ ok: false, error: String(err) }, { status: 500 });
