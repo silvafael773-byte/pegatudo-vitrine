@@ -1,21 +1,6 @@
 {
-  "atualizacao": "2026-12-08T14:38:55.364Z",
+  "atualizacao": "2026-12-08T14:52:25.730Z",
   "ofertas": [
-    {
-      "id": "AMZ-B08C1K6LB2",
-      "loja": "amazon",
-      "categoria": "ELETRONICOS",
-      "titulo": "Fire TV Stick Lite com Controle Remoto por Voz com Alexa",
-      "preco": 269,
-      "precoPor": 269,
-      "precoDe": 349,
-      "precoAntigo": 349,
-      "imagem": "https://m.media-amazon.com/images/I/51TjJOTfslL._AC_SL500_.jpg",
-      "link": "https://www.amazon.com.br/dp/B08C1K6LB2?tag=pegatudo-20",
-      "linkAfiliado": "https://www.amazon.com.br/dp/B08C1K6LB2?tag=pegatudo-20",
-      "ativo": true,
-      "atualizadoEm": "2026-12-08T05:59:48.894Z"
-    },
     {
       "id": "ML-50196682",
       "loja": "mercadolivre",
