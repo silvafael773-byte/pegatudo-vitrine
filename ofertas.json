@@ -4,7 +4,7 @@
     "whatsappVip": "https://chat.whatsapp.com/L752rDFc5WHEID7fpD9dkE",
     "instagram": "https://instagram.com/pega.tudo.loja",
     "telegram": "https://t.me/pegatudo_ofertas",
-    "atualizadoEm": "2026-12-08T03:00:04.261Z"
+    "atualizadoEm": "2026-12-08T03:20:02.196Z"
   },
   "ofertas": [
     {
@@ -19,6 +19,70 @@
       "linkAfiliado": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=pegatudo-20",
       "adicionadoEm": "2026-12-06T21:19:09.809Z",
       "atualizadoEm": "2026-12-06T21:19:09.809Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-58219769155",
+      "loja": "shopee",
+      "titulo": "Mouse Recarregável Sem Fio 2.4GHz USB com Nano Receptor – Ultra Slim e Ergonômico",
+      "precoDe": 0,
+      "precoPor": 17.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 17.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mu0peq09y1ab51",
+      "linkAfiliado": "https://s.shopee.com.br/7pvO1qlJ6f",
+      "vendedor": "Ultra LULU",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-08T03:20:01.736Z",
+      "atualizadoEm": "2026-12-08T03:20:01.736Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-21797411616",
+      "loja": "shopee",
+      "titulo": "Kit Teclado e Mouse Sem Fio Bluetooth Colorido Macaron Para PC iPad Tablet Notebook",
+      "precoDe": 0,
+      "precoPor": 42.66,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 42.66
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98q-lm6cuz4t24ob4a",
+      "linkAfiliado": "https://s.shopee.com.br/7Kz7QvnD7a",
+      "vendedor": "NEZHA SHOP",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-08T03:20:01.736Z",
+      "atualizadoEm": "2026-12-08T03:20:01.736Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22494557125",
+      "loja": "shopee",
+      "titulo": "Kit Teclado e Mouse Sem Fio Bluetooth Ultrafino Portátil Recarregável Celular Notebook Computador",
+      "precoDe": 0,
+      "precoPor": 44.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 44.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mmrvjyqa1og72d",
+      "linkAfiliado": "https://s.shopee.com.br/7VIXdEmZmd",
+      "vendedor": "VELORA OFC",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-08T03:20:01.736Z",
+      "atualizadoEm": "2026-12-08T03:20:01.736Z",
+      "notificadoEm": "2026-12-08T03:20:02.196Z",
       "ativo": true
     },
     {
@@ -1684,87 +1748,6 @@
       "adicionadoEm": "2026-12-07T10:20:04.462Z",
       "atualizadoEm": "2026-12-07T10:20:04.462Z",
       "notificadoEm": "2026-12-07T10:20:04.796Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58220655673",
-      "loja": "shopee",
-      "titulo": "Carregador Turbo 168w 125w 68w 50w Super Rápido USB Tipo C",
-      "precoDe": 0,
-      "precoPor": 25.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 24.98
-        },
-        {
-          "data": "2026-12-08",
-          "preco": 25.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mw4r7v0kdo8z46",
-      "linkAfiliado": "https://s.shopee.com.br/50bCaWSczZ",
-      "vendedor": "ELUXISCN  SHOP",
-      "categoria": "CELULARES",
-      "adicionadoEm": "2026-12-07T10:20:04.462Z",
-      "atualizadoEm": "2026-12-08T02:20:04.699Z",
-      "notificadoEm": "2026-12-07T10:20:04.796Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58200879255",
-      "loja": "shopee",
-      "titulo": "Carregador de Carregamento Turbo 30w Fonte 3A Torre Carregar Celular Tipo-C com Cabo Lightning(ios)",
-      "precoDe": 0,
-      "precoPor": 24.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 24.98
-        },
-        {
-          "data": "2026-12-08",
-          "preco": 24.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mpfk4paqdm9v32",
-      "linkAfiliado": "https://s.shopee.com.br/4qHmODTGKY",
-      "vendedor": "ENDLESS",
-      "categoria": "CELULARES",
-      "adicionadoEm": "2026-12-07T10:20:04.462Z",
-      "atualizadoEm": "2026-12-08T02:20:04.699Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58204705757",
-      "loja": "shopee",
-      "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B",
-      "precoDe": 0,
-      "precoPor": 315.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-07",
-          "preco": 315.9
-        },
-        {
-          "data": "2026-12-07",
-          "preco": 349.9
-        },
-        {
-          "data": "2026-12-07",
-          "preco": 315.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-muw81q77356v3f",
-      "linkAfiliado": "https://s.shopee.com.br/6fjRKHRzYF",
-      "vendedor": "Philco Oficial",
-      "categoria": "CASA",
-      "adicionadoEm": "2026-12-07T09:40:01.593Z",
-      "atualizadoEm": "2026-12-07T21:40:04.928Z",
-      "notificadoEm": "2026-12-07T09:40:01.985Z",
       "ativo": true
     }
   ]
