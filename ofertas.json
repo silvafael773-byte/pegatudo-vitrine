@@ -794,6 +794,69 @@
       "criadoEm": "2026-12-08T16:08:29.491Z"
     },
     {
+      "id": "SHOPEE-22398841957",
+      "loja": "shopee",
+      "titulo": "SSD KINGSTON 240GB A400 INTERNO SATA 3 6GB/S NF-E SSD KINGSTON 240GB INTERNO SATA3",
+      "precoDe": 0,
+      "precoPor": 229,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 229
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdq2hourgywpee",
+      "linkAfiliado": "https://s.shopee.com.br/40ifx1CmB7",
+      "vendedor": "goku variedades",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-08T22:40:05.051Z",
+      "atualizadoEm": "2026-12-08T22:40:05.051Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22198882258",
+      "loja": "shopee",
+      "titulo": "HD SSD 240GB SATA3 interno Western Digital WD Green WDS240G3G0A 240GB Verde",
+      "precoDe": 0,
+      "precoPor": 218,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 218
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me1mx2yyeps2a5",
+      "linkAfiliado": "https://s.shopee.com.br/4VewXwAsAE",
+      "vendedor": "KEYNES IMPORT",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-08T22:40:05.051Z",
+      "atualizadoEm": "2026-12-08T22:40:05.051Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23194154229",
+      "loja": "shopee",
+      "titulo": "PC Gamer Completo, Intel Core i5, GT 210, 12GB de Ram, SSD 480GB, Monitor 19",
+      "precoDe": 0,
+      "precoPor": 1429.99,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-08",
+          "preco": 1429.99
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb16s1yqi0svcb",
+      "linkAfiliado": "https://s.shopee.com.br/4LLWLdBVVD",
+      "vendedor": "Multi Varejão",
+      "categoria": "INFORMATICA",
+      "adicionadoEm": "2026-12-08T22:40:05.051Z",
+      "atualizadoEm": "2026-12-08T22:40:05.051Z",
+      "ativo": true
+    },
+    {
       "id": "SHOPEE-22397182247",
       "loja": "shopee",
       "titulo": "Carregador iPhone Turbo Tipo-C 20W + Cabo Lightining para IPhone Carga rápida",
@@ -943,73 +1006,9 @@
       "atualizadoEm": "2026-12-08T21:20:05.321Z",
       "notificadoEm": "2026-12-08T21:20:05.864Z",
       "ativo": true
-    },
-    {
-      "id": "SHOPEE-20898106259",
-      "loja": "shopee",
-      "titulo": "Smartwatch D20 - Relógio Inteligente y68 Esportivo Bluetooth Android/iOS - Com foto Na Tela",
-      "precoDe": 0,
-      "precoPor": 22.5,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-08",
-          "preco": 22.5
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7renh-m8cd1s3yauttf9",
-      "linkAfiliado": "https://s.shopee.com.br/5VXTNnq9zb",
-      "vendedor": "WUDI SHOP",
-      "categoria": "ELETRONICOS",
-      "adicionadoEm": "2026-12-08T21:20:05.321Z",
-      "atualizadoEm": "2026-12-08T21:20:05.321Z",
-      "notificadoEm": "2026-12-08T21:20:05.864Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-23399193375",
-      "loja": "shopee",
-      "titulo": "2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio",
-      "precoDe": 0,
-      "precoPor": 39.8,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-08",
-          "preco": 39.8
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhq4f2lhz40397",
-      "linkAfiliado": "https://s.shopee.com.br/50bCmss40W",
-      "vendedor": "LUNANA Shop",
-      "categoria": "ELETRONICOS",
-      "adicionadoEm": "2026-12-08T21:20:05.321Z",
-      "atualizadoEm": "2026-12-08T21:20:05.321Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-16692338189",
-      "loja": "shopee",
-      "titulo": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
-      "precoDe": 0,
-      "precoPor": 15.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-08",
-          "preco": 15.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mo7pypmcmww19c",
-      "linkAfiliado": "https://s.shopee.com.br/40ifYIgwkk",
-      "vendedor": "Casa_Completa_Enxovais",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-08T20:40:05.055Z",
-      "atualizadoEm": "2026-12-08T20:40:05.055Z",
-      "ativo": true
     }
   ],
   "config": {
-    "atualizadoEm": "2026-12-08T22:20:05.378Z"
+    "atualizadoEm": "2026-12-08T22:40:05.494Z"
   }
 }
