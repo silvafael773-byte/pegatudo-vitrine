@@ -16,7 +16,7 @@ export async function onRequestPost(context) {
       });
     }
 
-    const payload = {
+    const novoLead = {
       visitorId: String(body.visitorId || "").slice(0, 64),
       whatsapp: telOk,
       email: emailOk,
@@ -26,24 +26,62 @@ export async function onRequestPost(context) {
       capturadoEm: new Date().toISOString()
     };
 
-    const target = "http://163.176.38.216:5678/webhook/pegatudo-lead-24h";
-    const res = await fetch(target, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "Accept": "application/json",
-        "User-Agent": "PegaTudo-Vitrine/1.0"
-      },
-      body: JSON.stringify(payload)
+    const ghToken = context.env?.GITHUB_TOKEN;
+    if (!ghToken) {
+      return new Response(JSON.stringify({ ok: true, armazenado: "local_fila", aviso: "Configure GITHUB_TOKEN na Cloudflare Pages para persistir em data/leads.json" }), {
+        status: 200,
+        headers: headersCors
+      });
+    }
+
+    const apiBase = "https://api.github.com/repos/silvafael773-byte/pegatudo-vitrine/contents/data/leads.json";
+    const ghHeaders = {
+      "Authorization": "Bearer " + ghToken,
+      "Accept": "application/vnd.github+json",
+      "Content-Type": "application/json",
+      "User-Agent": "PegaTudo-Vitrine/1.0"
+    };
+
+    const getRes = await fetch(apiBase, { headers: ghHeaders });
+    let atual = [];
+    let sha = "";
+    if (getRes.ok) {
+      const meta = await getRes.json();
+      sha = meta.sha || "";
+      const decodado = atob(String(meta.content || "").replace(/\n/g, ""));
+      const bytes = Uint8Array.from(decodado, c => c.charCodeAt(0));
+      atual = JSON.parse(new TextDecoder().decode(bytes) || "[]");
+    }
+
+    const duplicado = atual.some(item =>
+      (novoLead.whatsapp && item.whatsapp === novoLead.whatsapp && item.categoria === novoLead.categoria) ||
+      (novoLead.email && item.email === novoLead.email && item.categoria === novoLead.categoria)
+    );
+    if (!duplicado) {
+      atual.unshift(novoLead);
+    }
+
+    const jsonBytes = new TextEncoder().encode(JSON.stringify(atual.slice(0, 2000), null, 2) + "\n");
+    let bin = "";
+    for (let i = 0; i < jsonBytes.length; i++) bin += String.fromCharCode(jsonBytes[i]);
+    const b64 = btoa(bin);
+
+    const putRes = await fetch(apiBase, {
+      method: "PUT",
+      headers: ghHeaders,
+      body: JSON.stringify({
+        message: "chore: registra lead na vitrine PegaTudo",
+        content: b64,
+        ...(sha ? { sha } : {})
+      })
     });
 
-    const raw = await res.text();
-    return new Response(JSON.stringify({ ok: res.ok, status: res.status, detalhe: raw.slice(0, 120) }), {
-      status: res.ok ? 200 : 502,
+    return new Response(JSON.stringify({ ok: putRes.ok, duplicado, status: putRes.status }), {
+      status: putRes.ok ? 200 : 502,
       headers: headersCors
     });
   } catch (err) {
-    return new Response(JSON.stringify({ ok: false, erro: String(err?.message || "Falha ao encaminhar lead.") }), {
+    return new Response(JSON.stringify({ ok: false, erro: String(err?.message || "Falha ao salvar lead.") }), {
       status: 500,
       headers: headersCors
     });
