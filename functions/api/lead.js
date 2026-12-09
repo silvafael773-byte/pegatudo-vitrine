@@ -29,16 +29,21 @@ export async function onRequestPost(context) {
     const target = "http://163.176.38.216:5678/webhook/pegatudo-lead-24h";
     const res = await fetch(target, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: {
+        "Content-Type": "application/json",
+        "Accept": "application/json",
+        "User-Agent": "PegaTudo-Vitrine/1.0"
+      },
       body: JSON.stringify(payload)
     });
 
-    return new Response(JSON.stringify({ ok: res.ok, status: res.status }), {
+    const raw = await res.text();
+    return new Response(JSON.stringify({ ok: res.ok, status: res.status, detalhe: raw.slice(0, 120) }), {
       status: res.ok ? 200 : 502,
       headers: headersCors
     });
   } catch (err) {
-    return new Response(JSON.stringify({ ok: false, erro: "Falha ao encaminhar lead." }), {
+    return new Response(JSON.stringify({ ok: false, erro: String(err?.message || "Falha ao encaminhar lead.") }), {
       status: 500,
       headers: headersCors
     });
