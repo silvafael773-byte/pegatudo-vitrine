@@ -822,12 +822,16 @@
   {
     "id": "ML-66042753",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "SSD M.2 NVME 2280 Gen 3.0 x4 256gb Goldenfir Cor Preto",
-    "preco": 350,
-    "precoAntigo": 0,
+    "precoDe": 0,
+    "precoPor": 350,
+    "preco_original": 0,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_654534-MLA107074253058_022026-E.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/ssd-m2-nvme-2280-gen-30-x4-256gb-goldenfir-cor-preto/p/MLB66042753?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-08T16:08:29.491Z"
+    "adicionadoEm": "2026-12-09T14:35:56.954Z",
+    "atualizadoEm": "2026-12-09T14:35:56.954Z",
+    "ativo": true
   },
   {
     "id": "ML-39410080",
