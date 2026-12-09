@@ -292,18 +292,16 @@
   {
     "id": "ML-51957759",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "Microsoft 365 Family Assinatura 1 Ano (digital)",
-    "preco": 599,
-    "precoAntigo": 0,
+    "precoDe": 0,
+    "precoPor": 599,
+    "preco_original": 0,
     "imagem": "https://http2.mlstatic.com/S_Q_NP_2X_737759-MLA115054707748_082026-V.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/microsoft-365-personal-assinatura-1-ano-digital/p/MLB51957759?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-08T05:05:23.656Z",
-    "categoria": "ACHADINHOS",
-    "precoPor": 599,
-    "precoDe": 0,
-    "link": "https://www.mercadolivre.com.br/microsoft-365-personal-assinatura-1-ano-digital/p/MLB51957759?matt_tool=45230315&matt_word=vitrine_site",
-    "ativo": true,
-    "atualizadoEm": "2026-12-08T05:05:23.656Z"
+    "adicionadoEm": "2026-12-09T13:05:57.222Z",
+    "atualizadoEm": "2026-12-09T13:05:57.222Z",
+    "ativo": true
   },
   {
     "id": "ML-1046215784",
