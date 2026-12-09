@@ -678,12 +678,16 @@
   {
     "id": "ML-45799089",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "Parafusadeira Furadeira De Impacto A Bateria 18v Bosch Gsb 183-li Kit Brocas e Bits 103 Peças",
-    "preco": 1799,
-    "precoAntigo": 0,
+    "precoDe": 0,
+    "precoPor": 1799,
+    "preco_original": 0,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_626334-MLA99457573836_112025-E.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-a-bateria-18v-bosch-gsb-183-li-kit-brocas-e-bits-103-pecas/p/MLB45799089?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-08T16:08:22.414Z"
+    "adicionadoEm": "2026-12-09T12:05:56.915Z",
+    "atualizadoEm": "2026-12-09T12:05:56.915Z",
+    "ativo": true
   },
   {
     "id": "ML-38835569",
