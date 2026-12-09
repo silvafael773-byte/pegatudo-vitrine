@@ -128,12 +128,16 @@
   {
     "id": "ML-28530314",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "Chave De Impacto A Bateria 21V 1/2\" Pol 2400 Rpm Bivolt Com Acessórios E Maleta The Black Tools",
-    "preco": 513,
-    "precoAntigo": 0,
+    "precoDe": 0,
+    "precoPor": 513,
+    "preco_original": 0,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_652182-MLA113971474078_072026-E.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/chave-de-impacto-a-bateria-21v-12-pol-2400-rpm-bivolt-com-acessorios-e-maleta-the-black-tools/p/MLB28530314?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-08T16:08:22.414Z"
+    "adicionadoEm": "2026-12-09T23:35:57.286Z",
+    "atualizadoEm": "2026-12-09T23:35:57.286Z",
+    "ativo": true
   },
   {
     "id": "ML-2111788517",
