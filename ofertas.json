@@ -794,12 +794,16 @@
     {
       "id": "ML-39410080",
       "loja": "mercadolivre",
+      "categoria": "ACHADINHOS",
       "titulo": "Ssd Kingston Nv3 500gb M.2 2280 Nvme Pcie 4.0 5000mb/s",
-      "preco": 749,
-      "precoAntigo": 0,
+      "precoDe": 0,
+      "precoPor": 749,
+      "preco_original": 0,
       "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_619509-MLA118552449350_102026-E.webp",
       "linkAfiliado": "https://www.mercadolivre.com.br/ssd-kingston-nv3-500gb-m2-2280-nvme-pcie-40-5000mbs/p/MLB39410080?matt_tool=45230315&matt_word=vitrine_site",
-      "criadoEm": "2026-12-08T16:08:29.491Z"
+      "adicionadoEm": "2026-12-09T04:35:56.991Z",
+      "atualizadoEm": "2026-12-09T04:35:56.991Z",
+      "ativo": true
     },
     {
       "id": "SHOPEE-58267102713",
