@@ -702,12 +702,16 @@
   {
     "id": "ML-38835569",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "Kit Parafusadeira/Furadeira A Bateria 12V 3/8 Polegadas 10Mm + Jogo De Ferramentas 169 Peças Com Maleta The Black Tools",
-    "preco": 489,
-    "precoAntigo": 0,
+    "precoDe": 0,
+    "precoPor": 489,
+    "preco_original": 0,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_854053-MLA116500660104_092026-E.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/kit-parafusadeirafuradeira-a-bateria-12v-38-polegadas-10mm-jogo-de-ferramentas-169-pecas-com-maleta-the-black-tools/p/MLB38835569?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-08T16:08:22.414Z"
+    "adicionadoEm": "2026-12-09T18:35:57.049Z",
+    "atualizadoEm": "2026-12-09T18:35:57.049Z",
+    "ativo": true
   },
   {
     "id": "ML-70032048",
