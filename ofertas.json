@@ -794,6 +794,69 @@
       "criadoEm": "2026-12-08T16:08:29.491Z"
     },
     {
+      "id": "SHOPEE-53616416772",
+      "loja": "shopee",
+      "titulo": "Toalha Banhão Gigante E Rosto 100% Algodão Alta Absorção Toque Macio Aveludada Enxuga Bem Wave/Premier Habitat",
+      "precoDe": 0,
+      "precoPor": 19.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-09",
+          "preco": 19.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mv3ffh8i3vghf8",
+      "linkAfiliado": "https://s.shopee.com.br/5qAJpACTaq",
+      "vendedor": "Fonte Boa Casa",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-09T02:00:03.820Z",
+      "atualizadoEm": "2026-12-09T02:00:03.820Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-16610445000",
+      "loja": "shopee",
+      "titulo": "Kit 5 Toalhas Umedecidas Turminha da Bagunça 120 Folhas com Tampa Lenço Umedecido",
+      "precoDe": 0,
+      "precoPor": 34.65,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-09",
+          "preco": 34.65
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mutdymfnjqiq85",
+      "linkAfiliado": "https://s.shopee.com.br/5fqtcrD6vp",
+      "vendedor": "Atacado do Lenço Umedecido",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-09T02:00:03.820Z",
+      "atualizadoEm": "2026-12-09T02:00:03.820Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23993058946",
+      "loja": "shopee",
+      "titulo": "Kit 2 Toalhas de Banho Gigante 1.40 x 70 Cm 100% Algodão",
+      "precoDe": 0,
+      "precoPor": 31.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-09",
+          "preco": 31.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwpze1ju3ekyaa",
+      "linkAfiliado": "https://s.shopee.com.br/5VXTQYDkGo",
+      "vendedor": "Liz Textil",
+      "categoria": "CAMA_MESA_BANHO",
+      "adicionadoEm": "2026-12-09T02:00:03.820Z",
+      "atualizadoEm": "2026-12-09T02:00:03.820Z",
+      "ativo": true
+    },
+    {
       "id": "SHOPEE-58204705757",
       "loja": "shopee",
       "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B",
@@ -941,73 +1004,9 @@
       "atualizadoEm": "2026-12-09T01:00:03.439Z",
       "notificadoEm": "2026-12-09T01:00:03.796Z",
       "ativo": true
-    },
-    {
-      "id": "SHOPEE-23093949038",
-      "loja": "shopee",
-      "titulo": "KIT 10 UN ESPELHO ADS ACRILICO DECORATIVO COM COLA QUADRADO PRATA OU DOURADO P TAMANHOS 1CM A 8CM achadinhos da shopee .",
-      "precoDe": 0,
-      "precoPor": 13.3,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-09",
-          "preco": 13.3
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m89pg4nq9e6pef",
-      "linkAfiliado": "https://s.shopee.com.br/8pnv44bO8i",
-      "vendedor": "YELLOW LASER 3",
-      "categoria": "ACHADINHOS",
-      "adicionadoEm": "2026-12-09T01:00:03.439Z",
-      "atualizadoEm": "2026-12-09T01:00:03.439Z",
-      "notificadoEm": "2026-12-09T01:00:03.796Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22192825762",
-      "loja": "shopee",
-      "titulo": "Kit 10 Espelhos Decorativos Em Acrílico Em Formato De Hexágono 12x10cm Top&Casa Flexível Ecológico",
-      "precoDe": 0,
-      "precoPor": 19.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-09",
-          "preco": 19.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me5qca5qgmip9a",
-      "linkAfiliado": "https://s.shopee.com.br/8fUUrlc1Th",
-      "vendedor": "Ecolume",
-      "categoria": "ACHADINHOS",
-      "adicionadoEm": "2026-12-09T01:00:03.439Z",
-      "atualizadoEm": "2026-12-09T01:00:03.439Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22893738408",
-      "loja": "shopee",
-      "titulo": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
-      "precoDe": 0,
-      "precoPor": 14.89,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-09",
-          "preco": 14.89
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6peqntiscvk4c",
-      "linkAfiliado": "https://s.shopee.com.br/4Vew9Df2jp",
-      "vendedor": "Nosso Lar Enxovais",
-      "categoria": "CAMA_MESA_BANHO",
-      "adicionadoEm": "2026-12-09T00:40:04.686Z",
-      "atualizadoEm": "2026-12-09T00:40:04.686Z",
-      "ativo": true
     }
   ],
   "config": {
-    "atualizadoEm": "2026-12-09T01:40:04.226Z"
+    "atualizadoEm": "2026-12-09T02:00:04.406Z"
   }
 }
