@@ -756,12 +756,16 @@
   {
     "id": "ML-50857954",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "Ssd Xpg Gammix S70 Blade 2tb Nvme Gen4 Agammixs70b-2t-cs @ Preto",
-    "preco": 4778,
-    "precoAntigo": 0,
+    "precoDe": 0,
+    "precoPor": 4778,
+    "preco_original": 0,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_988320-MLA99933367529_112025-E.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/ssd-xpg-gammix-s70-blade-2tb-nvme-gen4-agammixs70b-2t-cs-preto/p/MLB50857954?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-08T16:08:29.491Z"
+    "adicionadoEm": "2026-12-09T12:35:57.554Z",
+    "atualizadoEm": "2026-12-09T12:35:57.554Z",
+    "ativo": true
   },
   {
     "id": "ML-81432648",
