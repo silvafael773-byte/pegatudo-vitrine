@@ -480,12 +480,16 @@
   {
     "id": "ML-41539969",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "Controle Sem Fio Dualsense Playstation 5 Chroma Indigo Cor Azul",
-    "preco": 509,
-    "precoAntigo": 0,
+    "precoDe": 0,
+    "precoPor": 509,
+    "preco_original": 0,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_840115-MLA100077871957_122025-E.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/controle-sem-fio-dualsense-playstation-5-chroma-indigo-cor-azul/p/MLB41539969?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-08T15:08:20.291Z"
+    "adicionadoEm": "2026-12-09T16:35:57.119Z",
+    "atualizadoEm": "2026-12-09T16:35:57.119Z",
+    "ativo": true
   },
   {
     "id": "ML-50217647",
