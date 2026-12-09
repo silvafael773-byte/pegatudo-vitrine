@@ -1087,12 +1087,16 @@
   {
     "id": "ML-52868715",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "Fritadeira Elétrica Air Fryer Quad Fry 4,2 Litros 1400w Preto Elgin",
-    "preco": 299,
-    "precoAntigo": 0,
+    "precoDe": 0,
+    "precoPor": 299,
+    "preco_original": 0,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_831652-MLA119453464213_102026-E.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/fritadeira-eletrica-air-fryer-quad-fry-42-litros-1400w-preto-elgin/p/MLB52868715?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-09T05:08:40.765Z"
+    "adicionadoEm": "2026-12-09T15:35:57.091Z",
+    "atualizadoEm": "2026-12-09T15:35:57.091Z",
+    "ativo": true
   },
   {
     "id": "ML-2077391510",
