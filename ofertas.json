@@ -1,5 +1,5 @@
 {
-  "atualizacao": "2026-12-08T16:36:09.079Z",
+  "atualizacao": "2026-12-09T03:51:45.935Z",
   "ofertas": [
     {
       "id": "ML-50196682",
@@ -331,13 +331,15 @@
       "categoria": "ACHADINHOS",
       "titulo": "iPhone 17 256 GB - Sálvia - Distribuidor Autorizado",
       "precoDe": 7999,
-      "precoPor": 7999,
+      "precoPor": 5909.95,
       "preco_original": 7999,
       "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_764583-MLA96087649261_102025-E.webp",
       "linkAfiliado": "https://www.mercadolivre.com.br/iphone-17-256gb-salvia-distribuidor-autorizado/p/MLB1055308843?matt_tool=45230315&matt_word=vitrine_site",
       "adicionadoEm": "2026-12-08T14:35:56.911Z",
       "atualizadoEm": "2026-12-08T14:35:56.911Z",
-      "ativo": true
+      "ativo": true,
+      "precoAntigo": 7999,
+      "preco": 5909.95
     },
     {
       "id": "ML-1066130044",
@@ -353,11 +355,13 @@
       "id": "ML-1055309030",
       "loja": "mercadolivre",
       "titulo": "iPhone 17 512 GB - Preto - Distribuidor Autorizado",
-      "preco": 8499,
-      "precoAntigo": 0,
+      "preco": 5909.95,
+      "precoAntigo": 8499,
       "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_989516-MLA104709273686_012026-E.webp",
       "linkAfiliado": "https://www.mercadolivre.com.br/iphone-17-512gb-preto-distribuidor-autorizado/p/MLB1055309030?matt_tool=45230315&matt_word=vitrine_site",
-      "criadoEm": "2026-12-08T06:08:35.372Z"
+      "criadoEm": "2026-12-08T06:08:35.372Z",
+      "precoDe": 8499,
+      "precoPor": 5909.95
     },
     {
       "id": "ML-1054107096",
@@ -393,11 +397,13 @@
       "id": "ML-55308774",
       "loja": "mercadolivre",
       "titulo": "iPhone 17 Pro 256GB - Laranja-cósmico",
-      "preco": 12038,
-      "precoAntigo": 0,
+      "preco": 5909.95,
+      "precoAntigo": 12038,
       "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_703919-MLA96100970363_102025-E.webp",
       "linkAfiliado": "https://www.mercadolivre.com.br/iphone-17-pro-256gb-laranja-cosmico/p/MLB55308774?matt_tool=45230315&matt_word=vitrine_site",
-      "criadoEm": "2026-12-08T06:08:35.372Z"
+      "criadoEm": "2026-12-08T06:08:35.372Z",
+      "precoDe": 12038,
+      "precoPor": 5909.95
     },
     {
       "id": "ML-77163288",
@@ -1006,8 +1012,5 @@
       "atualizadoEm": "2026-12-09T02:00:03.820Z",
       "ativo": true
     }
-  ],
-  "config": {
-    "atualizadoEm": "2026-12-09T03:40:04.857Z"
-  }
+  ]
 }
