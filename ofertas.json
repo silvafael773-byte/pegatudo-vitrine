@@ -794,6 +794,71 @@
       "criadoEm": "2026-12-08T16:08:29.491Z"
     },
     {
+      "id": "SHOPEE-23993656013",
+      "loja": "shopee",
+      "titulo": "Oferta! Kit Espelhos Acrílico formato Hexágono - Achadinhos da Shopee",
+      "precoDe": 0,
+      "precoPor": 13.8,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-09",
+          "preco": 13.8
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj8qs2wz3cauff",
+      "linkAfiliado": "https://s.shopee.com.br/8KreT9dI9b",
+      "vendedor": "Ecolaser Ecommerce",
+      "categoria": "ACHADINHOS",
+      "adicionadoEm": "2026-12-09T01:00:03.439Z",
+      "atualizadoEm": "2026-12-09T01:00:03.439Z",
+      "notificadoEm": "2026-12-09T01:00:03.796Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-23093949038",
+      "loja": "shopee",
+      "titulo": "KIT 10 UN ESPELHO ADS ACRILICO DECORATIVO COM COLA QUADRADO PRATA OU DOURADO P TAMANHOS 1CM A 8CM achadinhos da shopee .",
+      "precoDe": 0,
+      "precoPor": 13.3,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-09",
+          "preco": 13.3
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m89pg4nq9e6pef",
+      "linkAfiliado": "https://s.shopee.com.br/8pnv44bO8i",
+      "vendedor": "YELLOW LASER 3",
+      "categoria": "ACHADINHOS",
+      "adicionadoEm": "2026-12-09T01:00:03.439Z",
+      "atualizadoEm": "2026-12-09T01:00:03.439Z",
+      "notificadoEm": "2026-12-09T01:00:03.796Z",
+      "ativo": true
+    },
+    {
+      "id": "SHOPEE-22192825762",
+      "loja": "shopee",
+      "titulo": "Kit 10 Espelhos Decorativos Em Acrílico Em Formato De Hexágono 12x10cm Top&Casa Flexível Ecológico",
+      "precoDe": 0,
+      "precoPor": 19.9,
+      "preco_original": 0,
+      "historico_precos": [
+        {
+          "data": "2026-12-09",
+          "preco": 19.9
+        }
+      ],
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me5qca5qgmip9a",
+      "linkAfiliado": "https://s.shopee.com.br/8fUUrlc1Th",
+      "vendedor": "Ecolume",
+      "categoria": "ACHADINHOS",
+      "adicionadoEm": "2026-12-09T01:00:03.439Z",
+      "atualizadoEm": "2026-12-09T01:00:03.439Z",
+      "ativo": true
+    },
+    {
       "id": "SHOPEE-22893738408",
       "loja": "shopee",
       "titulo": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
@@ -941,74 +1006,9 @@
       "atualizadoEm": "2026-12-08T23:40:04.505Z",
       "notificadoEm": "2026-12-08T23:40:04.811Z",
       "ativo": true
-    },
-    {
-      "id": "SHOPEE-22298001914",
-      "loja": "shopee",
-      "titulo": "Aromatizador de Carro com Clipe para Ar Condicionado - Perfume, Aromaterapia e Purificação de Ar",
-      "precoDe": 0,
-      "precoPor": 23.99,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-08",
-          "preco": 23.99
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261f-mlopfkdy4mbl6c",
-      "linkAfiliado": "https://s.shopee.com.br/4LLW9Gzkea",
-      "vendedor": "Explora Fit",
-      "categoria": "BELEZA",
-      "adicionadoEm": "2026-12-08T23:40:04.505Z",
-      "atualizadoEm": "2026-12-08T23:40:04.505Z",
-      "notificadoEm": "2026-12-08T23:40:04.811Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-58200797547",
-      "loja": "shopee",
-      "titulo": "EZ Silver Essence - Eau de Parfum 100ml",
-      "precoDe": 0,
-      "precoPor": 89.9,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-08",
-          "preco": 89.9
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhbzozlyxp8l74",
-      "linkAfiliado": "https://s.shopee.com.br/4VewLZz7Jd",
-      "vendedor": "E'thereal Paris",
-      "categoria": "BELEZA",
-      "adicionadoEm": "2026-12-08T23:40:04.505Z",
-      "atualizadoEm": "2026-12-08T23:40:04.505Z",
-      "ativo": true
-    },
-    {
-      "id": "SHOPEE-22597307453",
-      "loja": "shopee",
-      "titulo": "Mouse sem fio dual band receptor nano 2,4ghz / Bluetooth RGB recarregável MS-S350L",
-      "precoDe": 0,
-      "precoPor": 17.97,
-      "preco_original": 0,
-      "historico_precos": [
-        {
-          "data": "2026-12-08",
-          "preco": 17.97
-        }
-      ],
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258o-mts6opcfhceia2",
-      "linkAfiliado": "https://s.shopee.com.br/8pnvDghV4l",
-      "vendedor": "ADS-store",
-      "categoria": "INFORMATICA",
-      "adicionadoEm": "2026-12-08T23:20:04.331Z",
-      "atualizadoEm": "2026-12-08T23:20:04.331Z",
-      "notificadoEm": "2026-12-08T23:20:04.659Z",
-      "ativo": true
     }
   ],
   "config": {
-    "atualizadoEm": "2026-12-09T00:40:05.154Z"
+    "atualizadoEm": "2026-12-09T01:00:03.796Z"
   }
 }
