@@ -502,12 +502,16 @@
   {
     "id": "ML-64368352",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "Controle sem fio PlayStation DualSense – Remix Green",
-    "preco": 599,
-    "precoAntigo": 0,
+    "precoDe": 0,
+    "precoPor": 599,
+    "preco_original": 0,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_745279-MLA105010226029_012026-E.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/controle-sem-fio-playstation-dualsense-remix-green/p/MLB64368352?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-09T05:08:30.751Z"
+    "adicionadoEm": "2026-12-09T06:35:56.937Z",
+    "atualizadoEm": "2026-12-09T06:35:56.937Z",
+    "ativo": true
   },
   {
     "id": "ML-28083897",
