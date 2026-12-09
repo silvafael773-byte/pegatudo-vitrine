@@ -398,12 +398,16 @@
   {
     "id": "ML-1077855516",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "iPhone 18 Pro Max 512GB Preto - Distribuidor Autorizado",
-    "preco": 14499,
-    "precoAntigo": 0,
+    "precoDe": 0,
+    "precoPor": 14499,
+    "preco_original": 0,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_672207-MLA116010620562_092026-E.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/iphone-18-pro-max-512gb-preto-distribuidor-autorizado/p/MLB1077855516?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-08T06:08:35.372Z"
+    "adicionadoEm": "2026-12-09T22:05:57.143Z",
+    "atualizadoEm": "2026-12-09T22:05:57.143Z",
+    "ativo": true
   },
   {
     "id": "ML-55308774",
