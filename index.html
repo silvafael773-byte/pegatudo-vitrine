@@ -3309,5 +3309,104 @@
 
     loadOffers();
   </script>
+
+<!-- PEGATUDO_24H_TRACKER -->
+<script>(function(){
+  const COOKIE_NAME = "pt_vid";
+  const STORAGE_KEY = "pegatudo_perfil_24h";
+  const WEBHOOK_URL = "http://163.176.38.216:5678/webhook/pegatudo-lead-24h";
+  function getCookie(n){
+    const m = document.cookie.match(new RegExp("(?:^|; )" + n + "=([^;]*)"));
+    return m ? decodeURIComponent(m[1]) : "";
+  }
+  function setCookie(n, v, days=30){
+    document.cookie = n + "=" + encodeURIComponent(v) + "; Max-Age=" + (days * 86400) + "; Path=/; SameSite=Lax";
+  }
+  const params = new URLSearchParams(location.search);
+  const vid = getCookie(COOKIE_NAME) || ("pt_" + Math.random().toString(36).slice(2, 12));
+  setCookie(COOKIE_NAME, vid, 30);
+
+  let perfil = { vid, origem: params.get("src") || "direto", categorias: [], ultimaOferta: "" };
+  try { perfil = Object.assign(perfil, JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}")); } catch {}
+  if (params.get("src")) perfil.origem = params.get("src");
+  if (params.get("oferta")) perfil.ultimaOferta = params.get("oferta");
+  const cat = params.get("cat") || "";
+  if (cat && !perfil.categorias.includes(cat)) perfil.categorias = [cat, ...perfil.categorias].slice(0, 8);
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(perfil)); } catch {}
+
+  async function registrarLead(dados = {}) {
+    const tel = String(dados.whatsapp || dados.telefone || "").replace(/D+/g, "");
+    const email = String(dados.email || "").trim().toLowerCase();
+    const telValido = tel.length >= 10 && tel.length <= 13 ? tel : "";
+    const emailValido = /^[^s@]+@[^s@]+.[^s@]+$/.test(email) ? email : "";
+    if (!telValido && !emailValido) return { ok: false, erro: "Informe WhatsApp com DDD ou e-mail valido." };
+
+    const registro = {
+      visitorId: vid,
+      whatsapp: telValido,
+      email: emailValido,
+      categoria: String(dados.categoria || perfil.categorias[0] || "geral").slice(0, 50),
+      ofertaId: String(dados.ofertaId || perfil.ultimaOferta || "").slice(0, 80),
+      origem: String(dados.origem || perfil.origem || "vitrine").slice(0, 30),
+      capturadoEm: new Date().toISOString()
+    };
+
+    try {
+      const fila = JSON.parse(localStorage.getItem("pegatudo_leads_fila") || "[]");
+      fila.unshift(registro);
+      localStorage.setItem("pegatudo_leads_fila", JSON.stringify(fila.slice(0, 50)));
+    } catch {}
+
+    if (WEBHOOK_URL) {
+      try {
+        await fetch(WEBHOOK_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(registro)
+        });
+      } catch {}
+    }
+    return { ok: true, lead: registro };
+  }
+
+  window.PegaTudo24h = Object.freeze({ visitorId: vid, perfil, registrarLead });
+})();</script>
+
+<!-- PEGATUDO_VIP_BAR -->
+<div id="pt-vip-bar" style="position:fixed;bottom:14px;right:14px;z-index:9999;max-width:340px;background:#111827;color:#fff;border:1px solid #374151;border-radius:14px;padding:12px 14px;box-shadow:0 10px 25px rgba(0,0,0,.35);font-family:system-ui,-apple-system,sans-serif;">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
+    <strong style="font-size:13px;color:#fbbf24;">?? Alerta de Queda de Pre?o</strong>
+    <button type="button" onclick="document.getElementById('pt-vip-bar').style.display='none'" style="background:none;border:none;color:#9ca3af;cursor:pointer;font-size:16px;line-height:1;">?</button>
+  </div>
+  <p style="margin:0 0 8px;font-size:12px;color:#d1d5db;line-height:1.35;">Receba os melhores achados e cupons no seu WhatsApp antes de esgotar.</p>
+  <form id="pt-vip-form" style="display:flex;gap:6px;">
+    <input id="pt-vip-whats" type="tel" placeholder="(12) 99999-9999" required style="flex:1;min-width:0;padding:8px 10px;border-radius:8px;border:1px solid #4b5563;background:#1f2937;color:#fff;font-size:13px;" />
+    <button type="submit" style="padding:8px 12px;border-radius:8px;border:none;background:#16a34a;color:#fff;font-weight:700;font-size:12px;cursor:pointer;white-space:nowrap;">Ativar</button>
+  </form>
+  <div id="pt-vip-msg" style="margin-top:6px;font-size:11px;color:#34d399;display:none;"></div>
+</div>
+<script>
+(function(){
+  const form = document.getElementById("pt-vip-form");
+  const input = document.getElementById("pt-vip-whats");
+  const msg = document.getElementById("pt-vip-msg");
+  if (!form || !window.PegaTudo24h) return;
+  form.addEventListener("submit", async function(e){
+    e.preventDefault();
+    const res = await window.PegaTudo24h.registrarLead({ whatsapp: input.value });
+    msg.style.display = "block";
+    if (res.ok) {
+      msg.style.color = "#34d399";
+      msg.textContent = "Pronto! Voc? entrou na lista VIP de ofertas.";
+      input.value = "";
+      setTimeout(() => { const b = document.getElementById("pt-vip-bar"); if (b) b.style.display = "none"; }, 2500);
+    } else {
+      msg.style.color = "#f87171";
+      msg.textContent = res.erro || "Digite um WhatsApp v?lido com DDD.";
+    }
+  });
+})();
+</script>
+
 </body>
 </html>
