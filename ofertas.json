@@ -180,18 +180,16 @@
   {
     "id": "ML-80102557",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "Chave de Impacto 2 Baterias 21v 1/2 Pol 2400 Rpm Bivolt Brushless C/ Acessórios Maleta Completa TBKIT25 The Black Tools",
-    "preco": 769,
-    "precoAntigo": 0,
+    "precoDe": 0,
+    "precoPor": 769,
+    "preco_original": 0,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_622408-MLA116943625900_092026-E.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/chave-de-impacto-2-baterias-21v-12-pol-2400-rpm-bivolt-brushless-c-acessorios-maleta-completa-tbkit25-the-black-tools/p/MLB80102557?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-08T05:05:14.362Z",
-    "categoria": "ACHADINHOS",
-    "precoPor": 769,
-    "precoDe": 0,
-    "link": "https://www.mercadolivre.com.br/chave-de-impacto-2-baterias-21v-12-pol-2400-rpm-bivolt-brushless-c-acessorios-maleta-completa-tbkit25-the-black-tools/p/MLB80102557?matt_tool=45230315&matt_word=vitrine_site",
-    "ativo": true,
-    "atualizadoEm": "2026-12-08T05:05:14.362Z"
+    "adicionadoEm": "2026-12-10T01:05:56.733Z",
+    "atualizadoEm": "2026-12-10T01:05:56.733Z",
+    "ativo": true
   },
   {
     "id": "ML-69003640",
