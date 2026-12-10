@@ -380,12 +380,16 @@
   {
     "id": "ML-1054107096",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "iPhone Air 256 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado",
-    "preco": 10499,
-    "precoAntigo": 0,
+    "precoDe": 0,
+    "precoPor": 10499,
+    "preco_original": 0,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_776067-MLA96869935461_102025-E.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/iphone-air-256gb-dourado-claro-somente-esim-distribuidor-autorizado/p/MLB1054107096?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-08T06:08:35.372Z"
+    "adicionadoEm": "2026-12-10T00:05:57.003Z",
+    "atualizadoEm": "2026-12-10T00:05:57.003Z",
+    "ativo": true
   },
   {
     "id": "ML-1077855502",
