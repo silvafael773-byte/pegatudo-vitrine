@@ -1892,7 +1892,7 @@
     function normalizeOffer(item, index) {
       const marketplace = getMarketplaceKey(item);
       const coupon = String(item.coupon || item.cupom || '').trim();
-      const price = Number(item.precoPor || 0);
+      const price = Number(item.precoPor || item.preco || item.precoFinal || 0);
       const savedDiscount = Number(item.discountPercent || 0);
       const originalPrice = Number(item.originalPrice || item.precoDe || item.preco_original || (
         savedDiscount > 0 && savedDiscount < 100 && price > 0
@@ -2055,7 +2055,7 @@
       if (!item || item.ativo === false) return false;
       if (!String(item.id || '').trim()) return false;
       if (!isValidHttpUrl(item.imagem)) return false;
-      const precoPor = Number(item.precoPor || 0);
+      const precoPor = Number(item.precoPor || item.preco || item.precoFinal || 0);
       const temCupom = Boolean(String(item.cupom || '').trim());
       return precoPor > 0 || temCupom;
     }
@@ -2791,7 +2791,7 @@
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const data = await response.json();
         applyConfig(data.config);
-        const rawOffers = Array.isArray(data.ofertas) ? data.ofertas : [];
+        const rawOffers = Array.isArray(data) ? data : (Array.isArray(data?.ofertas) ? data.ofertas : []);
         const validOffers = rawOffers
           .map((item, idx) => (item ? normalizeOffer(item, idx) : null))
           .filter(isValidOffer);
@@ -2805,6 +2805,15 @@
           return a._sourceIndex - b._sourceIndex;
         });
 
+        if (state.highlightedId) {
+          const exists = validOffers.some(o => String(o.id) === String(state.highlightedId));
+          if (exists) {
+            state.selectedCategory = 'TODOS';
+            state.selectedStore = '';
+            state.onlyCoupons = false;
+            state.searchQuery = '';
+          }
+        }
         state.ofertas = validOffers.slice(0, MAX_ACTIVE_OFFERS);
         updateSeoMetadata(state.ofertas, state.config);
         renderTabs();
