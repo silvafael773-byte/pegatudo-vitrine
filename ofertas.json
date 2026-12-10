@@ -84,12 +84,16 @@
   {
     "id": "ML-24588020",
     "loja": "mercadolivre",
+    "categoria": "ACHADINHOS",
     "titulo": "Cartão de Memória Micro SD SanDisk Ultra microSDXC 128GB SDSQUNR-128G com Adaptador",
-    "preco": 58,
-    "precoAntigo": 0,
+    "precoDe": 0,
+    "precoPor": 58,
+    "preco_original": 0,
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_931423-MLA117290685353_092026-AB.webp",
     "linkAfiliado": "https://www.mercadolivre.com.br/cartao-de-memoria-micro-sd-sandisk-ultra-microsdxc-128gb-sdsqunr-128g-com-adaptador/p/MLB24588020?matt_tool=45230315&matt_word=vitrine_site",
-    "criadoEm": "2026-12-09T05:08:23.716Z"
+    "adicionadoEm": "2026-12-10T01:35:56.819Z",
+    "atualizadoEm": "2026-12-10T01:35:56.819Z",
+    "ativo": true
   },
   {
     "id": "ML-48468943",
