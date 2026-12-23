@@ -1531,7 +1531,7 @@
           <circle cx="11" cy="11" r="8"></circle>
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
-        <input id="search-input" type="search" placeholder="O que você procura hoje? (ex: Airfryer, Fone Bluetooth, SSD...)" autocomplete="off" />
+        <input id="search-input" type="search" placeholder="Buscar ofertas (ex: Airfryer, Fone...)" autocomplete="off" />
         <button id="search-btn" type="button" class="search-btn">Buscar</button>
       </div>
 
@@ -1670,7 +1670,7 @@
         <div class="empty-alert-box">
           <p class="empty-alert-title">🔔 Não encontrou o que procura? Cadastre seu alerta que o PegaTudo te avisa no WhatsApp assim que o preço cair:</p>
           <form id="empty-alert-form" class="alert-form">
-            <input id="empty-alert-keyword" type="text" required minlength="2" maxlength="80" placeholder="Produto desejado (ex: Airfryer, SSD, Celular)" class="alert-input" />
+            <input id="empty-alert-keyword" type="text" required minlength="2" maxlength="80" placeholder="Produto desejado (ex: Airfryer, SSD...)" class="alert-input" />
             <input id="empty-alert-whatsapp" type="tel" required minlength="10" maxlength="20" placeholder="Seu WhatsApp (com DDD)" class="alert-input" />
             <button id="empty-alert-submit" type="submit" class="alert-submit">Criar Alerta Grátis no WhatsApp</button>
             <p id="empty-alert-status" class="alert-status" aria-live="polite"></p>
@@ -1802,7 +1802,7 @@
     </div>
     <p class="price-alert-body">Receba no WhatsApp assim que o produto que você procura entrar em promoção:</p>
     <form id="alert-lead-form" class="alert-form">
-      <input id="alert-keyword" type="text" required minlength="2" maxlength="80" placeholder="Produto desejado (ex: Airfryer, SSD, Celular)" class="alert-input" />
+      <input id="alert-keyword" type="text" required minlength="2" maxlength="80" placeholder="Produto desejado (ex: Airfryer, SSD...)" class="alert-input" />
       <input id="alert-whatsapp" type="tel" required minlength="10" maxlength="20" placeholder="Seu WhatsApp (com DDD)" class="alert-input" />
       <button id="alert-submit-btn" type="submit" class="alert-submit">Criar Alerta Grátis</button>
       <p id="alert-form-status" class="alert-status" aria-live="polite"></p>
@@ -2405,7 +2405,7 @@
       const whatsappShareUrl = buildWhatsAppShareUrl(item);
       const origem = options.origem || (cupom && !hasPrice ? 'cupom' : 'grade');
       const goUrl = item.id
-        ? `/go?id=${encodeURIComponent(String(item.id))}&src=vitrine`
+        ? ((location.hostname === "localhost" || location.hostname === "127.0.0.1") ? (item.linkAfiliado || `/go?id=${encodeURIComponent(String(item.id))}&src=vitrine`) : `/go?id=${encodeURIComponent(String(item.id))}&src=vitrine`)
         : '/';
       const imgLoadingAttr = options.isLcp ? 'fetchpriority="high" decoding="async"' : 'loading="lazy" decoding="async"';
       const ts = getOfferTimestamp(item);
@@ -3381,41 +3381,4 @@
   window.PegaTudo24h = Object.freeze({ visitorId: vid, perfil, registrarLead });
 })();</script>
 
-<!-- PEGATUDO_VIP_BAR -->
-<div id="pt-vip-bar" style="position:fixed;bottom:14px;right:14px;z-index:9999;max-width:340px;background:#111827;color:#fff;border:1px solid #374151;border-radius:14px;padding:12px 14px;box-shadow:0 10px 25px rgba(0,0,0,.35);font-family:system-ui,-apple-system,sans-serif;">
-  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
-    <strong style="font-size:13px;color:#fbbf24;">?? Alerta de Queda de Pre?o</strong>
-    <button type="button" onclick="document.getElementById('pt-vip-bar').style.display='none'" style="background:none;border:none;color:#9ca3af;cursor:pointer;font-size:16px;line-height:1;">?</button>
-  </div>
-  <p style="margin:0 0 8px;font-size:12px;color:#d1d5db;line-height:1.35;">Receba os melhores achados e cupons no seu WhatsApp antes de esgotar.</p>
-  <form id="pt-vip-form" style="display:flex;gap:6px;">
-    <input id="pt-vip-whats" type="tel" placeholder="(12) 99999-9999" required style="flex:1;min-width:0;padding:8px 10px;border-radius:8px;border:1px solid #4b5563;background:#1f2937;color:#fff;font-size:13px;" />
-    <button type="submit" style="padding:8px 12px;border-radius:8px;border:none;background:#16a34a;color:#fff;font-weight:700;font-size:12px;cursor:pointer;white-space:nowrap;">Ativar</button>
-  </form>
-  <div id="pt-vip-msg" style="margin-top:6px;font-size:11px;color:#34d399;display:none;"></div>
-</div>
-<script>
-(function(){
-  const form = document.getElementById("pt-vip-form");
-  const input = document.getElementById("pt-vip-whats");
-  const msg = document.getElementById("pt-vip-msg");
-  if (!form || !window.PegaTudo24h) return;
-  form.addEventListener("submit", async function(e){
-    e.preventDefault();
-    const res = await window.PegaTudo24h.registrarLead({ whatsapp: input.value });
-    msg.style.display = "block";
-    if (res.ok) {
-      msg.style.color = "#34d399";
-      msg.textContent = "Pronto! Voc? entrou na lista VIP de ofertas.";
-      input.value = "";
-      setTimeout(() => { const b = document.getElementById("pt-vip-bar"); if (b) b.style.display = "none"; }, 2500);
-    } else {
-      msg.style.color = "#f87171";
-      msg.textContent = res.erro || "Digite um WhatsApp v?lido com DDD.";
-    }
-  });
-})();
-</script>
-
-</body>
 </html>
