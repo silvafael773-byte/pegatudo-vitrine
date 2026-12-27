@@ -8,6 +8,26 @@
   },
   "ofertas": [
     {
+      "id": "AMZ-B0FXZQM26Z",
+      "marketplace": "amazon",
+      "titulo": "Estink Conversor de Cassete USB para MP3 Gravador de Áudio ...",
+      "precoDe": 199.9,
+      "precoPor": 149.9,
+      "desconto": "25% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/31myKmTWE8L.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B0FXZQM26Z?tag=pegatudo-20"
+    },
+    {
+      "id": "MLBU5560281252",
+      "marketplace": "mercadolivre",
+      "titulo": "Transmissor Sem Fio Guitarra Receptor P10 Sem Fio Violão",
+      "precoDe": 89,
+      "precoPor": 54.29,
+      "desconto": "39% OFF",
+      "imagem_url": "https://http2.mlstatic.com/D_NQ_NP_610684-MLB119539040385_102026-P.webp",
+      "link_afiliado": "https://meli.la/1NFp7hx"
+    },
+    {
       "id": "SHOPEE-22494456015",
       "loja": "shopee",
       "categoria": "ELETRONICOS",
