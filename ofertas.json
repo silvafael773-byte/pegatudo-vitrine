@@ -8,6 +8,16 @@
   },
   "ofertas": [
     {
+      "id": "AMZ-B08N5WRWNW",
+      "marketplace": "amazon",
+      "titulo": "Echo Dot (4ª Geração) Smart Speaker com Alexa",
+      "precoDe": 399,
+      "precoPor": 299,
+      "desconto": "25% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/61u1valn6JL._AC_SL1000_.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B08N5WRWNW?tag=pegatudo-20"
+    },
+    {
       "id": "AMZ-B0FXZQM26Z",
       "marketplace": "amazon",
       "titulo": "Estink Conversor de Cassete USB para MP3 Gravador de Áudio ...",
