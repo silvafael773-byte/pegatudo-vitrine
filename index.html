@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PegaTudo Ofertas — As Melhores Ofertas e Cupons do Dia</title>
-  <meta id="meta-description" name="description" content="Vitrine de ofertas selecionadas e cupons verificados do Mercado Livre, Shopee, Amazon, Magalu e grandes lojas com descontos atualizados em tempo real." />
+  <meta id="meta-description" name="description" content="Vitrine de ofertas selecionadas e cupons verificados do Mercado Livre, Shopee, Amazon,  e grandes lojas com descontos atualizados em tempo real." />
   <meta name="robots" content="index, follow" />
   <link id="canonical-link" rel="canonical" href="https://pegatudo-vitrine.pages.dev/" />
   <link rel="manifest" href="./manifest.json" />
@@ -1325,7 +1325,6 @@
     .dot-ml { background: #FFE600; }
     .dot-shopee { background: #EE4D2D; }
     .dot-amazon { background: #FF9900; }
-    .dot-magalu { background: #0086FF; }
     .dot-default { background: var(--accent); }
 
     /* ===== FLOATING PRICE ALERT WIDGET ===== */
@@ -1718,8 +1717,7 @@
             <li><button type="button" data-footer-store="MERCADO LIVRE">Mercado Livre</button></li>
             <li><button type="button" data-footer-store="SHOPEE">Shopee</button></li>
             <li><button type="button" data-footer-store="AMAZON">Amazon Brasil</button></li>
-            <li><button type="button" data-footer-store="MAGALU">Magazine Luiza</button></li>
-          </ul>
+            </ul>
         </div>
 
         <div>
@@ -1870,8 +1868,7 @@
       'MERCADO LIVRE': 'dot-ml',
       'SHOPEE': 'dot-shopee',
       'AMAZON': 'dot-amazon',
-      'MAGALU': 'dot-magalu',
-    };
+      };
 
     const PRIMARY_MARKETPLACES = [
       { key: 'shopee', label: 'Shopee', dot: 'dot-shopee' },
@@ -2168,7 +2165,7 @@
         : null;
 
       let title = `${siteName} — As Melhores Ofertas e Cupons do Dia`;
-      let description = `Confira ${offers.length} ofertas e cupons verificados do Mercado Livre, Shopee, Amazon, Magalu e grandes lojas atualizados em tempo real.`;
+      let description = `Confira ${offers.length} ofertas e cupons verificados do Mercado Livre, Shopee, Amazon,  e grandes lojas atualizados em tempo real.`;
       let pageUrl = `${SITE_URL}/`;
       let image = offers[0]?.imagem || `${SITE_URL}/assets/logo-pegatudo.png`;
 
