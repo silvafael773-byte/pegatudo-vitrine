@@ -8,6 +8,456 @@
   },
   "ofertas": [
     {
+      "id": "B0HLQB6FXC",
+      "marketplace": "amazon",
+      "titulo": "Adaptador de Tomada em T Benjamin Slim Universal 10/20A",
+      "precoDe": 29.99,
+      "precoPor": 15.99,
+      "desconto": "47% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/61FzDJj27FL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B0HLQB6FXC?tag=pegatudo-20"
+    },
+    {
+      "id": "B09MR7XPS9",
+      "marketplace": "amazon",
+      "titulo": "Pilha Alcalina AA com 8 Unidades, Elgin, Alcalina, 1.5V",
+      "precoDe": 23.04,
+      "precoPor": 12.75,
+      "desconto": "45% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/71-MygkM0nL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B09MR7XPS9?tag=pegatudo-20"
+    },
+    {
+      "id": "B07DHR44KX",
+      "marketplace": "amazon",
+      "titulo": "Cotonetes de Algodão com Hastes Flexíveis, Retangular, 300 Unidades",
+      "precoDe": 23.79,
+      "precoPor": 14.49,
+      "desconto": "39% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/61OWI1ksiRL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B07DHR44KX?tag=pegatudo-20"
+    },
+    {
+      "id": "B0HK16PH4F",
+      "marketplace": "amazon",
+      "titulo": "Ghost of Yōtei™ Complete Edition - PlayStation 5",
+      "precoDe": 399.9,
+      "precoPor": 217.55,
+      "desconto": "46% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/81AT3ZivJZL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B0HK16PH4F?tag=pegatudo-20"
+    },
+    {
+      "id": "6560950700",
+      "marketplace": "amazon",
+      "titulo": "365 Hábitos Simples e Poderosos",
+      "precoDe": 49.9,
+      "precoPor": 21.91,
+      "desconto": "56% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/61Y8xRfnMbL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/6560950700?tag=pegatudo-20"
+    },
+    {
+      "id": "8542243145",
+      "marketplace": "amazon",
+      "titulo": "Amar é inadiável",
+      "precoDe": 64.9,
+      "precoPor": 41.93,
+      "desconto": "35% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/71++9epNLrL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/8542243145?tag=pegatudo-20"
+    },
+    {
+      "id": "8535944672",
+      "marketplace": "amazon",
+      "titulo": "Bom dia, inverno",
+      "precoDe": 69.9,
+      "precoPor": 38.79,
+      "desconto": "45% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/71nTwDamqVL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/8535944672?tag=pegatudo-20"
+    },
+    {
+      "id": "6559215709",
+      "marketplace": "amazon",
+      "titulo": "Oração para Desaparecer",
+      "precoDe": 74.9,
+      "precoPor": 49.78,
+      "desconto": "34% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/61j0riyfENL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/6559215709?tag=pegatudo-20"
+    },
+    {
+      "id": "B09BDJ5V5D",
+      "marketplace": "amazon",
+      "titulo": "Vitafor - Omegafor Plus - 240 Cápsulas",
+      "precoDe": 416,
+      "precoPor": 233.59,
+      "desconto": "44% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/51oBtMDTfqL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B09BDJ5V5D?tag=pegatudo-20"
+    },
+    {
+      "id": "6555849932",
+      "marketplace": "amazon",
+      "titulo": "DEVOCIONAL MULHERES 2027",
+      "precoDe": 99.9,
+      "precoPor": 56.94,
+      "desconto": "43% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/613wApBX20L.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/6555849932?tag=pegatudo-20"
+    },
+    {
+      "id": "B07DKJSCBQ",
+      "marketplace": "amazon",
+      "titulo": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade",
+      "precoDe": 19.19,
+      "precoPor": 13.99,
+      "desconto": "27% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/51ofqHFK8+L.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B07DKJSCBQ?tag=pegatudo-20"
+    },
+    {
+      "id": "6555111100",
+      "marketplace": "amazon",
+      "titulo": "A psicologia financeira: lições atemporais sobre fortuna, ganância e felicidade",
+      "precoDe": 59.9,
+      "precoPor": 39.9,
+      "desconto": "33% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/71+XpBxCYGL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/6555111100?tag=pegatudo-20"
+    },
+    {
+      "id": "B07JR55K68",
+      "marketplace": "amazon",
+      "titulo": "Vasenol Geleia de Vaselina Hidratante para Pele Ressecada",
+      "precoDe": 33.99,
+      "precoPor": 23.97,
+      "desconto": "29% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/61VOWQ8WA6L.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B07JR55K68?tag=pegatudo-20"
+    },
+    {
+      "id": "8535923691",
+      "marketplace": "amazon",
+      "titulo": "A cabeça do santo",
+      "precoDe": 74.9,
+      "precoPor": 44.01,
+      "desconto": "41% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/71-YhujYUxS.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/8535923691?tag=pegatudo-20"
+    },
+    {
+      "id": "6555327073",
+      "marketplace": "amazon",
+      "titulo": "Bons tempos: Yesteryear",
+      "precoDe": 69.9,
+      "precoPor": 41.04,
+      "desconto": "41% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/815M4btcgnL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/6555327073?tag=pegatudo-20"
+    },
+    {
+      "id": "8551009834",
+      "marketplace": "amazon",
+      "titulo": "O massacre da família Hope",
+      "precoDe": 69.9,
+      "precoPor": 46.21,
+      "desconto": "34% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/815bfY-u6-L.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/8551009834?tag=pegatudo-20"
+    },
+    {
+      "id": "B0CFSDVHFR",
+      "marketplace": "amazon",
+      "titulo": "Snob Papel toalha multiuso folha dupla branca hiper 360fls, 3 rolos",
+      "precoDe": 25.99,
+      "precoPor": 18.99,
+      "desconto": "27% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/71QqJWEdmOL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B0CFSDVHFR?tag=pegatudo-20"
+    },
+    {
+      "id": "B0CW24291V",
+      "marketplace": "amazon",
+      "titulo": "Kit 12 Cuecas Boxer Reebok Masculinas Microfibra Adulto Box Sem Costura",
+      "precoDe": 184,
+      "precoPor": 98.9,
+      "desconto": "46% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/61vNRjm1dHL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B0CW24291V?tag=pegatudo-20"
+    },
+    {
+      "id": "6597682610",
+      "marketplace": "amazon",
+      "titulo": "Oi Deus, sou eu de novo!: Um devocional para todos os dias do ano! (Volume 2)",
+      "precoDe": 79.9,
+      "precoPor": 52.93,
+      "desconto": "34% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/61b+w-nmGbL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/6597682610?tag=pegatudo-20"
+    },
+    {
+      "id": "8501926949",
+      "marketplace": "amazon",
+      "titulo": "Quando",
+      "precoDe": 69.9,
+      "precoPor": 43.86,
+      "desconto": "37% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/81fzFawZu9L.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/8501926949?tag=pegatudo-20"
+    },
+    {
+      "id": "B07F1X5GSR",
+      "marketplace": "amazon",
+      "titulo": "Protetor Diário Carefree, Com Fragrância, 80 Unidades",
+      "precoDe": 33.09,
+      "precoPor": 14.99,
+      "desconto": "55% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/71tfSCrfRrL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B07F1X5GSR?tag=pegatudo-20"
+    },
+    {
+      "id": "B07DTNB6SY",
+      "marketplace": "amazon",
+      "titulo": "Saponáceo Cremoso Cif, 450ml",
+      "precoDe": 22.4,
+      "precoPor": 13.99,
+      "desconto": "38% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/611kXr75+ZL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B07DTNB6SY?tag=pegatudo-20"
+    },
+    {
+      "id": "658593086X",
+      "marketplace": "amazon",
+      "titulo": "Café com Deus Pai Vol. 7 - 2027: Porções diárias de restauração. (Volume 7)",
+      "precoDe": 111.9,
+      "precoPor": 74.38,
+      "desconto": "34% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/717TRuSiA7L.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/658593086X?tag=pegatudo-20"
+    },
+    {
+      "id": "B0DC74428B",
+      "marketplace": "amazon",
+      "titulo": "Dove Óleo de Banho Hidratação Intensa e Limpeza Delicada, Glicerinado com 96% Ingredientes de Origem Natural 240 ml",
+      "precoDe": 42.34,
+      "precoPor": 29.9,
+      "desconto": "29% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/612Ao3bbTwL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B0DC74428B?tag=pegatudo-20"
+    },
+    {
+      "id": "8501114782",
+      "marketplace": "amazon",
+      "titulo": "Vidas secas - Edição oficial",
+      "precoDe": 54.9,
+      "precoPor": 24.77,
+      "desconto": "55% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/71NYL2AbBIL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/8501114782?tag=pegatudo-20"
+    },
+    {
+      "id": "6583060159",
+      "marketplace": "amazon",
+      "titulo": "Como sobreviver a um filme de terror",
+      "precoDe": 64.9,
+      "precoPor": 25.58,
+      "desconto": "61% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/61rgu9otckL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/6583060159?tag=pegatudo-20"
+    },
+    {
+      "id": "6580921609",
+      "marketplace": "amazon",
+      "titulo": "Biblioteca Estoica: Grandes Mestres Volume I - Box com 4 Livros",
+      "precoDe": 89.9,
+      "precoPor": 30.98,
+      "desconto": "66% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/81Jbim+G34L.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/6580921609?tag=pegatudo-20"
+    },
+    {
+      "id": "8551015818",
+      "marketplace": "amazon",
+      "titulo": "É tempo de morangos: Reflexões sobre livros",
+      "precoDe": 64.9,
+      "precoPor": 35,
+      "desconto": "46% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/81AUb7SRMmL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/8551015818?tag=pegatudo-20"
+    },
+    {
+      "id": "6583195054",
+      "marketplace": "amazon",
+      "titulo": "Mulheres com Deus - 365 Dias de Fé - Devocional 2026",
+      "precoDe": 39.9,
+      "precoPor": 14.88,
+      "desconto": "63% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/71zHd+I7wAL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/6583195054?tag=pegatudo-20"
+    },
+    {
+      "id": "B07JN5P9QD",
+      "marketplace": "amazon",
+      "titulo": "Force Line Extensão Elétrica Slim 1 Metro 3 Tomadas Tripolar Branca",
+      "precoDe": 26.5,
+      "precoPor": 19.66,
+      "desconto": "26% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/414Y0R8YL5L.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B07JN5P9QD?tag=pegatudo-20"
+    },
+    {
+      "id": "B09PW8LBZD",
+      "marketplace": "amazon",
+      "titulo": "Box Clássicos de William Shakespeare - com 7 marcadores de páginas",
+      "precoDe": 119,
+      "precoPor": 39.87,
+      "desconto": "66% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/614GCLvmE4L.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B09PW8LBZD?tag=pegatudo-20"
+    },
+    {
+      "id": "6550974259",
+      "marketplace": "amazon",
+      "titulo": "Noites Brancas - Edição Especial de Luxo Almofadada com Bordas Douradas e Fitilho",
+      "precoDe": 29.9,
+      "precoPor": 17.88,
+      "desconto": "40% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/71GHVdvy1FL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/6550974259?tag=pegatudo-20"
+    },
+    {
+      "id": "B07XZG1MP3",
+      "marketplace": "amazon",
+      "titulo": "NexGard Antipulgas e Carrapatos para Cães de - 1 tablete",
+      "precoDe": 152.99,
+      "precoPor": 74,
+      "desconto": "52% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/71UTZ2a5rLL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B07XZG1MP3?tag=pegatudo-20"
+    },
+    {
+      "id": "8501012076",
+      "marketplace": "amazon",
+      "titulo": "Cem anos de solidão",
+      "precoDe": 79.9,
+      "precoPor": 35.14,
+      "desconto": "56% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/817esPahlrL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/8501012076?tag=pegatudo-20"
+    },
+    {
+      "id": "858235889X",
+      "marketplace": "amazon",
+      "titulo": "O espelho dos finais infinitos (Era uma vez um coração partido, vol. 3,5 - Capa dura)",
+      "precoDe": 89.8,
+      "precoPor": 59.89,
+      "desconto": "33% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/81swNN22biL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/858235889X?tag=pegatudo-20"
+    },
+    {
+      "id": "6560950778",
+      "marketplace": "amazon",
+      "titulo": "Memórias do Subsolo",
+      "precoDe": 29.9,
+      "precoPor": 15.1,
+      "desconto": "49% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/61kEpqIUA1L.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/6560950778?tag=pegatudo-20"
+    },
+    {
+      "id": "6557124951",
+      "marketplace": "amazon",
+      "titulo": "Deixa pra lá: A teoria Let Them",
+      "precoDe": 54.9,
+      "precoPor": 27.58,
+      "desconto": "50% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/91klK8keLeL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/6557124951?tag=pegatudo-20"
+    },
+    {
+      "id": "6555530448",
+      "marketplace": "amazon",
+      "titulo": "Eu que nunca conheci os homens",
+      "precoDe": 69.9,
+      "precoPor": 49.18,
+      "desconto": "30% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/81IKyAwkU7L.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/6555530448?tag=pegatudo-20"
+    },
+    {
+      "id": "6526122566",
+      "marketplace": "amazon",
+      "titulo": "Livros que os bebês conseguem ver",
+      "precoDe": 59.9,
+      "precoPor": 35.99,
+      "desconto": "40% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/61wV0R-NiAL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/6526122566?tag=pegatudo-20"
+    },
+    {
+      "id": "B0FMZZRSPY",
+      "marketplace": "amazon",
+      "titulo": "Hada Labo Demaquilante Cleansing Oil Refil - Limpador Facial 180 ml - Remove Maquiagem Resistente à Água - Limpeza Eficaz sem Ressecar",
+      "precoDe": 77.17,
+      "precoPor": 55.9,
+      "desconto": "28% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/51oWty44UuL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B0FMZZRSPY?tag=pegatudo-20"
+    },
+    {
+      "id": "B0HTF6GL7H",
+      "marketplace": "amazon",
+      "titulo": "AUXOM Faqueiro 24 Peças em Aço Inox 430 -Jogo de Talheres Premium com Caixa Natal Litografada, Polido e Espelhado de faca e garfo Conjunto para Mesa Posta e Utensílios de Casa/Restaurante (Dourado)",
+      "precoDe": 79.99,
+      "precoPor": 54.14,
+      "desconto": "32% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/71KY11VuBYL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B0HTF6GL7H?tag=pegatudo-20"
+    },
+    {
+      "id": "6559801365",
+      "marketplace": "amazon",
+      "titulo": "O Pequeno Príncipe – Edição de luxo com capa dura almofadada e aquarelas originais do autor",
+      "precoDe": 19.9,
+      "precoPor": 10.95,
+      "desconto": "45% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/81QluJ4QXyL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/6559801365?tag=pegatudo-20"
+    },
+    {
+      "id": "8501014869",
+      "marketplace": "amazon",
+      "titulo": "O estrangeiro",
+      "precoDe": 69.9,
+      "precoPor": 29.88,
+      "desconto": "57% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/91Sb5HdDL3L.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/8501014869?tag=pegatudo-20"
+    },
+    {
+      "id": "8594318782",
+      "marketplace": "amazon",
+      "titulo": "A Metamorfose: DIE VERWANDLUNG",
+      "precoDe": 24.9,
+      "precoPor": 8.91,
+      "desconto": "64% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/715JOcuqSSL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/8594318782?tag=pegatudo-20"
+    },
+    {
+      "id": "B0GQ3N4G1L",
+      "marketplace": "amazon",
+      "titulo": "Chinelo Havaianas Brasil Twist",
+      "precoDe": 94.99,
+      "precoPor": 45.12,
+      "desconto": "53% OFF",
+      "imagem_url": "https://m.media-amazon.com/images/I/61zxnxw2FKL.jpg",
+      "link_afiliado": "https://www.amazon.com.br/dp/B0GQ3N4G1L?tag=pegatudo-20"
+    },
+    {
       "id": "B07L63Y3PT",
       "marketplace": "amazon",
       "titulo": "Colgate Tripla Ação Menta Original Creme Dental, 6 x 90 g",
@@ -56,456 +506,6 @@
       "desconto": "44% OFF",
       "imagem_url": "https://m.media-amazon.com/images/I/71IpLVbmo-L.jpg",
       "link_afiliado": "https://www.amazon.com.br/dp/B07D38HKCS?tag=pegatudo-20"
-    },
-    {
-      "id": "B096KDKNNQ",
-      "marketplace": "amazon",
-      "titulo": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades",
-      "precoDe": 55.97,
-      "precoPor": 37.49,
-      "desconto": "33% OFF",
-      "imagem_url": "https://m.media-amazon.com/images/I/713euw7uVZL.jpg",
-      "link_afiliado": "https://www.amazon.com.br/dp/B096KDKNNQ?tag=pegatudo-20"
-    },
-    {
-      "id": "B07Z5B115H",
-      "marketplace": "amazon",
-      "titulo": "Likluc Xô Febre - compressas refrescantes para alivio da febre, Azul Oceano, Tamanho Único",
-      "precoDe": 42.9,
-      "precoPor": 29.39,
-      "desconto": "31% OFF",
-      "imagem_url": "https://m.media-amazon.com/images/I/71EMAbb3YKL.jpg",
-      "link_afiliado": "https://www.amazon.com.br/dp/B07Z5B115H?tag=pegatudo-20"
-    },
-    {
-      "id": "B0GRJ9XVHD",
-      "marketplace": "amazon",
-      "titulo": "Likluc Xô Bactéria 0+ Higienizador antisséptico para bebês!",
-      "precoDe": 49.9,
-      "precoPor": 27.45,
-      "desconto": "45% OFF",
-      "imagem_url": "https://m.media-amazon.com/images/I/81+nmn4gH1L.jpg",
-      "link_afiliado": "https://www.amazon.com.br/dp/B0GRJ9XVHD?tag=pegatudo-20"
-    },
-    {
-      "id": "B07DTNP5GX",
-      "marketplace": "amazon",
-      "titulo": "Gel Higienizante 70% Classic 500Ml, GIOVANNA BABY, Rosa",
-      "precoDe": 19.9,
-      "precoPor": 15,
-      "desconto": "25% OFF",
-      "imagem_url": "https://m.media-amazon.com/images/I/61ilbmrFh3L.jpg",
-      "link_afiliado": "https://www.amazon.com.br/dp/B07DTNP5GX?tag=pegatudo-20"
-    },
-    {
-      "id": "B0FR6N4WWH",
-      "marketplace": "amazon",
-      "titulo": "Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online",
-      "precoDe": 2299,
-      "precoPor": 1599,
-      "desconto": "30% OFF",
-      "imagem_url": "https://m.media-amazon.com/images/I/61zaf8R7S7L.jpg",
-      "link_afiliado": "https://www.amazon.com.br/dp/B0FR6N4WWH?tag=pegatudo-20"
-    },
-    {
-      "id": "B0FR6PC1FB",
-      "marketplace": "amazon",
-      "titulo": "Bundle Nintendo Switch OLED + Super Mario Bros Wonder + 3 Meses de Assinatura Nintendo Switch Online",
-      "precoDe": 2699.9,
-      "precoPor": 1849.9,
-      "desconto": "31% OFF",
-      "imagem_url": "https://m.media-amazon.com/images/I/61JwTVae3+L.jpg",
-      "link_afiliado": "https://www.amazon.com.br/dp/B0FR6PC1FB?tag=pegatudo-20"
-    },
-    {
-      "id": "58268909323",
-      "marketplace": "shopee",
-      "titulo": "4 In 1 Kit Ferramentas Eletrica Parafusadeira Martelete Esmerilhadeira Lixadeira Furadeira Chave Impacto",
-      "precoDe": 1618.89,
-      "precoPor": 598.99,
-      "desconto": "63% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820lx-mtia13qcn01vb8",
-      "link_afiliado": "https://s.shopee.com.br/907uYbs1g3"
-    },
-    {
-      "id": "58203357350",
-      "marketplace": "shopee",
-      "titulo": "Máquina de Cortar Cabelo Dragão Aparador de Barba Masculino Sem Fio USB",
-      "precoDe": 49.95,
-      "precoPor": 20.98,
-      "desconto": "58% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820m9-mnqfxvmmdwjo82",
-      "link_afiliado": "https://s.shopee.com.br/8fV49ztILx"
-    },
-    {
-      "id": "58251519281",
-      "marketplace": "shopee",
-      "titulo": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
-      "precoDe": 79.98,
-      "precoPor": 39.99,
-      "desconto": "50% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi59t0ifxfk25c",
-      "link_afiliado": "https://s.shopee.com.br/8poUMIsf0y"
-    },
-    {
-      "id": "58257922705",
-      "marketplace": "shopee",
-      "titulo": "Copo Térmico Personalizado 473ml One Piece Laser Gravação Tampa Abridor",
-      "precoDe": 70.27,
-      "precoPor": 49.89,
-      "desconto": "29% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820ll-mu0mxb1ju6m849",
-      "link_afiliado": "https://s.shopee.com.br/6q3Pyd0H4W"
-    },
-    {
-      "id": "8716065733",
-      "marketplace": "shopee",
-      "titulo": "Kit Jogo de Ferramentas Completo com Soquetes Chaves e Maleta Organizadora para Oficina e Uso Doméstico",
-      "precoDe": 49.85,
-      "precoPor": 32.9,
-      "desconto": "34% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820lk-mvghpi7124g30b",
-      "link_afiliado": "https://s.shopee.com.br/7fcWy9x6Nf"
-    },
-    {
-      "id": "58267071531",
-      "marketplace": "shopee",
-      "titulo": "Câmeras segurança wi-fi ip sem fio  encaixe lampada aplicativo  full HD visão noturna",
-      "precoDe": 115.2,
-      "precoPor": 52.99,
-      "desconto": "54% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-825ao-mseafsfyhm2p66",
-      "link_afiliado": "https://s.shopee.com.br/7pvxASwT2g"
-    },
-    {
-      "id": "48214927406",
-      "marketplace": "shopee",
-      "titulo": "Óculos de Sol Retro Sport UV400 Antirreflexo para Pesca, Ciclismo, Caminhada, Corrida e Direção",
-      "precoDe": 32.41,
-      "precoPor": 18.15,
-      "desconto": "44% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/sg-11134253-8258l-mr2a16hajzeo5b",
-      "link_afiliado": "https://s.shopee.com.br/7KzgZXyN3Z"
-    },
-    {
-      "id": "49368850144",
-      "marketplace": "shopee",
-      "titulo": "Copo Térmico 473ml GTA VI",
-      "precoDe": 131.45,
-      "precoPor": 49.95,
-      "desconto": "62% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820mg-mtzidcihks1vf6",
-      "link_afiliado": "https://s.shopee.com.br/7VJ6lqxjia"
-    },
-    {
-      "id": "24298196846",
-      "marketplace": "shopee",
-      "titulo": "10 Unidades de  Marmitas Potes 750ml Travas Laterais hermeticas Livres de BPA Alimentos organiza congelador - KAZIVA",
-      "precoDe": 45.8,
-      "precoPor": 22.9,
-      "desconto": "50% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820le-muv4rb53u6m8fd",
-      "link_afiliado": "https://s.shopee.com.br/5qAsmn456E"
-    },
-    {
-      "id": "22092998564",
-      "marketplace": "shopee",
-      "titulo": "Creatina Monohidratada Pura 1kg, 500g, 600, 300g, 300g Refil e 150g - Dark Lab",
-      "precoDe": 71.19,
-      "precoPor": 29.9,
-      "desconto": "58% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820ld-ms0e8jfsnb45e1",
-      "link_afiliado": "https://s.shopee.com.br/5LEcBs5z77"
-    },
-    {
-      "id": "52768536168",
-      "marketplace": "shopee",
-      "titulo": "Parafusadeira e Furadeira a Bateria 12V 25Nm WF 12K3.2 com Maleta e Acessórios WAP",
-      "precoDe": 245.09,
-      "precoPor": 129.9,
-      "desconto": "47% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-82582-mto6hokrg4xv56",
-      "link_afiliado": "https://s.shopee.com.br/40jEZ5LNF4"
-    },
-    {
-      "id": "21198286873",
-      "marketplace": "shopee",
-      "titulo": "Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento",
-      "precoDe": 39,
-      "precoPor": 27.3,
-      "desconto": "30% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-81z1k-me7jhbi32byad0",
-      "link_afiliado": "https://s.shopee.com.br/4B2elOKju7"
-    },
-    {
-      "id": "20899761631",
-      "marketplace": "shopee",
-      "titulo": "Inova Bateria Portátil Power Bank 20.000mah/10.000mah Universal carregador 22,5W Com Displaya Visor do nível da bateria",
-      "precoDe": 222.04,
-      "precoPor": 119.9,
-      "desconto": "46% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-manzmd5jc0l56b",
-      "link_afiliado": "https://s.shopee.com.br/4VfVA0JTE9"
-    },
-    {
-      "id": "22094965111",
-      "marketplace": "shopee",
-      "titulo": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
-      "precoDe": 71.4,
-      "precoPor": 29.99,
-      "desconto": "58% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820m3-muzr096xw3r47e",
-      "link_afiliado": "https://s.shopee.com.br/3LTXlrNuas"
-    },
-    {
-      "id": "43684764598",
-      "marketplace": "shopee",
-      "titulo": "Creatina Monohidratada 100% Pura 150g  importada  KRON",
-      "precoDe": 48.89,
-      "precoPor": 22.98,
-      "desconto": "53% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820m1-mvpalk9f4mwzc0",
-      "link_afiliado": "https://s.shopee.com.br/3qPoMmM0Zx"
-    },
-    {
-      "id": "53750943172",
-      "marketplace": "shopee",
-      "titulo": "Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres",
-      "precoDe": 308.68,
-      "precoPor": 209.9,
-      "desconto": "32% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820lu-mwrh395j0rup38",
-      "link_afiliado": "https://s.shopee.com.br/6L79IysbCn"
-    },
-    {
-      "id": "58215800426",
-      "marketplace": "shopee",
-      "titulo": "Cascata Cortina 300 Leds 3x3 Metros Amarelo Festa/Casamento/Eventos Quente e Branco",
-      "precoDe": 65.7,
-      "precoPor": 19.71,
-      "desconto": "70% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-8259p-mrlxh7mxu70g7e",
-      "link_afiliado": "https://s.shopee.com.br/5LEc78wPEZ"
-    },
-    {
-      "id": "58216601427",
-      "marketplace": "shopee",
-      "titulo": "Porta Temperos Giratório 360 Graus 6, 9 ou 12 Potes de Vidro Organizador Cozinha Tampa Dosadora",
-      "precoDe": 79.97,
-      "precoPor": 27.99,
-      "desconto": "65% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820m3-ms4c1u5vebd0fe",
-      "link_afiliado": "https://s.shopee.com.br/5frSVkv8Yb"
-    },
-    {
-      "id": "22892929307",
-      "marketplace": "shopee",
-      "titulo": "Vestido Femino Longo Empina Bumbum Vestido Cruzado Casual Tecido Elegante Festa",
-      "precoDe": 89.27,
-      "precoPor": 49.99,
-      "desconto": "44% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820lc-mlsg9ad98n443a",
-      "link_afiliado": "https://s.shopee.com.br/5qAsi3uVDc"
-    },
-    {
-      "id": "22199424144",
-      "marketplace": "shopee",
-      "titulo": "Fone De Ouvido Para Capacete Sem Fio Bluetooth Rgb",
-      "precoDe": 99.97,
-      "precoPor": 38.99,
-      "desconto": "61% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820lf-mm2xqnv85vrb30",
-      "link_afiliado": "https://s.shopee.com.br/7KzgUoonAt"
-    },
-    {
-      "id": "42334074087",
-      "marketplace": "shopee",
-      "titulo": "Potes Herméticos Vidro 370ml Com Tampa Para Alimentos Mantimentos Marmita Fitness Organização",
-      "precoDe": 48.98,
-      "precoPor": 28.9,
-      "desconto": "41% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820lk-mszm54432whw99",
-      "link_afiliado": "https://s.shopee.com.br/7fcWtQnWUv"
-    },
-    {
-      "id": "58252076983",
-      "marketplace": "shopee",
-      "titulo": "Y10 Motocicleta Sem Fio Bluetooth 5.3 Fone de Ouvido Capacete Kit de Chamadas Mãos Livres À Prova D'Água Interco",
-      "precoDe": 99.97,
-      "precoPor": 37.99,
-      "desconto": "62% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-81z1k-micuj22uwao146",
-      "link_afiliado": "https://s.shopee.com.br/6fjzharKWh"
-    },
-    {
-      "id": "22494275045",
-      "marketplace": "shopee",
-      "titulo": "Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder ",
-      "precoDe": 61.29,
-      "precoPor": 42.9,
-      "desconto": "30% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xwt3zk28d771",
-      "link_afiliado": "https://s.shopee.com.br/6q3PttqhBi"
-    },
-    {
-      "id": "18699254225",
-      "marketplace": "shopee",
-      "titulo": "Creatina Monohidratada Pura 300g Dark Lab - 100% Pura",
-      "precoDe": 75.28,
-      "precoPor": 39.9,
-      "desconto": "47% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820l8-ms0du9lcw8p1d3",
-      "link_afiliado": "https://s.shopee.com.br/7AgGIVpQVk"
-    },
-    {
-      "id": "22892833180",
-      "marketplace": "shopee",
-      "titulo": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
-      "precoDe": 87.85,
-      "precoPor": 28.99,
-      "desconto": "67% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
-      "link_afiliado": "https://s.shopee.com.br/907uTsiRn3"
-    },
-    {
-      "id": "19499564587",
-      "marketplace": "shopee",
-      "titulo": "Conjunto de parafusadeira elétrica 26V/48V, incluindo caixa de ferramentas e acessórios.",
-      "precoDe": 199.96,
-      "precoPor": 55.99,
-      "desconto": "72% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-7rfh6-m9dxaunhmsupe9",
-      "link_afiliado": "https://s.shopee.com.br/gSmaxY40c"
-    },
-    {
-      "id": "6584956199",
-      "marketplace": "amazon",
-      "titulo": "O Príncipe - Edição de Luxo Almofadada",
-      "precoDe": 59.9,
-      "precoPor": 18.48,
-      "desconto": "69% OFF",
-      "imagem_url": "https://m.media-amazon.com/images/I/812BaW4MacL.jpg",
-      "link_afiliado": "https://www.amazon.com.br/dp/6584956199?tag=pegatudo-20"
-    },
-    {
-      "id": "B081H54LD8",
-      "marketplace": "amazon",
-      "titulo": "Raspador de Língua Aço Inoxidável NO2PROBLEMS Limpeza Bucal Profunda Anti-Ferrugem e Durável",
-      "precoDe": 19.99,
-      "precoPor": 3.7,
-      "desconto": "81% OFF",
-      "imagem_url": "https://m.media-amazon.com/images/I/61bmR+1rtjL.jpg",
-      "link_afiliado": "https://www.amazon.com.br/dp/B081H54LD8?tag=pegatudo-20"
-    },
-    {
-      "id": "6560951790",
-      "marketplace": "amazon",
-      "titulo": "Cute & Comfy Coloring Book for Adults - Bold Easy - Livro de Colorir Adulto",
-      "precoDe": 29.9,
-      "precoPor": 3.1,
-      "desconto": "90% OFF",
-      "imagem_url": "https://m.media-amazon.com/images/I/61d-oc18C8L.jpg",
-      "link_afiliado": "https://www.amazon.com.br/dp/6560951790?tag=pegatudo-20"
-    },
-    {
-      "id": "26493677303",
-      "marketplace": "shopee",
-      "titulo": "Furadeira Parafusadeira 26V Sem Fio: Alta Potência, Recarregável para Demanda Doméstica",
-      "precoDe": 199.96,
-      "precoPor": 55.99,
-      "desconto": "72% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-8226f-mhfosaga9n9n74",
-      "link_afiliado": "https://s.shopee.com.br/30qhKr5HyK"
-    },
-    {
-      "id": "46861500842",
-      "marketplace": "shopee",
-      "titulo": "Kit de relógio de versão mais recente 2026 com carregador de carregamento sem fio Bluetooth chamada relógio masculino fe",
-      "precoDe": 177.74,
-      "precoPor": 47.99,
-      "desconto": "73% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/cn-11134207-820l4-moxr9uk4naby22",
-      "link_afiliado": "https://s.shopee.com.br/1LiTLnBdMA"
-    },
-    {
-      "id": "22598557664",
-      "marketplace": "shopee",
-      "titulo": "Motocicleta Sem Fio Bluetooth 5.3 Fone de Ouvido Capacete Kit de Chamadas Mãos Livres À Prova D'Água",
-      "precoDe": 148.08,
-      "precoPor": 35.54,
-      "desconto": "76% OFF",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-may7srwp8l8v25",
-      "link_afiliado": "https://s.shopee.com.br/8fV45GjiT1"
-    },
-    {
-      "id": "AMZ-B08N5WRWNW",
-      "marketplace": "amazon",
-      "titulo": "Echo Dot (4ª Geração) Smart Speaker com Alexa",
-      "precoDe": 399,
-      "precoPor": 299,
-      "desconto": "25% OFF",
-      "imagem_url": "https://m.media-amazon.com/images/I/61u1valn6JL._AC_SL1000_.jpg",
-      "link_afiliado": "https://www.amazon.com.br/dp/B08N5WRWNW?tag=pegatudo-20"
-    },
-    {
-      "id": "MLBU5560281252",
-      "marketplace": "mercadolivre",
-      "titulo": "Transmissor Sem Fio Guitarra Receptor P10 Sem Fio Violão",
-      "precoDe": 89,
-      "precoPor": 54.29,
-      "desconto": "39% OFF",
-      "imagem_url": "https://http2.mlstatic.com/D_NQ_NP_610684-MLB119539040385_102026-P.webp",
-      "link_afiliado": "https://meli.la/1NFp7hx"
-    },
-    {
-      "id": "B0GVSZK1L2",
-      "marketplace": "amazon",
-      "titulo": "Bolsa para Lavar Tênis Sapatos Premium Máquina Malha Chenille Protetora Reutilizável com Zíper",
-      "precoDe": 21.9,
-      "precoPor": 15.93,
-      "desconto": "27% OFF",
-      "imagem_url": "https://m.media-amazon.com/images/I/71y-fY1Rf+L.jpg",
-      "link_afiliado": "https://www.amazon.com.br/dp/B0GVSZK1L2?tag=pegatudo-20"
-    },
-    {
-      "id": "6550974267",
-      "marketplace": "amazon",
-      "titulo": "A metamorfose - Edição Especial de Luxo Almofadada com Bordas Douradas e Fitilho",
-      "precoDe": 29.9,
-      "precoPor": 14.42,
-      "desconto": "52% OFF",
-      "imagem_url": "https://m.media-amazon.com/images/I/71neJqQwTjL.jpg",
-      "link_afiliado": "https://www.amazon.com.br/dp/6550974267?tag=pegatudo-20"
-    },
-    {
-      "id": "B0754KGXV2",
-      "marketplace": "amazon",
-      "titulo": "Pilha Alcalina AA com 4 Unidades, Elgin, Alcalina, 1.5V",
-      "precoDe": 11,
-      "precoPor": 7.3,
-      "desconto": "34% OFF",
-      "imagem_url": "https://m.media-amazon.com/images/I/71Eiy5YrOsL.jpg",
-      "link_afiliado": "https://www.amazon.com.br/dp/B0754KGXV2?tag=pegatudo-20"
-    },
-    {
-      "id": "B07L5W6GVC",
-      "marketplace": "amazon",
-      "titulo": "Vitafor - Omegafor Plus- 120 Cápsulas",
-      "precoDe": 240.24,
-      "precoPor": 136.15,
-      "desconto": "43% OFF",
-      "imagem_url": "https://m.media-amazon.com/images/I/51y-aN4gOuL.jpg",
-      "link_afiliado": "https://www.amazon.com.br/dp/B07L5W6GVC?tag=pegatudo-20"
-    },
-    {
-      "id": "B00EIMPZ1A",
-      "marketplace": "amazon",
-      "titulo": "Cotonetes de Algodão com Hastes Flexíveis, Pote com 150 Unidades",
-      "precoDe": 16.99,
-      "precoPor": 10.49,
-      "desconto": "38% OFF",
-      "imagem_url": "https://m.media-amazon.com/images/I/61MuO8uChZL.jpg",
-      "link_afiliado": "https://www.amazon.com.br/dp/B00EIMPZ1A?tag=pegatudo-20"
     }
   ]
 }
